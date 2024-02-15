@@ -1,4 +1,3 @@
-# About Me
 
 ## Introduction
 
@@ -20,7 +19,7 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 * Computer games
 * RPG
 
-# Contact Me
+## Contact Me
 * Github: [ceylingebes](https://github.com/ceylingebes)
 * E-mail: [huriye.gebes@std.bogazici.edu.tr](mailto:huriye.gebes@std.bogazici.edu.tr)
 * LinkedIn: [Ceylin Gebes](https://www.linkedin.com/in/ceylingebes/)
