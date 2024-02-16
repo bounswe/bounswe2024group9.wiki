@@ -1,10 +1,10 @@
-**Project**
+## **Project**
 
 * Placeholder
 
 ***
 
-**Cmpe 352 Meeting Notes**
+## **Cmpe 352 Meeting Notes**
 
 * Meeting notes
   * Placeholder
