@@ -18,7 +18,7 @@ There is a youtube video if you want more details about me!
 
 ## Want to know me more? I love:
 * wandering around and taking photos
-* ycling despite the danger of death in crowded places in Istanbul
+* cycling despite the danger of death in crowded places in Istanbul
 * to play games with my friends
 * getting on the ferry and romanticizing life.
 * to find the chef in the farthest corner, pay all the money and try a new taste.
