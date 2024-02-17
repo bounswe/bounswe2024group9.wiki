@@ -34,5 +34,15 @@
    * [Contact Info](https://github.com/bounswe/bounswe2024group9/wiki/Muhammet-Berkay-Keskin#contact-me)
 </details>
 
+<details>
+
+ <summary>Mustafa Atak</summary>
+
+   * [Introduction](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak#who-am-i-for-real)
+   * [Skills](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak#what-am-i-good-at-in-computer-engineering-probably-a-lie)
+   * [Personal Interests](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak#want-to-know-me-more-i-love)
+   * [Contact Info](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak#reach-me-out)
+</details>
+
 </details>
 
