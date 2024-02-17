@@ -27,7 +27,7 @@ There is a youtube video if you want more details about me!
 
 ***
 ## Reach me out!
-* Mail me: [mustafa.atak@std.bogazici.edu.tr](mustafa.atak@std.bogazici.edu.tr)
+* Mail me: [mustafa.atak@std.bogazici.edu.tr](mailto:mustafa.atak@std.bogazici.edu.tr)
 * Link me: [mustafa-atak](https://www.linkedin.com/in/mustafa-atak/)
 * Git me: [github-profile](https://github.com/Mutti499) 
 * Stalk me: [http://www.muttti.com/](https://mutti499.github.io//)
