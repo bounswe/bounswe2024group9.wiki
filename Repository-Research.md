@@ -18,3 +18,6 @@ A game developed for memorizing music parts together with their composer. It is 
 ## [Chess Engine](https://github.com/official-stockfish/Stockfish) (Muhammet Berkay Keskin)
 Chess engine used in <a href = "https://lichess.org/">Lichess.<a/>
 
+## [Algorithms](https://github.com/TheAlgorithms) (Taha Topaloğlu)
+An open source repo for learning many different algorithms and data structures.
+
