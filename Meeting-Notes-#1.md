@@ -49,3 +49,4 @@ Note Taker: Mehmet Emin İpekdal
 |Create the README file with our photo |Muhammet Berkay Keskin |18/02/2024, 23:59|
 |Create the communication page with the weekly meeting time |Huriye Ceylin Gebeş |18/02/2024, 23:59|
 |Open all the issues discussed in the meeting |Yiğit Kağan Poyrazoğlu |18/02/2024, 23:59|
+|Add the labels to all opened issues |Kristina Trajkovski |18/02/2024, 23:59|
