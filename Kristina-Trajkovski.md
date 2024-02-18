@@ -25,12 +25,20 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 * LinkedIn: [Kristina Trajkovski](https://www.linkedin.com/in/kristina-trajkovski)
 
 ## Weekly Progress
-### Week 1
-* Gathered teammates' GitHub names and shared with the teaching staff as a communicator
-* Created labels for future use
-* Created personal wiki page
-* Watched videos on [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) , [how to create a wiki page](https://www.youtube.com/watch?v=ATVm6ACERu8&list=PLLFyoSxIy_FO-nHmJe2hpJx5cAsorpaE7&index=5), and [how to navigate GitHub](https://www.youtube.com/watch?v=hrTQipWp6co)
-* Found some interesting public repositories: [AI model development at Stanford](https://github.com/EleutherAI/lm-evaluation-harness), [Backgammon game's code](https://github.com/quasoft/backgammonjs) (I have been obsessed with this game lately - tavla in Turkish), [Music Memory Game](https://github.com/nlewis84/music-memory)
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Gathered teammates' GitHub names and shared with the teaching staff as a communicator |~20 mins |Communication| N/A
+| Created labels for future use|~15 mins | Design/Documentation | [#1](https://github.com/bounswe/bounswe2024group9/issues/1)
+| Created personal wiki page | ~25 mins | Design/Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) , [#10](https://github.com/bounswe/bounswe2024group9/issues/10)
+|Watched videos on [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) , [how to create a wiki page](https://www.youtube.com/watch?v=ATVm6ACERu8&list=PLLFyoSxIy_FO-nHmJe2hpJx5cAsorpaE7&index=5), and [how to navigate GitHub](https://www.youtube.com/watch?v=hrTQipWp6co) | ~1.5 hrs | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+|Found some interesting public repositories: [AI model development at Stanford](https://github.com/EleutherAI/lm-evaluation-harness), [Backgammon game's code](https://github.com/quasoft/backgammonjs) (I have been obsessed with this game lately - tavla in Turkish), [Music Memory Game](https://github.com/nlewis84/music-memory)| ~30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+
+
+</details>
 
 ***
 
