@@ -14,10 +14,6 @@ There is a youtube video if you want more details about me!
 * Assembly (why not? Its really useful in modern world lmao)
 * Machine learning stuff!
 
-## My favorite repository in Github:
-[Whatsapp-web-js:](https://github.com/pedroslopez/whatsapp-web.js)
-When it comes to informing people about the helpful bots I wrote, most companies like Meta ask for huge amounts of money, which is a big problem, especially for developers like me who want to do experimental things (yeah maybe illegal). This repository allows me to connect WhatsApp to a bot for free and communicate from there. Yes, it is a bit dangerous (it went too far at the time and caused me to get banned from WhatsApp), but I am sure that with the right developments, this type of repo will be very valuable in the future.  💯 
-
 
 ***
 
