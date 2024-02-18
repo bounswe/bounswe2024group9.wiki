@@ -32,10 +32,8 @@ Note Taker:
 ## Action Items
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
-| -------- | ------------ | ---------------- |
-|Example task for everyone. |Everyone |18/02/2024, 23:59|
-| | | | | |
-| | | | | |
+| -------- | ------------ | ---------------- | ---------------- |
+|Example task for everyone. |Everyone |18/02/2024, 23:59|[issue-11](https://github.com/bounswe/bounswe2024group9/issues/11)|
 
 ## Conclusions
 Can be included if needed.
