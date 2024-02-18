@@ -6,8 +6,7 @@
 
 ## **Cmpe 352 Meeting Notes**
 
-* Meeting notes
-  * Placeholder
+- [Meeting Notes #1 - 15/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231)
 
 
 ***
