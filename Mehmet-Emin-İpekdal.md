@@ -14,10 +14,17 @@ I am studying Computer Engineering at Boğaziçi University.
 
 ##  Effort Tracking
 
-### Week 1
-| **Task** | **Duration** | **Type of Work** |
-| -------- | ------------ | ---------------- |
-| Attending Zoom Meeting | 1 hour | Communication |
-| Taking Meeting Notes | 1 hour | Planning |
-| Creating Wiki Page | 20 minutes | Documentation |
-| Discovering Repositories | 40 minutes | Documentation |
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- |
+| Attending Zoom Meeting | 1 hour | Communication |-|
+| Taking Meeting Notes | 1 hour | Planning |-|
+| Discovering Repositories | 40 minutes | Documentation | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
+| Updating Wiki Side Bar Page | 20 minutes | Documentation | [#4](https://github.com/bounswe/bounswe2024group9/issues/4) | 
+| Creating My Own Wiki Page | 21 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Adding Weekly Progress | 22 minutes | Documentation | [#10](https://github.com/bounswe/bounswe2024group9/issues/10) | 
+| Prepare Meeting Report Template | 23 minutes | Documentation | [#11](https://github.com/bounswe/bounswe2024group9/issues/11) | 
+
+</details>
