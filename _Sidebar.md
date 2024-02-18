@@ -64,6 +64,12 @@
    * [Contact Info](https://github.com/bounswe/bounswe2024group9/wiki/Taha-Topalo%C4%9Flu#contact-me)
 </details>
 
+<details>
+
+ <summary>Mehmet Emin İpekdal</summary>
+
+   * [Info](https://github.com/bounswe/bounswe2024group9/wiki/Mehmet-Emin-İpekdal)
+</details>
 
 </details>
 
