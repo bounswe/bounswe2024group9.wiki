@@ -13,5 +13,5 @@ Hello there! I'm Taha, currently a senior year student in computer engineering. 
 * Playing computer games with friends
 
 ## Contact Me
-* E-mail: [tahatopaloglu@gmail.com](mailto:tahatopaloglu@gmail.com)
+* E-mail: [tahatopaloglu06@gmail.com](mailto:tahatopaloglu06@gmail.com)
 * LinkedIn:[Taha Topaloglu](https://www.linkedin.com/in/taha-topalo%C4%9Flu-1874a918b/)
