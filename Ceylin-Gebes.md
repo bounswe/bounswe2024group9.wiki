@@ -1,4 +1,6 @@
 
+![IMG_0840](https://github.com/bounswe/bounswe2024group9/assets/110239708/c54f67ef-6f1c-4c4e-a4f9-7337e7fb2eac)
+
 ## Introduction
 
 
