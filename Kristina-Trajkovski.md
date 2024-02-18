@@ -25,7 +25,7 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 * LinkedIn: [Kristina Trajkovski](https://www.linkedin.com/in/kristina-trajkovski)
 
 ## Personal Progress
-### Week 1:
+### Week 1
 * Gathered teammates' GitHub names and shared with the teaching staff as a communicator
 * Created labels for future use
 * Created personal wiki page
