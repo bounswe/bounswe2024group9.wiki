@@ -4,3 +4,14 @@ This page includes nice GitHub repositories we have found. We provide a link and
 Tensorflow is an open source software library which helps making graph-based computations faster.
 - It is used for both research and production at Google.
 - It is a math library used in machine learning and neural networks.
+
+## [AI model development at Stanford](https://github.com/EleutherAI/lm-evaluation-harness) (Kristina Trajkovski)
+As AI language models are more and more popular every day I was interested to see what the code and research behind the scenes look like. Some of the components and developed functionalities may be seen in this repository.
+
+
+## [Backgammon game's code](https://github.com/quasoft/backgammonjs) (Kristina Trajkovski)
+ I have been obsessed with this game lately - tavla in Turkish, so I looked for the algorithm and graphics which bring people together with this amazing traditional game.
+
+## [Music Memory Game](https://github.com/nlewis84/music-memory) (Kristina Trajkovski)
+A game developed for memorizing music parts together with their composer. It is used for training students in Texas for the UIL competitions.
+
