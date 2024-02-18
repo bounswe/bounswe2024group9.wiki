@@ -9,16 +9,16 @@ Note Taker: Eray Eroğlu
 ```
 
 ## Attendees
--  Mehmet Emin İpekdal
--  Mustafa Atak
--  Ahmet Burak Çiçek
--  Eray Eroğlu
--  Huriye Ceylin Gebeş
--  Halil Karabacak
--  Muhammet Berkay Keskin
--  Özgür Özerdem
--  Taha Topaloğlu
--  Kristina Trajkovski
+- [X] Mehmet Emin İpekdal
+- [X] Mustafa Atak
+- [ ] Ahmet Burak Çiçek
+- [X] Eray Eroğlu
+- [X] Huriye Ceylin Gebeş
+- [X] Halil Karabacak
+- [X] Muhammet Berkay Keskin
+- [X] Özgür Özerdem
+- [X] Taha Topaloğlu
+- [X] Kristina Trajkovski
 
 ## Agenda
 1. Review the issues and discuss about the progress of assigned tasks
