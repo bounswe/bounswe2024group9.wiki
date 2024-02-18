@@ -15,3 +15,6 @@ As AI language models are more and more popular every day I was interested to se
 ## [Music Memory Game](https://github.com/nlewis84/music-memory) (Kristina Trajkovski)
 A game developed for memorizing music parts together with their composer. It is used for training students in Texas for the UIL competitions.
 
+## [Chess Engine](https://github.com/official-stockfish/Stockfish) (Muhammet Berkay Keskin)
+Chess engine used in <a href = "https://lichess.org/">Lichess.<a/>
+
