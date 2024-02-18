@@ -1,23 +1,19 @@
-Introduction:
-
+## Introduction
 Hello this is my my personal wiki web page for CMPE352. My name is Özgür Özerdem and I am an Electrical and Electronics Engineering Student at Bogazici with a Minor of Computer Engineering. I am interested in Digital Design and specificly Hardware Accelerators and Hardware Software Co-Design.
 
-Skills:
+## Skills
+* Verilog
+* VHDL
+* Spice
+* Magic
+* Python
+* C
 
-Verilog 
-VHDL
-Spice
-Magic
-Python
-C
-Hardware Development
+## Personal Interests
+* Turkish Folk Music
+* Chess
+* Video Games
 
-Personal Interests:
-
-Turkish Folk Music
-Chess
-Video Games
-
-Contact:
-Email-ozgur.ozerdem@std.bogazici.edu.tr
-Github-baycici
+## Contact me
+* E-mail: [ozgur.ozerdem](ozgur.ozerdem@std.bogazici.edu.tr)
+* Github :baycici
