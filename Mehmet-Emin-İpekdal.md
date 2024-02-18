@@ -1,7 +1,13 @@
-## About
+## Introduction
 I am studying Computer Engineering at Boğaziçi University.
 
-## Contacts
+## Skills
+* Running, coding
+
+## Personal Interests
+* Running, coding
+
+## Contact me
 - Email: mehmet.ipekdal@boun.edu.tr
 - [Github](https://github.com/mehmeteminipekdal)
 - [LinkedIn](https://www.linkedin.com/in/emin-ipekdal-699a95280/)
