@@ -36,7 +36,7 @@ Note Taker: Eray Eroğlu
 | -------- | ------------ | ---------------- | ------------ |
 |Add weekly progress part to your personal page |Everyone |19/02/2024, 23:59|[issue-10](https://github.com/bounswe/bounswe2024group9/issues/10)|
 |Create the README file with our photo |Muhammet Berkay Keskin |19/02/2024, 23:59|[issue-3](https://github.com/bounswe/bounswe2024group9/issues/3)|
-|Edit the wiki page |Mustafa Atak - Eray Eroğlu |19/02/2024, 23:59|[issue-1](https://github.com/bounswe/bounswe2024group9/issues/1)|
+|Edit the wiki page |Mustafa Atak - Eray Eroğlu |19/02/2024, 23:59|[issue-8](https://github.com/bounswe/bounswe2024group9/issues/8)|
 
 ## Conclusions
 Next meeting will be on Tuestday, 20.02.2024.
