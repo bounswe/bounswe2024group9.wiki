@@ -39,4 +39,4 @@ Note Taker: Eray Eroğlu
 |Edit the wiki page |Mustafa Atak - Eray Eroğlu |19/02/2024, 23:59|[issue-8](https://github.com/bounswe/bounswe2024group9/issues/8)|
 
 ## Conclusions
-Next meeting will be on Tuestday, 20.02.2024.
+Next meeting will be on Tuesday, 20.02.2024.
