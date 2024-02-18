@@ -42,11 +42,11 @@ Note Taker: Mehmet Emin İpekdal
 ## Action Items
 
 | **Item** | **Responsible Person** | **Due Date** |
-| -------- | ------------ | ---------------- |
-|Add favorite Github repositories with explanation |Everyone |18/02/2024, 23:59|
-|Create your own Wiki page |Everyone |18/02/2024, 23:59|
-|Create the side bar |Taha Topaloğlu |18/02/2024, 23:59|
-|Create the README file with our photo |Muhammet Berkay Keskin |18/02/2024, 23:59|
-|Create the communication page with the weekly meeting time |Huriye Ceylin Gebeş |18/02/2024, 23:59|
+| -------- | ------------ | ---------------- | ------------ |
+|Add favorite Github repositories with explanation |Everyone |18/02/2024, 23:59|[issue-6](https://github.com/bounswe/bounswe2024group9/issues/6)|
+|Create your own Wiki page |Everyone |18/02/2024, 23:59|[issue-2](https://github.com/bounswe/bounswe2024group9/issues/2)|
+|Create the side bar |Taha Topaloğlu |18/02/2024, 23:59|[issue-4](https://github.com/bounswe/bounswe2024group9/issues/4)|
+|Create the README file with our photo |Muhammet Berkay Keskin |18/02/2024, 23:59|[issue-3](https://github.com/bounswe/bounswe2024group9/issues/3)|
+|Create the communication page with the weekly meeting time |Huriye Ceylin Gebeş |18/02/2024, 23:59|[issue-5](https://github.com/bounswe/bounswe2024group9/issues/5)|
 |Open all the issues discussed in the meeting |Yiğit Kağan Poyrazoğlu |18/02/2024, 23:59|
-|Add the labels to all opened issues |Kristina Trajkovski |18/02/2024, 23:59|
+|Add the labels to all opened issues |Kristina Trajkovski |18/02/2024, 23:59|[issue-1](https://github.com/bounswe/bounswe2024group9/issues/1)|
