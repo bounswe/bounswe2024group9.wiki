@@ -21,6 +21,7 @@
 - [Taha Topaloğlu](https://github.com/bounswe/bounswe2024group9/wiki/Taha-Topalo%C4%9Flu)
 - [Emin İpekdal](https://github.com/bounswe/bounswe2024group9/wiki/Mehmet-Emin-İpekdal)
 - [Eray Eroğlu](https://github.com/bounswe/bounswe2024group9/wiki/Eray-Ero%C4%9Flu)
+- [Halil Karabacak](https://github.com/bounswe/bounswe2024group9/wiki/Halil-Karabacak)
 
 </details>
 
