@@ -18,3 +18,14 @@ Hi! Welcome to my personal wiki web page for CMPE352. My name is Berkay. I am cu
 * E-mail: [keskinberkay30@gmail.com](mailto:keskinberkay30@gmail.com?)
 * LinkedIn:[Muhammet Berkay Keskin](https://www.linkedin.com/in/muhammet-berkay-keskin-a9b0b321b/)
 
+Here you can find weekly effort reports of Muhammet Berkay Keskin:
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Create a personal wiki page|20 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Create ReadMe for the repository|30 mins|Documentation, Design| [#3](https://github.com/bounswe/bounswe2024group9/issues/3) |
+| Share favorite repository|5 mins|Documentation| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
+| Add weekly progress|10 mins|Documentation| [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
+</details>
