@@ -17,6 +17,7 @@ Note Taker: Eray Eroğlu
 - [X] Halil Karabacak
 - [X] Muhammet Berkay Keskin
 - [X] Özgür Özerdem
+- [ ] Yiğit Kağan Poyrazoğlu
 - [X] Taha Topaloğlu
 - [X] Kristina Trajkovski
 
