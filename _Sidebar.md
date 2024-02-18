@@ -17,7 +17,7 @@
 - [Ceylin Gebes](https://github.com/bounswe/bounswe2024group9/wiki/Ceylin-Gebes)
 - [Muhammet Berkay Keskin](https://github.com/bounswe/bounswe2024group9/wiki/Muhammet-Berkay-Keskin)
 - [Mustafa Atak](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak)
-- [Kristina Trajkovski](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski)
+- [Kristina Trajkovski](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski) *(Communicator)*
 - [Taha Topaloğlu](https://github.com/bounswe/bounswe2024group9/wiki/Taha-Topalo%C4%9Flu)
 - [Emin İpekdal](https://github.com/bounswe/bounswe2024group9/wiki/Mehmet-Emin-İpekdal)
 
