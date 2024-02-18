@@ -23,6 +23,7 @@ Hey! I am Mehmet Emin İpekdal. I am from half Eskişehir half Samsun studying C
 * Running
 * Swimming
 * Travelling
+* Chess
 * Card Games
 
 ## Contact me
