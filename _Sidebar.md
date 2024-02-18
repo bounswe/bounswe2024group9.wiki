@@ -57,7 +57,7 @@
 
 <details>
 
-**<summary>Group Members</summary>**
+
 <details>
 
  <summary>Taha Topaloğlu</summary>
