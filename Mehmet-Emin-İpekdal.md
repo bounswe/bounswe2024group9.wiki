@@ -1,11 +1,29 @@
 ## Introduction
-I am studying Computer Engineering at Boğaziçi University.
+
+<tr>
+    <td align = "center">
+      <img src = "https://github.com/bounswe/bounswe2024group9/assets/57192244/ce57a8e1-db95-4fb7-8e9c-3886f0a87b0a" width = 200px>
+    </td>
+</tr>
+<h3> 🚀  Who am I? </h3> 
+Hey! I am Mehmet Emin İpekdal. I am from half Eskişehir half Samsun studying Computer Engineering at Boğaziçi University in İstanbul, Türkiye. This is my personal page for the CMPE352 software engineering course. I want to be a soldier sometime later.
 
 ## Skills
-* Running, coding
+* Python
+* Java
+* C
+* C++
+* C#
+* SQL
+* React.js
+* HTML
+
 
 ## Personal Interests
-* Running, coding
+* Running
+* Swimming
+* Travelling
+* Card Games
 
 ## Contact me
 - Email: mehmet.ipekdal@boun.edu.tr
