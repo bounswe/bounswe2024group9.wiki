@@ -21,3 +21,5 @@ Chess engine used in <a href = "https://lichess.org/">Lichess.<a/>
 ## [Algorithms](https://github.com/TheAlgorithms) (Taha Topaloğlu)
 An open source repo for learning many different algorithms and data structures.
 
+## [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) (Ceylin Gebes)
+oh-my-zsh is an open-source, community-driven framework for managing your zsh configuration. It comes bundled with thousands of helpful functions, helpers, plugins and themes. I specifically like this repo since it has a well-organized structure, a detailed but easy-to-understand documentation, a guideline to those who want to contribute and an active issue management and issue labels. I think it is a great example to create a well-structured repository.
