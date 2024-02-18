@@ -41,7 +41,7 @@ Note Taker: Mehmet Emin İpekdal
 
 ## Action Items
 
-| **Item** | **Responsible Person** | **Due Date** |
+| **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ------------ |
 |Add favorite Github repositories with explanation |Everyone |18/02/2024, 23:59|[issue-6](https://github.com/bounswe/bounswe2024group9/issues/6)|
 |Create your own Wiki page |Everyone |18/02/2024, 23:59|[issue-2](https://github.com/bounswe/bounswe2024group9/issues/2)|
