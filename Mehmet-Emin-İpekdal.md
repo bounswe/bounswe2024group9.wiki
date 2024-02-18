@@ -37,12 +37,13 @@ Hey! I am Mehmet Emin İpekdal. I am from half Eskişehir half Samsun studying C
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- |
-| Attending Zoom Meeting | 1 hour | Communication |-|
+| Attending Weekly Meeting | 1 hour | Communication |-|
 | Taking Meeting Notes | 1 hour | Planning |-|
 | Discovering Repositories | 40 minutes | Documentation | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
 | Updating Wiki Side Bar Page | 20 minutes | Documentation | [#4](https://github.com/bounswe/bounswe2024group9/issues/4) | 
 | Creating My Own Wiki Page | 21 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
 | Adding Weekly Progress | 22 minutes | Documentation | [#10](https://github.com/bounswe/bounswe2024group9/issues/10) | 
 | Prepare Meeting Report Template | 23 minutes | Documentation | [#11](https://github.com/bounswe/bounswe2024group9/issues/11) | 
+| Attending Extra Meeting | 50 minutes | Communication |-|
 
 </details>
