@@ -40,14 +40,14 @@ Hey! I am Mehmet Emin İpekdal. I am from half Eskişehir half Samsun studying C
 | -------- | ------------ | ---------------- |  ---------------- |
 | Attending Weekly Meeting | 1 hour | Communication |-|
 | Taking Meeting Notes | 1 hour | Planning |-|
-| Discovering Repositories | 40 minutes | Documentation | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
-| Researching About Using Git | 45 minutes | Documentation | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
-| Updating Wiki Side Bar Page | 20 minutes | Documentation | [#4](https://github.com/bounswe/bounswe2024group9/issues/4) | 
-| Creating My Own Wiki Page | 21 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
-| Adding Weekly Progress | 22 minutes | Documentation | [#10](https://github.com/bounswe/bounswe2024group9/issues/10) | 
-| Prepare Meeting Report Template | 23 minutes | Documentation | [#11](https://github.com/bounswe/bounswe2024group9/issues/11) | 
-| Prepare Weekly Effort Template | 19 minutes | Documentation | [#12](https://github.com/bounswe/bounswe2024group9/issues/12) | 
-| Creating Repository Research Page | 7 minutes | Documentation | [#9](https://github.com/bounswe/bounswe2024group9/issues/9) | 
+| Discovering Repositories | 40 minutes | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
+| Researching About Using Git | 45 minutes | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
+| Creating Repository Research Page | 10 minutes | Documentation | [#9](https://github.com/bounswe/bounswe2024group9/issues/9) | 
+| Updating Wiki Side Bar Page | 11 minutes | Documentation | [#4](https://github.com/bounswe/bounswe2024group9/issues/4) | 
+| Creating My Own Wiki Page | 12 minutes | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Adding Weekly Progress of Mine | 13 minutes | Documentation | [#10](https://github.com/bounswe/bounswe2024group9/issues/10) | 
+| Prepare Meeting Report Template | 14 minutes | Documentation | [#11](https://github.com/bounswe/bounswe2024group9/issues/11) | 
+| Prepare Weekly Effort Template | 15 minutes | Documentation | [#12](https://github.com/bounswe/bounswe2024group9/issues/12) | 
 | Attending Extra Meeting | 50 minutes | Communication |-|
 
 </details>
