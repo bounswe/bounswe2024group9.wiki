@@ -22,14 +22,18 @@ Note Taker:
 - [ ] Kristina Trajkovski
 
 ## Agenda
+1. Discuss and state what to discuss in meeting.
+2. Update these placeholders in the actual note taking.
 
 ## Discussions
+- State what have done.
+- Example: weekly meeting time has been discussed and decided that the meeting day and time is Thursday, at 20:00.
 
 ## Action Items
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
-| - | - | - | - |
-| | | | | |
+| -------- | ------------ | ---------------- |
+|Example task for everyone. |Everyone |18/02/2024, 23:59|
 | | | | | |
 | | | | | |
 
