@@ -1,5 +1,5 @@
 ## Introduction
-Hello there! I'm Taha, currently a senior year student in computer engineering. This is my personal wiki page for Cmpe 352 and I'm looking forward to working with my group and learning how to manage software projects with teams.
+Hello there! I'm Taha, currently a senior year student in computer engineering. This is my personal wiki page for Cmpe 352 and I'm looking forward to working with my group and learning how to manage software projects with a team.
 
 ## Skills 
 * Python
