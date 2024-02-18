@@ -55,6 +55,20 @@
 
 </details>
 
+<details>
+
+**<summary>Group Members</summary>**
+<details>
+
+ <summary>Taha Topaloğlu</summary>
+
+   * [Introduction](https://github.com/bounswe/bounswe2024group9/wiki/Taha-Topalo%C4%9Flu#introduction)
+   * [Skills](https://github.com/bounswe/bounswe2024group9/wiki/Taha-Topalo%C4%9Flu#skills)
+   * [Personal Interests](https://github.com/bounswe/bounswe2024group9/wiki/Taha-Topalo%C4%9Flu#personal-interests)
+   * [Contact Info](https://github.com/bounswe/bounswe2024group9/wiki/Taha-Topalo%C4%9Flu#contact-me)
+</details>
+
+
 
 
 </details>
