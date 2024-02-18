@@ -1,4 +1,3 @@
-# Communication Plan
 ## Meeting Schedule
 | **Purpose** | **Frequency** | **Time & Date** | **Delivery Method** | **Location** | **Attendees** |
 | ----------- | ------------- | --------------- | ------------------- | ------------ | ------------- |
