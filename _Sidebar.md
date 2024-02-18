@@ -49,7 +49,7 @@
    * [Skills](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#skills)
    * [Personal Interests](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#personal-interests)
    * [Contact Info](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#contact-me)
-   * [Personal Progress](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#personal-progress)
+   * [Weekly Progress](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#personal-progress)
 
 </details>
 
