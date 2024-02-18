@@ -14,7 +14,7 @@ Note Taker: Mehmet Emin İpekdal
 - [ ] Ahmet Burak Çiçek
 - [X] Eray Eroğlu
 - [X] Huriye Ceylin Gebeş
-- [ ] Halil Karabacak
+- [X] Halil Karabacak
 - [X] Muhammet Berkay Keskin
 - [ ] Özgür Özerdem
 - [X] Yiğit Kağan Poyrazoğlu
