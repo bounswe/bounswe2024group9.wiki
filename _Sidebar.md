@@ -55,9 +55,6 @@
 
 </details>
 
-
-
-
 <details>
 
  <summary>Taha Topaloğlu</summary>
@@ -69,7 +66,8 @@
 </details>
 
 
-
-
 </details>
 
+***
+## Templates
+* [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
