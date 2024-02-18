@@ -77,5 +77,6 @@
 
 - [Repository Search](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
 
-## Templates
-* [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
+### 📑 Templates
+- [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
+- [Meeting Note Template](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Note-Template)
