@@ -7,7 +7,7 @@
 ## **Cmpe 352 Meeting Notes**
 
 - [Meeting Notes #1 - 15/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231)
-
+- [Meeting Notes #2 - 18/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%232)
 
 ***
 <details>
