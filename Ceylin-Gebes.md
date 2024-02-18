@@ -24,3 +24,20 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 * Github: [ceylingebes](https://github.com/ceylingebes)
 * E-mail: [huriye.gebes@std.bogazici.edu.tr](mailto:huriye.gebes@std.bogazici.edu.tr)
 * LinkedIn: [Ceylin Gebes](https://www.linkedin.com/in/ceylingebes/)
+
+## Weekly Efforts
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Schedule weekly meetings|10 mins|Planning| None | 
+| Schedule extra meeting for Week 1|10 mins|Planning| None |
+| Include missing team members to communication channels|40 mins|Communication| None | 
+| Attend weekly meeting|1 hour|Communication| None | 
+| Create a personal wiki page|30 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) |  
+| Discover interesting repositories|30 mins|Research| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
+| Attend extra meeting|40 mins|Communication| None |  
+| Add weekly efforts section to personal wiki page|20 mins|Documentation| [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
+| Create communication plan|20 mins|Planning| [#5](https://github.com/bounswe/bounswe2024group9/issues/5) | 
+</details>
