@@ -1,0 +1,37 @@
+## Introduction
+![Little Kristina (1)](https://github.com/bounswe/bounswe2024group9/assets/68972243/f896a235-0e2e-4f1b-84e2-ff0cbf2a2711)
+
+Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia currently studying computer engineering at Boğaziçi University in Istanbul, Тürkiye. [I just love saying that complicated sentence :)] This is my personal page for the CMPE352 software engineering course. I am very passionate about problem solving, project management, and exploring new areas of coding in general, so I am very excited to see what this year has in store for me. My goal is to land a job which would keep my brain connected at all times, or in other words, shower me with project opportunities while in an innovative environment. I believe this course will be one of the most educating ones in my academic life so **let's dive in wooo!**
+
+## Skills
+* Python
+* Java
+* C
+* C++
+* SQL
+* Flask
+* HTML
+
+## Personal Interests
+* Dancing (very very very passionate)
+* Travelling
+* Card Games
+* Board Games
+* Exploring restaurants in Istanbul
+
+## Contact Me
+* GitHub: [kristinatrajkovski](https://github.com/kristinatrajkovski)
+* E-mail: [trajkovskikristina@gmail.com](mailto:trajkovskikristina@gmail.com)
+* LinkedIn: [Kristina Trajkovski](https://www.linkedin.com/in/kristina-trajkovski)
+
+## Personal Progress
+### Week 1:
+* Gathered teammates' GitHub names and shared with the teaching staff as a communicator
+* Created labels for future use
+* Created personal wiki page
+* Watched videos on [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) , [how to create a wiki page](https://www.youtube.com/watch?v=ATVm6ACERu8&list=PLLFyoSxIy_FO-nHmJe2hpJx5cAsorpaE7&index=5), and [how to navigate GitHub](https://www.youtube.com/watch?v=hrTQipWp6co)
+* Found some interesting public repositories: [AI model development at Stanford](https://github.com/EleutherAI/lm-evaluation-harness), [Backgammon game's code](https://github.com/quasoft/backgammonjs) (I have been obsessed with this game lately - tavla in Turkish), [Music Memory Game](https://github.com/nlewis84/music-memory)
+
+***
+
+***
