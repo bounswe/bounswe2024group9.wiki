@@ -32,3 +32,6 @@ When it comes to informing people about the helpful bots I wrote, most companies
 
 ## [Open3D](https://github.com/isl-org/Open3D/) (Halil Karabacak)
 Among the 3D data processing libraries, Open3D has been a well structured and maintained open source library. They encourage more people to open source development, it offers many modules such as internal renderer, cuda module to utilize your GPU etc. Once you get familiar with a module, you have become familiar with the structure of the most of the repository because they have strict rules of merge requests focusing not only functionality but also formatting.
+
+## [matplotlib](https://github.com/matplotlib/matplotlib/) (Özgür Özerdem)
+Even though it has a great amount of features and usages matplotlib is still great for everyday use. If you ever want to plot something I believe it is the easiest way.
