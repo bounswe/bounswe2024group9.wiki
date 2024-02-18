@@ -43,6 +43,19 @@
    * [Personal Interests](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak#want-to-know-me-more-i-love)
    * [Contact Info](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak#reach-me-out)
 </details>
+<details>
+ <summary>Kristina Trajkovski</summary>
+
+   * [Introduction](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#introduction)
+   * [Skills](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#skills)
+   * [Personal Interests](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#personal-interests)
+   * [Contact Info](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#contact-me)
+   * [Personal Progress](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#personal-progress)
+   * [Week 1](https://github.com/bounswe/bounswe2024group9/wiki/Kristina-Trajkovski#week-1)
+
+</details>
+
+
 
 </details>
 
