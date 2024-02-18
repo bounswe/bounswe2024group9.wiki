@@ -16,4 +16,4 @@ Hello this is my my personal wiki web page for CMPE352. My name is Özgür Özer
 
 ## Contact me
 * E-mail: [ozgur.ozerdem](ozgur.ozerdem@std.bogazici.edu.tr)
-* Github :baycici
+* Github: [github-profile](https://github.com/baycici) 
