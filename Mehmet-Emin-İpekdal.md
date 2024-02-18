@@ -27,7 +27,7 @@ Hey! I am Mehmet Emin İpekdal. I am from half Eskişehir half Samsun studying C
 * Card Games
 
 ## Contact me
-- Email: mehmet.ipekdal@boun.edu.tr
+- Email: mehmet.ipekdal@std.bogazici.edu.tr
 - [Github](https://github.com/mehmeteminipekdal)
 - [LinkedIn](https://www.linkedin.com/in/emin-ipekdal-699a95280/)
 
