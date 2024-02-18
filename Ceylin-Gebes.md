@@ -31,12 +31,13 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Schedule weekly meetings|10 mins|Planning| None | 
-| Schedule extra meeting for Week 1|10 mins|Planning| None |
-| Include missing team members to communication channels|40 mins|Communication| None | 
-| Attend weekly meeting|1 hour|Communication| None | 
-| Create a personal wiki page|40 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2), [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
-| Discover interesting repositories|30 mins|Research| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
-| Attend extra meeting|40 mins|Communication| None |
-| Create communication plan|20 mins|Planning| [#5](https://github.com/bounswe/bounswe2024group9/issues/5) | 
+| Schedule weekly meetings | 10 mins | Planning | None | 
+| Schedule extra meeting for Week 1 | 10 mins | Planning | None |
+| Include missing team members to communication channels | 40 mins | Communication | None | 
+| Make some research about [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) | 90 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+| Attend weekly meeting | 60 mins | Communication | None | 
+| Create a personal wiki page | 40 mins | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2), [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
+| Discover interesting repositories | 30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
+| Attend extra meeting | 40 mins | Communication | None |
+| Create communication plan | 20 mins | Planning | [#5](https://github.com/bounswe/bounswe2024group9/issues/5) | 
 </details>
