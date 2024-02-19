@@ -13,5 +13,5 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 
 
 # 📚 Our Personal Bests:
-[Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
+[Our Favourite Repositories](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
 _We think these repositories are worth mentioning!_
