@@ -2,7 +2,7 @@
 
 <summary><strong>🧑‍💻 Team Members</strong></summary>
 <br/>
-
+<details>
 - [Ceylin Gebes](https://github.com/bounswe/bounswe2024group9/wiki/Ceylin-Gebes)
 - [Muhammet Berkay Keskin](https://github.com/bounswe/bounswe2024group9/wiki/Muhammet-Berkay-Keskin)
 - [Mustafa Atak](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak)
@@ -19,9 +19,6 @@
 ### 📆 Planning
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
 
-### 📚 Research
-
-- [Repository Search](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
 
 ### 📑 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
