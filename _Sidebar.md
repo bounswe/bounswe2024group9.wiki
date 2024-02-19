@@ -1,8 +1,8 @@
 ### 🏡 [Home](https://github.com/bounswe/bounswe2024group9/wiki)
 
+<details>
 <summary><strong>🧑‍💻 Team Members</strong></summary>
 <br/>
-<details>
 - [Ceylin Gebes](https://github.com/bounswe/bounswe2024group9/wiki/Ceylin-Gebes)
 - [Muhammet Berkay Keskin](https://github.com/bounswe/bounswe2024group9/wiki/Muhammet-Berkay-Keskin)
 - [Mustafa Atak](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak)
