@@ -16,6 +16,6 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 |----|--------|------|
 | Create personal introduction page | ~30 min (1 & 2) | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) |
 | Add weekly tasks | ~30 min (1 & 2) | [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |
-| Share favorite repo | TBD | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
+| Share favorite repo | 5 min | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
 
 </details>
