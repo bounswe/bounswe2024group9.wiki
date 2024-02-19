@@ -36,7 +36,7 @@ There is a youtube video if you want more details about me!
 
 
 ***
-Here is hwhat did I do this week in weeeks!:
+Here is what did I do week to weeks:
 <details>
 <summary><strong>Week 1</strong></summary>
 
