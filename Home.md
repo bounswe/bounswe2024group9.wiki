@@ -1,15 +1,17 @@
-Welcome to the GROUP 9 wiki!
+Welcome to the GROUP 9 Wiki!
 
-## About Us
-We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 course together.
+# About Us
+We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 course together. When it comes to team work, you can trust us to complete this job with the highest quality.
 
-## 🗉 Meeting Notes
+
+# About Our Project:
+*Stay tuned for developments and prepare to be fascinated.*
+
+# 🗉 Meeting Notes:
 - [Meeting Notes #1 - 15/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231)
 - [Meeting Notes #2 - 18/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%232)
 
 
-
-
-## :books: Our Personal Bests!:
+# :books: Our Personal Bests:
 [Our Favourite Repositories](https://github.com/bounswe/bounswe2018group9/wiki/Our-Favorite-Repositories)
 _We think these repositories are worth mentioning!_
