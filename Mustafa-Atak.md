@@ -36,3 +36,14 @@ There is a youtube video if you want more details about me!
 
 
 ***
+Here is hwhat did I do this week in weeeks!:
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | 
+| Create a personal wiki page|30 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Organize the main wiki page|Not done yet|Documentation, Design| [#3](https://github.com/bounswe/bounswe2024group9/issues/8) |
+| Share favorite repository|5 mins|Documentation| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
+| Add weekly progress|5 mins|Documentation| [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
+</details>
