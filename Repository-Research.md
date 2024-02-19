@@ -38,3 +38,6 @@ Even though it has a great amount of features and usages matplotlib is still gre
 
 ## [sentdex](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research) (Eray Eroğlu)
 I love this repository because he codes very enjoyable programs, I can guarantee that you will see projects that you don't expect. Packed with clear explanations, helpful comments, and real-world projects, this repository make learning Python feel like a fun. Updates keeps things fresh and practical examples keeps you engaged into the learning process. 
+
+## [revanced](https://github.com/revanced) (Yigit Kagan Poyrazoglu)
+Revanced is an application suite that utilizes the API of corresponding applications to bypass several features of the official applications in order to provide convenience for the user. Most common and prevalent use case is to block Youtube ads and add extra functionality such as SponsorBlock. I need not explain why I like this repo. 
