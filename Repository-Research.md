@@ -35,3 +35,6 @@ Among the 3D data processing libraries, Open3D has been a well structured and ma
 
 ## [matplotlib](https://github.com/matplotlib/matplotlib/) (Özgür Özerdem)
 Even though it has a great amount of features and usages matplotlib is still great for everyday use. If you ever want to plot something I believe it is the easiest way.
+
+##[sentdex](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
+I love this repository because he codes very enjoyable programs, I can guarantee that you will see projects that you don't expect. Packed with clear explanations, helpful comments, and real-world projects, this repository make learning Python feel like a fun. Updates keeps things fresh and practical examples keeps you engaged into the learning process. 
