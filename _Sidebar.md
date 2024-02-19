@@ -1,6 +1,5 @@
 ### 🏡 [Home](https://github.com/bounswe/bounswe2024group9/wiki)
 
-<details>
 <summary><strong>🧑‍💻 Team Members</strong></summary>
 <br/>
 
