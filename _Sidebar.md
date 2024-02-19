@@ -18,7 +18,6 @@
 
 </details>
 
-***
 
 ### 📆 Planning
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
