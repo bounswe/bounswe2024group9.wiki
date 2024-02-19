@@ -1,8 +1,5 @@
 ### 🏡 [Home](https://github.com/bounswe/bounswe2024group9/wiki)
 
-<details>
-<summary><strong>📝 Meeting Notes</strong></summary>
-<br/>
 
 </details>
 
@@ -25,10 +22,6 @@
 
 ### 📆 Planning
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
-
-### 📚 Research
-
-- [Repository Search](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
 
 ### 📑 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
