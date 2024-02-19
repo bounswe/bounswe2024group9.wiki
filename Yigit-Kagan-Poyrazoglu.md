@@ -1,4 +1,3 @@
-# Yiğit Kağan Poyrazoğlu
 ## Introduction
 Hello there! I'm Yiğit Kağan, currently enrolled at the Computer Engineering program at Bogazici University. 
 ## Skills
