@@ -4,10 +4,6 @@
 <summary><strong>📝 Meeting Notes</strong></summary>
 <br/>
 
-**CMPE 352**
-- [Meeting Notes #1 - 15/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231)
-- [Meeting Notes #2 - 18/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%232)
-
 </details>
 
 <details>
