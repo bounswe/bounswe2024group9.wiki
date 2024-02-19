@@ -17,3 +17,17 @@ Hello this is my my personal wiki web page for CMPE352. My name is Özgür Özer
 ## Contact me
 * E-mail: [ozgur.ozerdem](ozgur.ozerdem@std.bogazici.edu.tr)
 * Github: [baycici](https://github.com/baycici) 
+
+## Weekly Progress
+
+<details>
+<summary><strong>Week 1</strong></summary>
+
+| **Task** | **Duration** | **Type of Work** | 
+| -------- | ------------ | ---------------- |
+| personal wiki page created | 30 mins | Documentation | 
+| watched video on github | 20 mins | research | 
+
+
+***
+
