@@ -1,12 +1,6 @@
 ### 🏡 [Home](https://github.com/bounswe/bounswe2024group9/wiki)
 
 <details>
-<summary><strong>📝 Meeting Notes</strong></summary>
-<br/>
-
-</details>
-
-<details>
 <summary><strong>🧑‍💻 Team Members</strong></summary>
 <br/>
 
