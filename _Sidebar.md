@@ -1,8 +1,15 @@
 ### 🏡 [Home](https://github.com/bounswe/bounswe2024group9/wiki)
 
 <details>
+<summary><strong>📝 Meeting Notes</strong></summary>
+<br/>
+
+</details>
+
+<details>
 <summary><strong>🧑‍💻 Team Members</strong></summary>
 <br/>
+
 - [Ceylin Gebes](https://github.com/bounswe/bounswe2024group9/wiki/Ceylin-Gebes)
 - [Muhammet Berkay Keskin](https://github.com/bounswe/bounswe2024group9/wiki/Muhammet-Berkay-Keskin)
 - [Mustafa Atak](https://github.com/bounswe/bounswe2024group9/wiki/Mustafa-Atak)
@@ -11,6 +18,7 @@
 - [Emin İpekdal](https://github.com/bounswe/bounswe2024group9/wiki/Mehmet-Emin-İpekdal)
 - [Eray Eroğlu](https://github.com/bounswe/bounswe2024group9/wiki/Eray-Ero%C4%9Flu)
 - [Halil Karabacak](https://github.com/bounswe/bounswe2024group9/wiki/Halil-Karabacak)
+
 </details>
 
 ***
@@ -18,6 +26,9 @@
 ### 📆 Planning
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
 
+### 📚 Research
+
+- [Repository Search](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
 
 ### 📑 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
