@@ -8,7 +8,7 @@ Hello this is my my personal wiki web page for CMPE352. My name is Özgür Özer
 * Magic
 * Python
 * C
-
+* Assembly
 ## Personal Interests
 * Turkish Folk Music
 * Chess
