@@ -5,7 +5,7 @@ Hello there! I'm Yiğit Kağan, currently enrolled at the Computer Engineering p
 - Some not-so-common [programming] languages (SystemVerilog, RISC-V Assembly)
 ## Personal Interests
 - I enjoy classical music from Europe and Middle East. 
-- I like reading, watching and playing stuff. Pretty much the standard for your average 21st century citizen.
+- I like reading, watching and playing stuff.
 ## Contact Me
 yigit.poyrazoglu@std.bogazici.edu.tr
 ## Weekly Progress
