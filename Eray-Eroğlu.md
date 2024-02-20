@@ -1,5 +1,5 @@
 ## Introduction
-Hi, I am Eray and this is my wiki page for CMPE352 and CMPE451 courses. As you can guess, I am a junior computer engineering student at Bogazici University. I am interested in machine learning and LLMs, also I worked on backend development. I will keep other boring stuff to next sections and mention about my hobbies. I love football and basketball, spend so much time by watching matches. Also I am a sci-fi geek, I read or watch anything involving a machine/AI (or even something stranger) taking over the world. If you wanna learn more about me, you can check my [twitter likes](https://twitter.com/eray_eroglu_/likes)
+Hi, I am Eray and this is my wiki page for CMPE352 and CMPE451 courses. As you can guess, I am a junior computer engineering student at Bogazici University. I am interested in machine learning and LLMs, also I spend some time on backend development.
 
 ## Skills
 * Python
