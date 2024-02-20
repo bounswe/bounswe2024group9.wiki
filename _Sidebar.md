@@ -16,6 +16,7 @@
 - [Eray Eroğlu](https://github.com/bounswe/bounswe2024group9/wiki/Eray-Ero%C4%9Flu)
 - [Halil Karabacak](https://github.com/bounswe/bounswe2024group9/wiki/Halil-Karabacak)
 - [Yigit Kagan Poyrazoglu](https://github.com/bounswe/bounswe2024group9/wiki/Yigit-Kagan-Poyrazoglu)
+- [Ahmet Burak Çiçek](https://github.com/bounswe/bounswe2024group9/wiki/Ahmet-Burak-%C3%87i%C3%A7ek)
 </details>
 
 
