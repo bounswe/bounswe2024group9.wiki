@@ -6,6 +6,8 @@ Hello there! I'm Yiğit Kağan, currently enrolled at the Computer Engineering p
 ## Personal Interests
 - I enjoy classical music from Europe and Middle East. 
 - I like reading, watching and playing stuff.
+![](https://github.com/bounswe/bounswe2024group9/assets/75302945/db5d6274-4e7b-4157-82bf-c3647b7bca39)
+
 ## Contact Me
 yigit.poyrazoglu@std.bogazici.edu.tr
 ## Weekly Progress
