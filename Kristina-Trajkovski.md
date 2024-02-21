@@ -29,13 +29,23 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 <details>
 <summary><strong>Week 1</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
-| Gathered teammates' GitHub names and shared with the teaching staff as a communicator |~20 mins |Communication| N/A
-| Created labels for future use|~15 mins | Design/Documentation | [#1](https://github.com/bounswe/bounswe2024group9/issues/1)
-| Created personal wiki page | ~25 mins | Design/Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) , [#10](https://github.com/bounswe/bounswe2024group9/issues/10)
-|Watched videos on [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) , [how to create a wiki page](https://www.youtube.com/watch?v=ATVm6ACERu8&list=PLLFyoSxIy_FO-nHmJe2hpJx5cAsorpaE7&index=5), and [how to navigate GitHub](https://www.youtube.com/watch?v=hrTQipWp6co) | ~1.5 hrs | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
-|Found some interesting public repositories: [AI model development at Stanford](https://github.com/EleutherAI/lm-evaluation-harness), [Backgammon game's code](https://github.com/quasoft/backgammonjs) (I have been obsessed with this game lately - tavla in Turkish), [Music Memory Game](https://github.com/nlewis84/music-memory)| ~30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Gathered teammates' GitHub names and shared with the teaching staff as a communicator |~20 mins |~20 mins |Communication| N/A
+| Created labels for future use|~20 mins |~15 mins | Design/Documentation | [#1](https://github.com/bounswe/bounswe2024group9/issues/1)
+| Created personal wiki page |~30 mins | ~25 mins | Design/Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2) , [#10](https://github.com/bounswe/bounswe2024group9/issues/10)
+|Watched videos on [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) , [how to create a wiki page](https://www.youtube.com/watch?v=ATVm6ACERu8&list=PLLFyoSxIy_FO-nHmJe2hpJx5cAsorpaE7&index=5), and [how to navigate GitHub](https://www.youtube.com/watch?v=hrTQipWp6co) |~1hr | ~1.5 hrs | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+|Found some interesting public repositories: [AI model development at Stanford](https://github.com/EleutherAI/lm-evaluation-harness), [Backgammon game's code](https://github.com/quasoft/backgammonjs) (I have been obsessed with this game lately - tavla in Turkish), [Music Memory Game](https://github.com/nlewis84/music-memory)|~30 mins | ~30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+
+
+</details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Searched for a new GitHub repository to share - one with a nice ReadMe, contributions, Wiki page etc. | ~1hr | ~40 mins | Research | [#4](https://github.com/bounswe/bounswe2024group9/issues/14)
 
 
 </details>
