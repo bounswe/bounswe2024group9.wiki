@@ -45,7 +45,7 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Searched for a new GitHub repository to share - one with a nice ReadMe, contributions, Wiki page etc. | ~1hr | ~40 mins | Research | [#4](https://github.com/bounswe/bounswe2024group9/issues/14)
+| Searched for a new GitHub repository to share - one with a nice ReadMe, contributions, Wiki page etc. Chose [Uber - NullAway](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research#uber---nullaway-kristina-trajkovski) | ~1hr | ~40 mins | Research | [#4](https://github.com/bounswe/bounswe2024group9/issues/14)
 
 
 </details>
