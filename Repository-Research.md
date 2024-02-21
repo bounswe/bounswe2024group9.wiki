@@ -5,15 +5,14 @@ Tensorflow is an open source software library which helps making graph-based com
 - It is used for both research and production at Google.
 - It is a math library used in machine learning and neural networks.
 
-## [AI model development at Stanford](https://github.com/EleutherAI/lm-evaluation-harness) (Kristina Trajkovski)
-As AI language models are more and more popular every day I was interested to see what the code and research behind the scenes look like. Some of the components and developed functionalities may be seen in this repository.
+## [Uber - NullAway](https://github.com/uber/NullAway) (Kristina Trajkovski)
+While checking out code of my mostly used apps I came across Uber and some of its different repos. The one that caught my eye was NullAway solely because it is a tool to remove NullPointerExceptions. It seemed very simple and unnecessary when I first took a look at the title, but seeing all the code and work done in the repository strongly convinced me otherwise. 
 
-
-## [Backgammon game's code](https://github.com/quasoft/backgammonjs) (Kristina Trajkovski)
- I have been obsessed with this game lately - tavla in Turkish, so I looked for the algorithm and graphics which bring people together with this amazing traditional game.
-
-## [Music Memory Game](https://github.com/nlewis84/music-memory) (Kristina Trajkovski)
-A game developed for memorizing music parts together with their composer. It is used for training students in Texas for the UIL competitions.
+Why did I choose this repo?
+- It represents minor but crucial fixes of code used across apps which we use every day
+- Its ReadMe is very descriptive and engaging (contains instructions for installation, overview across different platforms, code examples, contact information, and license details)
+- The sidebar on the Wiki page is nicely structured and contains the most important headlines
+- The Wiki pages contain detailed information on the errors inspected and solved, the new messages, code examples, map examples etc.
 
 ## [Chess Engine](https://github.com/official-stockfish/Stockfish) (Muhammet Berkay Keskin)
 Chess engine used in <a href = "https://lichess.org/">Lichess.<a/>
