@@ -61,7 +61,7 @@ Note Taker: Mustafa Atak
 |Estimated time will be added to previous issues | Not Assigned |25/02/2024, 23:59| Not Open |
 |Open the jobs assigned to everyone personally | Everyone |25/02/2024, 23:59| Not Open |
 |Issue template will open | Taha Topaloğlu |24/02/2024, 23:59| Not Open |
-|Meeting notes will be in reverse order | Mustafa Atak |24/02/2024, 23:59| [#Issue 17](https://github.com/bounswe/bounswe2024group9/issues/17)
+|Meeting notes will be in reverse order | Mustafa Atak |24/02/2024, 23:59| [#Issue 17](https://github.com/bounswe/bounswe2024group9/issues/17) |
 |Templates will be updated |Kristina Trajkovski |25/02/2024, 23:59| Not Open |
 |Update Weekly Effort format on personal Wiki page |Everyone |25/02/2024, 23:59| Not Open |
 
