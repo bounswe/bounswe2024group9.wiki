@@ -8,8 +8,9 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 *Stay tuned for developments and prepare to be fascinated.*
 
 # 📓 Meeting Notes:
-- [Meeting Notes #1 - 15/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231)
+- [Meeting Notes #3 - 22/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%233)
 - [Meeting Notes #2 - 18/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%232)
+- [Meeting Notes #1 - 15/02/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231)
 
 
 # 📚 Our Personal Bests:
