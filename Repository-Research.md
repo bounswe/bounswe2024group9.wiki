@@ -14,8 +14,8 @@ Why did I choose this repo?
 - The sidebar on the Wiki page is nicely structured and contains the most important headlines
 - The Wiki pages contain detailed information on the errors inspected and solved, the new messages, code examples, map examples etc.
 
-## [Chess Engine](https://github.com/official-stockfish/Stockfish) (Muhammet Berkay Keskin)
-Chess engine used in <a href = "https://lichess.org/">Lichess.<a/>
+## [Stockfish](https://github.com/official-stockfish/Stockfish) (Muhammet Berkay Keskin)
+Stockfish is an open source chess engine and it is one of the bests of its area. It is fascinating to see the code behind a chess engine that this powerful. So many developers' contributions on the repository makes it even better everyday. The design of the repository is pretty self-explanatory. Readme of Stockfish is designed in a way that it not only teaches you how to use Stockfish but also helps developing your own engine by being able to play with your own chess engine.
 
 ## [Algorithms](https://github.com/TheAlgorithms) (Taha Topaloğlu)
 An open source repo for learning many different algorithms and data structures.
