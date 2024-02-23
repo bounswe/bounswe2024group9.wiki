@@ -37,6 +37,6 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
-| Explain favorite reposiyory in terms of wiki and readme pages| 15 mins |10 mins|Documentation fix| [](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Explain favorite repository in terms of wiki and readme pages| 15 mins |10 mins|Documentation fix| [](https://github.com/bounswe/bounswe2024group9/issues/2) | 
 | Add estimated duration to tasks| 5 mins  |5 mins|Documentation fix| [](https://github.com/bounswe/bounswe2024group9/issues/3) |
 </details>
