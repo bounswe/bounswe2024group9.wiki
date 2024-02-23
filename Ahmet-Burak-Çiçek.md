@@ -19,15 +19,15 @@ E-mail:ahmetcicekk006@gmail.com
 <details>
 <summary><strong>Week 1</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
-| Create a personal wiki page|15 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/12) | 
+| **Task** | **Estimated Duration** | Actual Duration | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | ---------------- |
+| Create a personal wiki page| 15 mins | 15 mins |Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
 </details>
 
 <details>
 <summary><strong>Week 2</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
-| Take a course on how to use git/github|11 hours|Research| [#12](https://github.com/bounswe/bounswe2024group9/issues/12) | 
+| **Task** | **Estimated Duration** | Actual Duration | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- |  ---------------- | ---------------- |
+| Take a course on how to use git/github|6 hours |11 hours|Research| [#12](https://github.com/bounswe/bounswe2024group9/issues/12) | 
 </details>
