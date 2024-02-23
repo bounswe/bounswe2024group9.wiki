@@ -7,8 +7,10 @@ Hi,I am Burak,a third-year computer science student at Bogazici University.
 # Personal Interests
 I am interested in competitive programming.It is by far my favourite free-time activity.I regularly code on Leetcode and Codeforces.Apart from that,I want to pursue a career in embedded system design.
 
-# Contact me
+# Contact Me
 E-mail:ahmetcicekk006@gmail.com
+
+# Weekly Effort
 
 <details>
 <summary><strong>Week 1</strong></summary>
