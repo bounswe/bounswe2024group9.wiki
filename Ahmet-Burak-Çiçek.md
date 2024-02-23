@@ -1,4 +1,4 @@
-Hi,I am Burak,a third-year computer science student at Bogazici University.This is my wiki for CMPE352 course
+Hi,I am Burak,a third-year computer science student at Bogazici University.This is my wiki page for CMPE352 course
 
 
 # Skills
