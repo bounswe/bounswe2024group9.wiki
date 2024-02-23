@@ -1,4 +1,4 @@
-Hi,I am Burak,a third-year computer science student at Bogazici University.
+Hi,I am Burak,a third-year computer science student at Bogazici University.This is my wiki for CMPE352 course
 
 
 # Skills
@@ -22,6 +22,7 @@ E-mail:ahmetcicekk006@gmail.com
 | **Task** | **Estimated Duration** | Actual Duration | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | ---------------- |
 | Create a personal wiki page| 15 mins | 15 mins |Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Search for interesting repositories| 15 mins | 20 mins |Research| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) | 
 </details>
 
 <details>
