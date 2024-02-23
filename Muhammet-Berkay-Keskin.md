@@ -22,10 +22,10 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 <details>
 <summary><strong>Week 1</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
-| Create a personal wiki page|20 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
-| Create ReadMe for the repository|30 mins|Documentation, Design| [#3](https://github.com/bounswe/bounswe2024group9/issues/3) |
-| Share favorite repository|5 mins|Documentation| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
-| Add weekly progress|10 mins|Documentation| [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Create a personal wiki page| 30 mins |20 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Create ReadMe for the repository| 60 mins  |50 mins|Documentation, Design| [#3](https://github.com/bounswe/bounswe2024group9/issues/3) |
+| Share favorite repository| 5 mins |5 mins|Documentation| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
+| Add weekly progress| 10 mins |10 mins|Documentation| [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
 </details>
