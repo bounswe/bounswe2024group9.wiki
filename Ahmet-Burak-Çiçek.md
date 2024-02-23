@@ -17,7 +17,7 @@ E-mail:ahmetcicekk006@gmail.com
 
 | **Task** | **Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | 
-| Create a personal wiki page|15 mins|Documentation| [#12](https://github.com/bounswe/bounswe2024group9/issues/12) | 
+| Create a personal wiki page|15 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/12) | 
 </details>
 
 <details>
