@@ -1,4 +1,4 @@
-Welcome to the GROUP 9 Wiki!
+# Welcome to the GROUP 9 Wiki!
 
 # About Us
 We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 course together. When it comes to team work, you can trust us to complete this job with the highest quality.
