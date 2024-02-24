@@ -57,8 +57,9 @@ Here is what did I do week to weeks:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Searching a new better organized and documented github page  | ~1hr | 40 mins | Research | [#26](https://github.com/bounswe/bounswe2024group9/issues/26)
+| Searching a new better organized and documented github page  | ~1hr | 30 mins | Research | [#26](https://github.com/bounswe/bounswe2024group9/issues/26)
 | Updating own wiki page added photo, aligned it etc. | ~15mins | 10 mins | Minor fix, design |  [#27](https://github.com/bounswe/bounswe2024group9/issues/27)
 | Put meeting notes under Meeting Notes #3 and organize it according to the issues | ~15mins | 1 hour | Documentation | Not assigned
+| Keep track of everyone's tasks related to updating the favorite repo | ~2 days | Not completed | Documentation | Not assigned
 
 </details>
