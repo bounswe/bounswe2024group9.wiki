@@ -18,11 +18,11 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 <details>
 <summary><strong>Week 1</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
-| Make some research about [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) | 90 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
-| Attend weekly meeting | 60 mins | Communication | None | 
-| Create a personal wiki page | 40 mins | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2), [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
-| Discover interesting repositories | 30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
-| Attend extra meeting | 20 mins | Communication | None |
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ |------------ |  ---------------- |  ---------------- | 
+| Make some research about [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) | 90 mins | 45 mins |Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+| Attend weekly meeting | 60 mins | 60 mins | Communication | None | 
+| Create a personal wiki page | 40 mins | 20 mins | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2), [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
+| Discover interesting repositories | 30 mins | 45 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
+| Attend extra meeting | 20 mins | 20 mins |Communication | None |
 </details>
