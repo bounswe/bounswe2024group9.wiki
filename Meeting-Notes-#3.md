@@ -58,7 +58,7 @@ Note Taker: Mustafa Atak
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ------------ |
 |Favorite repos will not be based on personal tastes and will be updated accordingly| Everyone |25/02/2024, 23:59| [Issue #28](https://github.com/bounswe/bounswe2024group9/issues/28) |
-|Estimated time will be added to previous issues | Not Assigned |25/02/2024, 23:59| Not Open |
+|Estimated time will be added to previous issues | Halil Karabacak |25/02/2024, 23:59| Not Open |
 |Open the jobs assigned to everyone personally | Everyone |25/02/2024, 23:59| Not Open |
 |Issue template will open | Taha Topaloğlu |24/02/2024, 23:59| Not Open |
 |Meeting notes will be in reverse order | Mustafa Atak |24/02/2024, 23:59| [#Issue 17](https://github.com/bounswe/bounswe2024group9/issues/17) |
