@@ -32,9 +32,6 @@ Why I chose this repo:
 * Although it does not have a daily or weekly update, comprehensive issue tasks have been opened, which has been very successful for the organization.
 
 
-## [TempleOS](https://github.com/cia-foundation/TempleOS/) (Halil Karabacak)
-“An idiot admires complexity, a genius admires simplicity, a physicist tries to make it simple, for an idiot anything the more complicated it is the more he will admire it, if you make something so clusterfucked he can't understand it he's gonna think you're a god cause you made it so complicated nobody can understand it. That's how they write journals in Academics, they try to make it so complicated people think you're a genius” - Terry A. Davis. He was and always will be greatest programmer ever, some of his ideas in operating system design are mind-blowing to say the least.
-
 ## [Open3D](https://github.com/isl-org/Open3D/) (Halil Karabacak)
 Among the 3D data processing libraries, Open3D has been a well structured and maintained open source library. They encourage more people to open source development, it offers many modules such as internal renderer, cuda module to utilize your GPU etc. Once you get familiar with a module, you have become familiar with the structure of the most of the repository because they have strict rules of merge requests focusing not only functionality but also formatting.
 
