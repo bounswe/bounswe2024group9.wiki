@@ -23,8 +23,14 @@ An open source repo for learning many different algorithms and data structures.
 ## [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) (Ceylin Gebes)
 oh-my-zsh is an open-source, community-driven framework for managing your zsh configuration. It comes bundled with thousands of helpful functions, helpers, plugins and themes. I specifically like this repo since it has a well-organized structure, a detailed but easy-to-understand documentation, a guideline to those who want to contribute and an active issue management and issue labels. I think it is a great example to create a well-structured repository.
 
-## [Whatsapp-web-js:](https://github.com/pedroslopez/whatsapp-web.js) (Mustafa Atak)
-When it comes to informing people about the helpful bots I wrote, most companies like Meta ask for huge amounts of money, which is a big problem, especially for developers like me who want to do experimental things (yeah maybe illegal). This repository allows you to connect WhatsApp to a bot for free and communicate from there. Yes, it is a bit dangerous (it went too far at the time and caused me to get banned from WhatsApp), but I am sure that with the right developments, this type of repo will be very valuable in the future.  💯 
+## [News Please!](https://github.com/fhamborg/news-please) (Mustafa Atak)
+
+When it comes to getting news online, it can be extremely complicated due to the unnecessary advertisements that news pages like to put. This repo project retrieves information from any page you specify or not! It's up to you
+Why I chose this repo:
+* The README is explanatory and attempts to be understood by even the least knowledgeable person.
+* Special explanation pages have been placed on the wiki page for both normal users and developers who want to go deeper.
+* Although it does not have a daily or weekly update, comprehensive issue tasks have been opened, which has been very successful for the organization.
+
 
 ## [TempleOS](https://github.com/cia-foundation/TempleOS/) (Halil Karabacak)
 “An idiot admires complexity, a genius admires simplicity, a physicist tries to make it simple, for an idiot anything the more complicated it is the more he will admire it, if you make something so clusterfucked he can't understand it he's gonna think you're a god cause you made it so complicated nobody can understand it. That's how they write journals in Academics, they try to make it so complicated people think you're a genius” - Terry A. Davis. He was and always will be greatest programmer ever, some of his ideas in operating system design are mind-blowing to say the least.
