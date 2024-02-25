@@ -44,5 +44,5 @@ I love this repository because he codes very enjoyable programs, I can guarantee
 ## [revanced](https://github.com/revanced) (Yigit Kagan Poyrazoglu)
 Revanced is an application suite that utilizes the API of corresponding applications to bypass several features of the official applications in order to provide convenience for the user. Most common and prevalent use case is to block Youtube ads and add extra functionality such as SponsorBlock. I need not explain why I like this repo. 
 
-## [System Design](https://github.com/donnemartin/system-design-primer)(Ahmet Burak Çiçek)
+## [system-design-primer](https://github.com/donnemartin/system-design-primer)(Ahmet Burak Çiçek)
 My favourite repository to prepare for system design interviews,which offers a comprehensive collection of educational materials for understanding large-scale system design
