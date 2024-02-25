@@ -31,4 +31,5 @@ E-mail:ahmetcicekk006@gmail.com
 | **Task** | **Estimated Duration** | Actual Duration | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | ---------------- |
 | Take a course on how to use git/github|6 hours |11 hours|Research| [#12](https://github.com/bounswe/bounswe2024group9/issues/12) | 
+| Search for interesting repositories | 15 mins | 15 mins | Research| [#21](https://github.com/bounswe/bounswe2024group9/issues/21)
 </details>
