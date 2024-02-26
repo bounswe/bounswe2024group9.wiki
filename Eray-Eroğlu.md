@@ -16,7 +16,7 @@ Hi, I am Eray and this is my wiki page for CMPE352 and CMPE451 courses. As you c
 * Rock music
 
 ## Contact me
-* E-mail: [eray.eroglu](eray.eroglu@std.bogazici.edu.tr)
+* E-mail: [eray.eroglu](mailto:eray.eroglu@std.bogazici.edu.tr)
 
 ## Weekly Progress
 <details>
