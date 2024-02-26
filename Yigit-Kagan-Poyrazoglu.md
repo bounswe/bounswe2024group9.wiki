@@ -21,3 +21,11 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 | Share favorite repo | 5 min | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |
 
 </details>
+<details>
+<summary> Week 2 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Review & update favourite repository | 2 min | 2 min | [#35](https://github.com/bounswe/bounswe2024group9/issues/35) |
+
+</details>
