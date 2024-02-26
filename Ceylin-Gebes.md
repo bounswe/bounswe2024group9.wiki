@@ -51,4 +51,5 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 | Update favourite repository | 15 mins | 5 mins | Documentation | [#21](https://github.com/bounswe/bounswe2024group9/issues/21) |
 | Update Weekly Effort table format | 5 mins | 5 mins | Documentation | [#18](https://github.com/bounswe/bounswe2024group9/issues/18) |
 | Update Weekly Effort table for week 1 | 5 mins | 5 mins | Documentation | [#22](https://github.com/bounswe/bounswe2024group9/issues/22) |
+| Quality control | 30 mins | 40 mins | Testing | [#36](https://github.com/bounswe/bounswe2024group9/issues/36) |
 </details>
