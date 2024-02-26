@@ -15,7 +15,7 @@ Hello this is my personal wiki web page for CMPE352. My name is Özgür Özerdem
 * Video Games
 
 ## Contact me
-* E-mail: [ozgur.ozerdem](ozgur.ozerdem@std.bogazici.edu.tr)
+* E-mail: [ozgur.ozerdem](mailto:ozgur.ozerdem@std.bogazici.edu.tr)
 * Github: [baycici](https://github.com/baycici) 
 
 ## Weekly Progress
