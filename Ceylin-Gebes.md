@@ -29,15 +29,26 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 <details>
 <summary><strong>Week 1</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
-| Schedule weekly meetings | 10 mins | Planning | None | 
-| Schedule extra meeting for Week 1 | 10 mins | Planning | None |
-| Include missing team members to communication channels | 40 mins | Communication | None | 
-| Make some research about [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) | 90 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
-| Attend weekly meeting | 60 mins | Communication | None | 
-| Create a personal wiki page | 40 mins | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2), [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
-| Discover interesting repositories | 30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
-| Attend extra meeting | 40 mins | Communication | None |
-| Create communication plan | 20 mins | Planning | [#5](https://github.com/bounswe/bounswe2024group9/issues/5) | 
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Schedule weekly meetings | 5 mins | 10 mins | Planning | None | 
+| Schedule extra meeting for Week 1 | 5 mins | 10 mins | Planning | None |
+| Include missing team members to communication channels | 20 mins | 40 mins | Communication | None | 
+| Make some research about [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) | 120 mins | 90 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
+| Attend weekly meeting | 60 mins | 60 mins | Communication | None | 
+| Create a personal wiki page | 45 mins | 40 mins | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2), [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
+| Discover interesting repositories | 30 mins | 30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
+| Attend extra meeting | 60 mins | 40 mins | Communication | None |
+| Create communication plan | 10 mins | 20 mins | Planning | [#5](https://github.com/bounswe/bounswe2024group9/issues/5) | 
+</details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Update Communication Plan | 5 mins | 5 mins | Planning | [#20](https://github.com/bounswe/bounswe2024group9/issues/20) |
+| Update favourite repository | 15 mins | 5 mins | Documentation | [#21](https://github.com/bounswe/bounswe2024group9/issues/21) |
+| Update Weekly Effort table format | 5 mins | 5 mins | Documentation | [#18](https://github.com/bounswe/bounswe2024group9/issues/18) |
+| Update Weekly Effort table for week 1 | 5 mins | 5 mins | Documentation | [#22](https://github.com/bounswe/bounswe2024group9/issues/22) |
 </details>
