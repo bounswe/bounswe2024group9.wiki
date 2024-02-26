@@ -1,4 +1,4 @@
-Hi,I am Burak,a third-year computer science student at Bogazici University.This is my wiki page for CMPE352 course
+Hi, I am Burak, a third-year computer science student at Bogazici University. This is my wiki page for CMPE352 course.
 
 
 # Skills
@@ -9,7 +9,7 @@ Hi,I am Burak,a third-year computer science student at Bogazici University.This 
 - Pandas
  
 # Personal Interests
-I am interested in competitive programming.It is by far my favourite free-time activity.I regularly code on Leetcode and Codeforces.I want to pursue a career in embedded system design.Apart from academic stuff,I am also interested in chess,football(Arsenal fan) and history.
+I am interested in competitive programming. It is by far my favourite free-time activity. I regularly code on Leetcode and Codeforces. I want to pursue a career in embedded system design. Apart from academic stuff, I am also interested in chess, football (Arsenal fan) and history.
 
 # Contact Me
 E-mail:ahmetcicekk006@gmail.com
