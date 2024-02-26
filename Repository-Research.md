@@ -48,6 +48,6 @@ Revanced is an application suite that utilizes the API of corresponding applicat
 My favourite repository to prepare for system design interviews,which offers a comprehensive collection of educational materials for understanding large-scale system design
 
 ## [Jupyter](https://github.com/jupyter/notebook) (Özgür Özerdem)
--Jupyter Notebooks are widely used in data science, machine learning, scientific research, and education. The repository reflects the popularity and broad adoption of Jupyter technologies.
+- Jupyter Notebooks are widely used in data science, machine learning, scientific research, and education. The repository reflects the popularity and broad adoption of Jupyter technologies.
 
--Jupyter is designed to be extensible, and the repository might include examples of extensions, plugins, and other community-contributed content that enhances the functionality of Jupyter Notebooks.
+- Jupyter is designed to be extensible, and the repository might include examples of extensions, plugins, and other community-contributed content that enhances the functionality of Jupyter Notebooks.
