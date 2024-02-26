@@ -1,5 +1,5 @@
 ## Introduction
-Hello this is my my personal wiki web page for CMPE352. My name is Özgür Özerdem and I am an Electrical and Electronics Engineering Student at Bogazici with a Minor of Computer Engineering. I am interested in Digital Design and specificly Hardware Accelerators and Hardware Software Co-Design.
+Hello this is my personal wiki web page for CMPE352. My name is Özgür Özerdem and I am an Electrical and Electronics Engineering Student at Bogazici with a Minor of Computer Engineering. I am interested in Digital Design and specifically Hardware Accelerators and Hardware Software Co-Design.
 
 ## Skills
 * Verilog
