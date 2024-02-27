@@ -15,6 +15,18 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 * E-mail: [halil.karabacak@std.bogazici.edu.tr](mailto:halil.karabacak@std.bogazici.edu.tr)
 
 ## Weekly Efforts
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Attend weekly meeting | 60 mins | 60 mins | Communication | None | 
+| Update favourite repository | 15 mins | 1 mins | Documentation | [#29](https://github.com/bounswe/bounswe2024group9/issues/29) |
+| Update Weekly Effort table for week 1 | 5 mins | 5 mins | Documentation | [#38](https://github.com/bounswe/bounswe2024group9/issues/38) |
+| Check closed issues if they have Estimated Time info & Fix | 1 hour | 10 mins | Documentation | [#31](https://github.com/bounswe/bounswe2024group9/issues/31) |
+</details>
+
 <details>
 <summary><strong>Week 1</strong></summary>
 
@@ -26,3 +38,4 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 | Discover interesting repositories | 30 mins | 45 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
 | Attend extra meeting | 20 mins | 20 mins |Communication | None |
 </details>
+
