@@ -17,8 +17,6 @@ Why did I choose this repo?
 ## [Stockfish](https://github.com/official-stockfish/Stockfish) (Muhammet Berkay Keskin)
 Stockfish is an open source chess engine and it is one of the bests of its area. It is fascinating to see the code behind a chess engine that this powerful. So many developers' contributions on the repository makes it even better everyday. The design of the repository is pretty self-explanatory. Readme of Stockfish is designed in a way that it not only teaches you how to use Stockfish but also helps developing your own engine by being able to play with your own chess engine. They even made the repository better by adding other products of the creaters to the wiki page.
 
-## [Algorithms](https://github.com/TheAlgorithms) (Taha Topaloğlu)
-An open source repo for learning many different algorithms and data structures.
 
 ## [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) (Ceylin Gebes)
 oh-my-zsh is an open-source, community-driven framework for managing your zsh configuration. It comes bundled with thousands of helpful functions, helpers, plugins and themes. I specifically like this repo since it has a well-organized structure, a detailed but easy-to-understand documentation, a guideline to those who want to contribute and an active issue management and issue labels. I think it is a great example to create a well-structured repository.
