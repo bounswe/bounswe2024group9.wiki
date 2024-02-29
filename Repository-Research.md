@@ -36,8 +36,10 @@ Among the 3D data processing libraries, Open3D has been a well structured and ma
 ## [matplotlib](https://github.com/matplotlib/matplotlib/) (Özgür Özerdem)
 Even though it has a great amount of features and usages matplotlib is still great for everyday use. If you ever want to plot something I believe it is the easiest way.
 
-## [sentdex](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research) (Eray Eroğlu)
-I love this repository because he codes very enjoyable programs, I can guarantee that you will see projects that you don't expect. Packed with clear explanations, helpful comments, and real-world projects, this repository make learning Python feel like a fun. Updates keeps things fresh and practical examples keeps you engaged into the learning process. 
+## [Machine Learning ZoomCamp](https://github.com/DataTalksClub/machine-learning-zoomcamp) (Eray Eroğlu)
+Why do I like this repo?
+First of all, I am really interested in ML and DL and I believe this repo is very useful and resourceful, especially if you are a beginner. The README file is very detailed and well-documented, the subjects are divided into many sections and each section has its own introduction and guidelines. Also every section has its subsections and they also have their own pages, this makes very easy to navigate through the repo. In addition to them, every section ends with a task related to the main subject, so you can test your understanding. If you struggle at a certain point, solutions are available on the task page. In short, the overall organization of README page and structured approach to subjects is the primary reasons driving my preference for it. 
+
 
 ## [revanced](https://github.com/revanced) (Yigit Kagan Poyrazoglu)
 Revanced is an application suite that utilizes the API of corresponding applications to bypass several features of the official applications in order to provide convenience for the user. Most common and prevalent use case is to block Youtube ads and add extra functionality such as SponsorBlock. I need not explain why I like this repo. 
