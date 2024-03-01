@@ -17,7 +17,13 @@ Hello there! I'm Taha, currently a senior year student in computer engineering. 
 * LinkedIn: [Taha Topaloglu](https://www.linkedin.com/in/taha-topalo%C4%9Flu-1874a918b/)
 
 ## A Favorite Repo of mine in GitHub:
-[Algorithms:](https://github.com/TheAlgorithms) An open-source repository that has different algorithm and data structures from several different programming languages. A very helpful repo which I used in previous years.
+### [Flutter](https://github.com/flutter/flutter) (Taha Topaloğlu)
+Flutter is open source SDK that is used to develop cross platform applications. Lately I started using it and after seeing how helpful it's I can see why it's getting more popular.
+
+Why did I choose this repo:
+* It has a very nice wiki with clear organization. Though it could have been nice if it's sidebar wasn't that long.
+* Issues are still opening, many of which has appropriate labels, which I found instructive.
+* Last but not least I really liked how short yet informative it's readme was.
 
 ## Weekly Progress
 
