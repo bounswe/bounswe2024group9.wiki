@@ -38,7 +38,7 @@ Note Taker: Mustafa Atak
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ------------ |
-|The topics given by the teacher will be researched, the researched sites will be collected under the tracker issue opened by Mutti. | Everyone |05/03/2024, 23:59| Not Open |
-|The projects section will be searched and, if possible, tracker problems will be transferred here. | Mutti, Kristina |05/03/2024, 23:59| Not Open |
-|Specified issue templates will be designed | Not assigned |30/03/2024, 23:59| Not Open |
+|The topics given by the teacher will be researched, the researched sites will be collected under the tracker issue opened by Mutti. | Everyone |05/03/2024, 23:59| [Issue #41](https://github.com/bounswe/bounswe2024group9/issues/41) |
+|The projects section will be searched and, if possible, tracker problems will be transferred here. | Mutti, Kristina |05/03/2024, 23:59| [Issue #42](https://github.com/bounswe/bounswe2024group9/issues/42) |
+|Specified issue templates will be designed | Eray, Ceylin |30/03/2024, 23:59| [Issue #43](https://github.com/bounswe/bounswe2024group9/issues/43) |
 
