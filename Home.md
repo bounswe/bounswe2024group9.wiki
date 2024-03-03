@@ -16,3 +16,5 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 # 📚 Our Personal Bests:
 [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
 _We think these repositories are worth mentioning!_
+
+[Wikidata, SPARQL, API Research](https://github.com/bounswe/bounswe2024group9/wiki/Wikidata,-Linked-Data,-SPARQL-semantic-queries,-and-Wikidata-API-Research) _Snippet of our training for later use in our project_
