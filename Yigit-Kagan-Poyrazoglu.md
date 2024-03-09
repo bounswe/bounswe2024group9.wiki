@@ -29,3 +29,12 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 | Review & update favourite repository | 2 min | 2 min | [#35](https://github.com/bounswe/bounswe2024group9/issues/35) |
 
 </details>
+
+<details>
+<summary> Week 3 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Nothing | NaN | NaN | NaN |
+
+</details>
