@@ -64,7 +64,7 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Meet with other subcommunicators and discuss general topics mockups, requirements, and elicitation questions should contain. Create a document stating the requirements for the mockup team. |~ 1 hr|~ 1.5 hour| Research/Meeting | N/A | 
+| Meet with other subcommunicators and discuss general topics mockups, requirements, and elicitation questions should contain. Create a document stating the requirements for the mockup team. |~ 1 hr|~ 1.5 hour| Research/Meeting | [#55](https://github.com/bounswe/bounswe2024group9/issues/55) | 
 | Complete initial research on Wikidata, SPARQL, Wikidata API etc.|~ 2 hrs|~ 2hrs| Research| [#45](https://github.com/bounswe/bounswe2024group9/issues/45) | 
 | Discuss mockup designs with "mockup subteam" members| 2 days | 2 days | Design/Meeting| N/A |
 | Create a mockup page for [placeholder]| ~2 hrs | | Design | [placeholder]
