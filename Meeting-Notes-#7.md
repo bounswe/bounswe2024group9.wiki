@@ -44,16 +44,6 @@ Note Taker: Özgür Özerdem
 - We also discussed the aspects of semantic search in our plan and if it was enough.
 
 
-
-
-- Midterm and final questions were discussed
-- What the teacher said about favorite repos was discussed.
-- We discussed where the deadline and where the estimated time should be placed. Our decisions:
-   * Meeting notes: Only deadline 
-   * Issues: Deadline and Estimated effort
-   * Weekly progress: Estimated time and Actual time
-
-
 ## Action Items
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
@@ -61,5 +51,5 @@ Note Taker: Özgür Özerdem
 |Formats will be updated| Everyone |17/03/2024, 23:59| Not Open |
 |The differences between 3 group works will be mitigated | Everyone |17/03/2024, 23:59| Not Open |
 |Content will be added to research page| Everyone |17/03/2024, 23:59| Not Open |
-|Glosary will be prepared| Everyone |17/03/2024, 23:59| Not Open |
+|Glossary will be prepared| Everyone |17/03/2024, 23:59| Not Open |
 
