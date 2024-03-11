@@ -9,3 +9,11 @@ Watched the introductory videos of [SPARQL tutorials - Youtube playlist](https:/
 
 Found a very [simple example of using Wikidata's API](https://www.youtube.com/watch?v=6L6LkDd3gTs) with python 
 
+## Mustafa Atak
+I think everyone will like [this short video](https://www.youtube.com/watch?v=m_9_23jXPoE) about Wikidata that explains a lot in a short time !
+
+I also watched a video about Linked data in basic to understand this topic better you can check it to learn [What is Linked Data?](https://www.youtube.com/watch?v=4x_xzT5eF5Q)
+
+For using wikidata properly I guess [Learn Wikidata](https://www.learnwikidata.net/app/?en) site is really impressive. Since we will use API [Wikidata API with python](https://www.jcchouinard.com/wikidata-api-python/) example usage can really teach you basics
+
+About SPARQL I think it is really great in Wikidata, there is a dedicated [Wikidata SPARQL tutorial](https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial) for this purpose. There is also a test field named [Query Wikidata](https://query.wikidata.org/) to try your SPARQL knowledge.
