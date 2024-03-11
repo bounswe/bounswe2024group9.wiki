@@ -17,6 +17,27 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 ## Weekly Efforts
 
 <details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Meet with other subcommunicators and discuss general topics mockups, requirements, and elicitation questions should contain. Create a document stating the requirements for the requirements sub-team. |~ 1 hr|~ 1.5 hour| Research/Meeting | [#59](https://github.com/bounswe/bounswe2024group9/issues/59) | 
+| Discuss requirements with "requirements subteam" members| 2 days | 2 days | Design/Meeting| [#58](https://github.com/bounswe/bounswe2024group9/issues/58) |
+| Complete the initial version of the requirements of application| ~2 hrs |  ~2 hrs| Design | [#58](https://github.com/bounswe/bounswe2024group9/issues/58) |
+| Attend group meetings x2| ~3 hrs | ~3 hrs | Communication | N/A |
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Attend group meeting | 1hr | 1hr | Communication | N/A | 
+| Do some research on Wikidata, SPARQL, Wikidata API etc.|~ 2 hrs|~ 30 mins (incomplete)| Research| [#47](https://github.com/bounswe/bounswe2024group9/issues/47) | 
+</details>
+
+
+<details>
 <summary><strong>Week 2</strong></summary>
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
