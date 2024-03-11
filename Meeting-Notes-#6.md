@@ -29,4 +29,4 @@ Note Taker: Mustafa Atak
 | -------- | ------------ | ---------------- | ------------ |
 |Finding detailed elicitation questions|Ceylin, Mustafa, Eray|10/03/2024, 15:00| [#56](https://github.com/bounswe/bounswe2024group9/issues/56)|
 |Designing the mockup page|Berkay, Emin, Taha, Kristina |12/03/2024, 09:00||
-|Determination of requirements |Yiğit, Özgür, Ahmet Burak, Halil |10/03/2024, 15:00||
+|Determination of requirements |Yiğit, Özgür, Ahmet Burak, Halil |10/03/2024, 15:00| [#58](https://github.com/bounswe/bounswe2024group9/issues/58) |
