@@ -53,3 +53,26 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 | Update Weekly Effort table for week 1 | 5 mins | 5 mins | Documentation | [#22](https://github.com/bounswe/bounswe2024group9/issues/22) |
 | Quality control | 30 mins | 40 mins | Testing | [#36](https://github.com/bounswe/bounswe2024group9/issues/36) |
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Weekly meeting | 60 mins | 40 mins | Communication | None |
+| Do some research on Wikidata, SPARQL, Wikidata API etc. | 120 mins | 30 mins (incomplete) | Research | [#44](https://github.com/bounswe/bounswe2024group9/issues/44) |
+
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Weekly meeting | 60 mins | 60 mins | Communication | None |
+| Meet with other subcommunicators and discuss general topics mockups, requirements, and elicitation questions should contain. Create a document stating the requirements for the elicitation sub-team. | 60 mins | 90 mins | Meeting/Planning | [#59](https://github.com/bounswe/bounswe2024group9/issues/59) |
+| Meet with elicitation sub-team, discuss about the scope of elicitation questions and constitute elementary questions. | 60 mins | 60 mins | Meeting/Planning | [#61](https://github.com/bounswe/bounswe2024group9/issues/61) |
+| Create elicitation questions for the assigned category -questions regarding route creating and route search results-. | 90 mins | 80 mins | Design/Research | [#61](https://github.com/bounswe/bounswe2024group9/issues/61) |
+| Quality control | 20 mins | 20 mins | Testing | None |
+
+</details>
