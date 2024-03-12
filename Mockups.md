@@ -16,3 +16,7 @@
 # Feed
 
 ![image](https://github.com/bounswe/bounswe2024group9/assets/68972243/307530ce-1d6d-40ed-9e10-d92b047a0d7c)
+
+# Route Page
+
+![image](https://github.com/bounswe/bounswe2024group9/assets/85364521/e7c907b3-fe36-4114-8199-3ac4e0187db8)
