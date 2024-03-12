@@ -61,6 +61,7 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 | -------- | ---------------------- | ------------------- | ---------------- | ---------- |
 | Weekly meeting | 60 mins | 40 mins | Communication | None |
 | Do some research on Wikidata, SPARQL, Wikidata API etc. | 120 mins | 30 mins (incomplete) | Research | [#44](https://github.com/bounswe/bounswe2024group9/issues/44) |
+| Quality control | 20 mins | 10 mins | Testing | None |
 
 </details>
 
