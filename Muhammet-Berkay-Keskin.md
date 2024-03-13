@@ -41,3 +41,11 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 | Add estimated duration to tasks| 5 mins  |5 mins|Documentation fix| [#23](https://github.com/bounswe/bounswe2024group9/issues/23) |
 | Add weekly progress| 10 mins |10 mins|Documentation| [#24](https://github.com/bounswe/bounswe2024group9/issues/24) |  
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Make research on Wikidata, RAM, Domain Analysis etc.| 90 mins |120 mins|Research| [#41](https://github.com/bounswe/bounswe2024group9/issues/41) | 
+</details>
