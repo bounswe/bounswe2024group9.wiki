@@ -51,7 +51,7 @@ Note Taker: Ceylin Gebeş
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ---------------- |
 |Login and sign up interfaces will be designed | Berkay, Ahmet Burak | 16/03/2024, 23:59 | [#{update here}]({update here})|
-|Feed interface will be designed | Kristina, Halil | 16/03/2024, 23:59 | [#{update here}]({update here})|
+|Feed interface will be designed | Kristina, Halil | 16/03/2024, 23:59 | [#70](https://github.com/bounswe/bounswe2024group9/issues/70), [#71](https://github.com/bounswe/bounswe2024group9/issues/71), [#72](https://github.com/bounswe/bounswe2024group9/issues/72)|
 |Search results and explore interfaces will be designed | Eray, Mutti | 16/03/2024, 23:59 | [#{update here}]({update here})|
 |Route creation interface will be designed | Yiğit Kağan, Özgür | 16/03/2024, 23:59 | [#{update here}]({update here})|
 |Route details interface will be designed | Ceylin, Taha | 16/03/2024, 23:59 | [#{update here}]({update here})|
