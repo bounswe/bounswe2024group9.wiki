@@ -61,3 +61,19 @@ Hi, I am Eray and this is my wiki page for CMPE352 and CMPE451 courses. As you c
 | Create elicitation questions for the assigned category -questions regarding login/sign in and feed/searching bar- | 60 mins | 90 mins | Design/Research | [#61](https://github.com/bounswe/bounswe2024group9/issues/61) |
 </details>
 
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Weekly meeting | 60 mins | 70 mins | Communication | None |
+| Meet with Suzan Hoca, discuss about the elicitation questions | 60 mins | 100 mins | Meeting/Planning | None
+| Finish the research regarding to WikiData | 60 mins | 70 mins | Design/Research | [#50](https://github.com/bounswe/bounswe2024group9/issues/50) |
+| Design mockup, write elicatation questions and requirements for searching page | 60 minutes | 75 minutes | Design/Documentation | [#73](https://github.com/bounswe/bounswe2024group9/issues/73)|
+|Update issue template | 15 minutes | 20 minutes | Documentation | [#43](https://github.com/bounswe/bounswe2024group9/issues/43)|
+  
+</details>
+
+
+
+
