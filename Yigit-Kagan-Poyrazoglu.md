@@ -39,6 +39,8 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 
 </details>
 
+<details>
+
 <summary> Week 4 </summary>
 
 | Task | Estimated Duration | Actual Duration | Issues |
