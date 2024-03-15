@@ -62,10 +62,10 @@ If we go through an example, if a person searching for Topkapi Palace also finds
 ### 14 - What are your suggestions for search bar filters?
 The search bar can look at wikidata queries for filters (Historic etc can be used). With Ntlk NLP tools, entities can be extracted from the text the user writes on the route and searched accordingly.
 
-### 14 - Should there be a reporting system for posts? Should there be blocking? How should they be handled?
+### 15 - Should there be a reporting system for posts? Should there be blocking? How should they be handled?
 It would definitely make sense. They may give people wrong routes and expose them to situations such as theft. Therefore, downvote and report route options should be added and what is reported should be checked by admin users.
 
-### 15 - How can we add restrictions to new users joining to deal with situations like bot accounts?
+### 16 - How can we add restrictions to new users joining to deal with situations like bot accounts?
 A daily route sharing limit for each new user would be good, perhaps a length limit could be added to the shared route.
 
 ## Action Items
