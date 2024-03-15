@@ -56,7 +56,7 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Learn how to use Projects, create a project, learn how to connect issues to projects|~ 2 hrs|~ 1.5 hour| Research/Documentation| [#42](https://github.com/bounswe/bounswe2024group9/issues/42) | 
-| Do some research on Wikidata, SPARQL, Wikidata API etc.|~ 2 hrs|~ 30 mins (incomplete)| Research| [#45](https://github.com/bounswe/bounswe2024group9/issues/45) | 
+| Do some research on Wikidata, SPARQL, Wikidata API etc.|~ 2 hrs|~ 30 mins| Research| [#45](https://github.com/bounswe/bounswe2024group9/issues/45) | 
 </details>
 
 <details>
@@ -68,6 +68,15 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 | Complete initial research on Wikidata, SPARQL, Wikidata API etc.|~ 2 hrs|~ 2hrs| Research| [#45](https://github.com/bounswe/bounswe2024group9/issues/45) | 
 | Discuss mockup designs with "mockup subteam" members| 2 days | 2 days | Design/Meeting| N/A |
 | Create a mockup page for the Feed| ~2 hrs | | Design | [#57](https://github.com/bounswe/bounswe2024group9/issues/57)
+</details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Transfer the plans from issues, meetings, discussions to Project Libre, create a Gunnt chart | 2 hrs | 2 hrs | Planning/Documentation |[#69](https://github.com/bounswe/bounswe2024group9/issues/69)
+| Update the environment (open new pages, add issues to projects, add milestone) | 15 mins | 1 hr | Minor fixes | N/A|
 </details>
 
 ***
