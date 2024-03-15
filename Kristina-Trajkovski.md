@@ -75,8 +75,12 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Meet with the professor and elicitation team members to perform a Q&A session about project expectations | 1hr | ~2 hrs | Discussion | N/A
 | Transfer the plans from issues, meetings, discussions to Project Libre, create a Gunnt chart | 2 hrs | 2 hrs | Planning/Documentation |[#69](https://github.com/bounswe/bounswe2024group9/issues/69)
 | Update the environment (open new pages, add issues to projects, add milestone) | 15 mins | 1 hr | Minor fixes | N/A|
+| Add feed related requirements | 3 hrs | | Discussion/Design | [#70](https://github.com/bounswe/bounswe2024group9/issues/70)|
+| Add feed related elicitation questions| 1 hr | | Discussion/Design | [#72](https://github.com/bounswe/bounswe2024group9/issues/72)|
+| Add feed related mockups | 1 hr | | Discussion/Design | [#71](https://github.com/bounswe/bounswe2024group9/issues/71)|
 </details>
 
 ***
