@@ -72,5 +72,5 @@ A daily route sharing limit for each new user would be good, perhaps a length li
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ---------------- |
-| Inform the rest of the team about meeting  | Kristina, Eray, Ceylin | 15/03/2024, 23:59 | |
-| Prepare the page about customer meeting  | Mustafa (Mutti) | 16/03/2024, 23:59 | | 
+| Inform the rest of the team about meeting  | Kristina, Eray, Ceylin | 15/03/2024, 23:59 | [#Issue 75](https://github.com/bounswe/bounswe2024group9/issues/75) |
+| Prepare the page about customer meeting  | Mustafa (Mutti) | 16/03/2024, 23:59 | [#Issue 74](https://github.com/bounswe/bounswe2024group9/issues/74)| 
