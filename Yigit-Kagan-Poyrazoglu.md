@@ -38,3 +38,12 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 | Nothing | NaN | NaN | NaN |
 
 </details>
+
+<summary> Week 4 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Requirements Analysis Meeting | ~45 min | 1 hr | None |
+| Requirements Specification | 30 min | ~40 min | None |
+
+</details>
