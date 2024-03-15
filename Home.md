@@ -6,6 +6,14 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 # About Our Project:
 *Stay tuned for developments and prepare to be fascinated.*
 
+![image](https://github.com/bounswe/bounswe2024group9/assets/68972243/7177ab53-82c9-4480-8958-4415838d813d)
+
+- [Glossary](https://github.com/bounswe/bounswe2024group9/wiki/Glossary)
+- [Requirements](https://github.com/bounswe/bounswe2024group9/wiki/Requirements)
+- [Elicitation Q&A](https://github.com/bounswe/bounswe2024group9/wiki/Elicitation-Q&A)
+- [Mockups](https://github.com/bounswe/bounswe2024group9/wiki/Mockups)
+
+
 # 📓 Meeting Notes:
 - [Meeting Notes #8 - 14/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%238)
 - [Meeting Notes #7 - 10/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%237)
