@@ -1,4 +1,4 @@
-
+## 
 <details>
 <summary><strong> Points of Interest </summary></strong>
 
@@ -10,9 +10,12 @@
 -Who shoul be able to access to POI’s which are not loaded from wikidata but created by users.
 </details>
 
+
+
 <details>
 <summary><strong>Feed Design </summary></strong>
-- What content will appear in a person's feed? (Posts from followed users, user's own posts) +
+- What is the maximum length for a route?
+
 - What details will be shown to the user when browsing through posts in the feed? (Route title, time of sharing, chosen display name of the poster, number of likes, number of comments)
 - How will routes shared by users who choose to remain anonymous be displayed to users, and what details will be different?
 - Will there be options to hide the number of likes and comments?
@@ -26,8 +29,7 @@
 - Which information will be used to determine the posts on the feed page? (likes, comments, etc.)
 - How frequently is the feed page refreshed?  
 - How will the feed page be created if the user is new?
-- If a user says I am not interested in this post, how does it affect the feed page?page?
-
+- If a user says I am not interested in this post, how does it affect the feed page?
 </details>
 
 
