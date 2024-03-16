@@ -30,10 +30,15 @@
   - 1.1.2.1.1 All users shall be able to block a specific user they wanted.
   - 1.1.2.1.2 All users except guests shall be able to report abusing actions of other users.
   - 1.1.2.1.3 All users should be able to set who can visit their pages.
+- 1.1.2.1.4  All users except guests can like and comment on trips of the users they follow.
+- 1.1.2.1.5 Users shall be able to reroute the trips of other users.
+- 1.1.2.1.6 Users shall be able to turn off comments during post creation.Original poster shall be able to delete any comment under his/her post.
 
 ##### 1.1.2.2 **With the App**
   - 1.1.2.2.1 All users shall be able to search routes that include a specific node.
-  - 1.1.2.2.2 All routes should be sorted with respect to several different criteria such as most routed, most re-routed, longest route, etc.
+  - 1.1.2.2.2 All routes should be sorted with respect to several different criteria such as most routed, most rerouted, longest route, etc.
+- 1.1.2.2.3 App shall provide users a feed mechanism in which they can see routes shared by the people they follow.
+- 1.1.2.2.4 Users shall be able to customize their profiles with photos and other relevant information. This page will also contain the number of followed users and followers.
 
 #### 1.1.3 **Sign Up & Login**
 - 1.1.3.1 Users should provide an appropriate and unique username along with a valid e-mail address, and passwords to sign up.
