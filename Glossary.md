@@ -1,3 +1,5 @@
+## H
+* **Hot route:** Popular routes shared by people publicly. This flag will be automatically assigned to posts that require specific criteria such as comment, like, reroute they receive after they publicly shared.
 ## F
 * **Feed:** A page where latest routes and followed users' posts are shown to the logged in user.
 
