@@ -15,7 +15,28 @@
 <summary><strong> Routes </summary></strong>
 
 - What is the maximum length for a route?
-- Will the routes be importable/exportable if so, in which format ?
+- Will the routes be importable/exportable if so, in which format?
+- Should the route details found by searching or on the feed be the same?
+- Should there be suggested routes below the details?
+- What should be the size of the map that will appear in the route details section?
+- Will there be a report route button?
+- How will similar routes be recommended (which algorithm, etc.)?
+- Which map API will be used? (Google Maps, Yandex, etc.)
+- How many similar route recommendations will there be?
+- Will personalized recommendations be made to users, or will the same recommendations be shown to every user?
+- Which functionalities will be used: saving a route, liking a route, or rating a route? (or combinations of them?)
+- Will one user's saved/liked routes be visible to other users? (We can either directly show the saved ones or create two separate lists, public and private, such as hidden saved and waitlist)
+
+- What is considered as a route?
+- Which features or info are required to create a route? Which ones are optional?
+- What is the minimum number of places to create a route?
+- Are locations of places mandatory to add into a route or are their names enough?
+- Are everyone allowed to create a route?
+- Is creating a route, saving it for yourself but not posting is allowed?
+- Who can see created routes? (followers only, everyone, customized groups like close friends etc.)
+- If the application is closed while creating a post, will we keep the existing draft locally, etc.?
+- Are there any daily limitations to create a route? (to avoid spamming)
+
 </details>
 
 <details>
