@@ -63,7 +63,7 @@
 ### 2.1 Feed Mechanism
 - 2.1.1 All users should see routes shared by the people they follow publicly in their feed excluding the user itself.
 - 2.1.1 Routes in the feed should include the following information: city, country, username, profile photo of the user, route title, starting and ending of route, number of likes, an optional text message, and no comments.
-- 2.1.2 If user consumes all the routes shared, then the feed will be filled with hot routes.
+- 2.1.2 If user consumes all the routes shared, then the feed shall be filled with hot routes.
 - 2.1.3 If a user flags a post as "Not interested", then the route in question should be removed from the page immediately.
 
 
