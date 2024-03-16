@@ -7,5 +7,5 @@ Points of Interest
 -Who shoul be able to access to POI’s which are not loaded from wikidata but created by users.
 
 Routes
--What is the maximum length for a route?
--Will the routes be importable/exportable if so, in which format ?
+- What is the maximum length for a route?
+- Will the routes be importable/exportable if so, in which format ?
