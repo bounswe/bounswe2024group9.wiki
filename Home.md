@@ -11,7 +11,7 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 
 - [Glossary](https://github.com/bounswe/bounswe2024group9/wiki/Glossary)
 - [Requirements](https://github.com/bounswe/bounswe2024group9/wiki/Requirements)
-- [Elicitation Q&A](https://github.com/bounswe/bounswe2024group9/wiki/Elicitation-Q&A)
+- [Elicitation Questions](https://github.com/bounswe/bounswe2024group9/wiki/Elicitation-Questions)
 - [Mockups](https://github.com/bounswe/bounswe2024group9/wiki/Mockups)
 - [Scenarios](https://github.com/bounswe/bounswe2024group9/wiki/Scenarios)
 
