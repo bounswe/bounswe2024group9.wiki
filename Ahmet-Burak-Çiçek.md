@@ -33,3 +33,21 @@ E-mail:ahmetcicekk006@gmail.com
 | Take a course on how to use git/github|6 hours |11 hours|Research| [#12](https://github.com/bounswe/bounswe2024group9/issues/12) | 
 | Search for interesting repositories | 15 mins | 15 mins | Research| [#21](https://github.com/bounswe/bounswe2024group9/issues/21)
 </details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Attend group meeting | 1hr | 1hr | Communication | N/A | 
+| Do some research on Wikidata, SPARQL, Wikidata API etc.|1hour|1 hour (incomplete)| Research| [#47](https://github.com/bounswe/bounswe2024group9/issues/47) | 
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Discuss requirements with "requirements subteam" members| 2 days | 2 days | Design/Meeting| [#58](https://github.com/bounswe/bounswe2024group9/issues/58) |
+| Attend group meetings| 1 hour | 1 hour | Communication | N/A |
+</details>
