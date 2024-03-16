@@ -57,6 +57,6 @@ E-mail:ahmetcicekk006@gmail.com
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Create a mockup sign in-sign up page| 1 hour | 3 hours | Design | #32 |
+| Create a mockup for Sign Up & Login page| 1 hour | 3 hours | Design | #65 |
 | Attend group meetings| 2 hours | 2 hours | Communication | N/A |
 </details>
