@@ -39,7 +39,7 @@ E-mail:ahmetcicekk006@gmail.com
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Attend group meeting | 1hr | 1hr | Communication | N/A | 
+| Attend group meeting | 1 hour | 1 hour | Communication | N/A | 
 | Do some research on Wikidata, SPARQL, Wikidata API etc.|1hour|1 hour| Research| [#53](https://github.com/bounswe/bounswe2024group9/issues/47) | 
 </details>
 
