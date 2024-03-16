@@ -39,6 +39,7 @@
   - 1.1.2.2.2 All routes should be sorted with respect to several different criteria such as most routed, most rerouted, longest route, etc.
 - 1.1.2.2.3 App shall provide users a feed mechanism in which they can see routes shared by the people they follow.
 - 1.1.2.2.4 Users shall be able to customize their profiles with photos and other relevant information. This page will also contain the number of followed users and followers.
+- 1.1.2.2.5 A new registered user should be able to see hot routes that are publicly shared by other users.
 
 #### 1.1.3 **Sign Up & Login**
 - 1.1.3.1 Users should provide an appropriate and unique username along with a valid e-mail address, and passwords to sign up.
