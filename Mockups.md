@@ -14,11 +14,11 @@
 ![search result web](https://github.com/bounswe/bounswe2024group9/assets/75087023/2333b4cf-dbed-4340-808f-fc0c91d778e1)
 
 ## Web
-![search result web 2](https://github.com/bounswe/bounswe2024group9/assets/75087023/8c996423-e5b8-4fd5-8cfb-b760abcd10b3)
+![search result web 2](https://github.com/bounswe/bounswe2024group9/assets/75087023/aa2d651a-3a3e-43bc-a6d3-100fa9ef059d)
 
 
 ## Mobile
-![search result mobile png](https://github.com/bounswe/bounswe2024group9/assets/75087023/1c1f6615-f879-4bc7-892a-e2b98c383b4f)
+![search result mobile](https://github.com/bounswe/bounswe2024group9/assets/75087023/7999a4c6-e7ec-4bab-9e7a-1b2ef02092a6)
 
 
 # Feed
