@@ -24,6 +24,7 @@
 ### 📆 Planning
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
 - [Long-term Plan 📅](https://github.com/bounswe/bounswe2024group9/wiki/Long%E2%80%90term-planning-%F0%9F%93%85)
+- [Requirements 0.1](https://github.com/bounswe/bounswe2024group9/wiki/Requirements-0.1)
 
 ### 📑 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
