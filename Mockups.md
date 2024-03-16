@@ -15,7 +15,7 @@
 
 # Feed
 ## Web Feed Design
-![image](https://github.com/bounswe/bounswe2024group9/assets/68972243/307530ce-1d6d-40ed-9e10-d92b047a0d7c)
+![2024-03-16 (2)](https://github.com/bounswe/bounswe2024group9/assets/68972243/ed15677f-4802-449f-82ec-471b92fb0c91)
 
 ## Mobile Feed Design
 ![Screenshot 2024-03-16 160748](https://github.com/bounswe/bounswe2024group9/assets/73756179/6093b8a3-5351-4e25-a0d9-aa72d2386f26)
