@@ -58,6 +58,26 @@
 - 1.1.4.6 All users except guests shall be able to edit their profile information such as profile photo, hiding their followers & followings.
 - 1.1.4.7 Users should be able to delete their accounts.
 
+#### 1.1.5 Social Interaction
+##### 1.1.5.1 **Interaction with other users**
+- 1.1.5.1.1 Users can follow each other and can see the favourite trips and recommendations of the users they follow.
+- 1.1.5.1.2 Users can like and comment on trips of the users they follow.
+- 1.1.5.1.3 There shall be a blocking mechanism.If a user blocks someone,the blocked user will be able to see the profile of the user who blocked him/her.
+- 1.1.5.1.4 Users shall be able to re-share the trips of other users. 
+- 1.1.5.1.5 There shall be a private messaging system.Each user shall be able to decide who can send private messages to him/her.
+- 1.1.5.1.6 Users shall be able to turn off comments during post creation.Original poster shall be able to delete any comment under his/her post.
+- 1.1.5.1.7 Users shall be able to make his/her profile private and only his/her followers can view the profile
+
+##### 1.1.5.2 **Interaction with the app**
+- 1.1.5.2.1 There shall be a filtering system which uses several criteria like location,type of activity and user ratings.
+- 1.1.5.2.2 There shall be a ranking system to recognize the top contributors who consistently share high-quality trips and give useful recommendations.
+- 1.1.5.2.3 Users shall be able to customize their profiles with photos and other relevant information.This profile will also contain the number of followed users and followers.
+- 1.1.5.2.4 There shall be a feedback mechanism for users to provide feedback on how to improve the app,report issues and spam accounts.
+- 1.1.5.2.5 There shall be a rating system which provides users with opportunity to rate the trips of other users.During the post creation,the original poster shall be able to decide who shall be able to rate his/her trips.
+
+##### 1.1.5.3 **Interaction with other platforms**
+- 1.1.5.3.1 Users shall also be able to share their trips on other platforms like Facebook and Instagram.
+- 1.1.5.3.2 Users shall be able to connect their accounts to Facebook or Instagram,which will be visible to other users.
 
 ## 2. System Requirements
 ### 2.1 Feed Mechanism
@@ -65,7 +85,6 @@
 - 2.1.1 Routes in the feed should include the following information: city, country, username, profile photo of the user, route title, starting and ending of route, number of likes, an optional text message, and no comments.
 - 2.1.2 If user consumes all the routes shared, then the feed shall be filled with hot routes.
 - 2.1.3 If a user flags a post as "Not interested", then the route in question should be removed from the page immediately.
-
 
 # Routes
 ## POI Configuration
