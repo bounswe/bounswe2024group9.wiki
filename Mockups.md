@@ -24,3 +24,15 @@
 # Route Page
 
 ![image](https://github.com/bounswe/bounswe2024group9/assets/85364521/e7c907b3-fe36-4114-8199-3ac4e0187db8)
+
+# Route Creation & Modification
+
+## Web / Desktop
+
+![rc-desktop](https://github.com/bounswe/bounswe2024group9/assets/75302945/7398d8d4-5f4f-418c-a204-0ad0eb9586d1)
+
+
+## Mobile 
+
+![rc-iphone-poi-overlay-off](https://github.com/bounswe/bounswe2024group9/assets/75302945/8a761d9a-41a1-4cc1-a31f-309650a9813b)
+![rc-iphone-poi-overlay-on](https://github.com/bounswe/bounswe2024group9/assets/75302945/4ec3475c-71f3-4bd5-9271-9608e9085616)
