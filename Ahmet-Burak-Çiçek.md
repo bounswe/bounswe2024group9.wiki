@@ -49,6 +49,7 @@ E-mail:ahmetcicekk006@gmail.com
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Discuss requirements with "requirements subteam" members| 2 days | 2 days | Design/Meeting| [#58](https://github.com/bounswe/bounswe2024group9/issues/58) |
+|Create requirements questions for the assigned group| 30 minutes | 30 minutes | Meeting | N/A |
 | Attend group meetings| 1 hour | 1 hour | Communication | N/A |
 </details>
 
@@ -59,5 +60,5 @@ E-mail:ahmetcicekk006@gmail.com
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Create a mockup for Sign Up & Login page| 1 hour | 3 hours | Design | #65 |
 | Attend group meetings| 2 hours | 2 hours | Communication | N/A |
-| Do some research on Web Development | 2 hours | 2 hours | Research | NA |
+| Do some research on Web Development | 2 hours | 2 hours | Research | N/A |
 </details>
