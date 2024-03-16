@@ -10,6 +10,27 @@
 -Who shoul be able to access to POI’s which are not loaded from wikidata but created by users.
 </details>
 
+<details>
+<summary><strong>Feed Design </summary></strong>
+- What content will appear in a person's feed? (Posts from followed users, user's own posts) +
+- What details will be shown to the user when browsing through posts in the feed? (Route title, time of sharing, chosen display name of the poster, number of likes, number of comments)
+- How will routes shared by users who choose to remain anonymous be displayed to users, and what details will be different?
+- Will there be options to hide the number of likes and comments?
+- Will the number of saves be shown, and can it be hidden?
+- Will there be an option for users to say I am not interested in this topic? 
+- If the user finishes the posts what will be shown?
+- Will clicking on the route post lead to accessing more detailed information about the route?	
+- Will there be options related to posts that are not liked? Such as reporting, selecting "Not interested" preference?
+- Is promoting with advertisements on the platform a possibility?
+- Can posts from tour companies be promoted with advertisements to users?
+- Which information will be used to determine the posts on the feed page? (likes, comments, etc.)
+- How frequently is the feed page refreshed?  
+- How will the feed page be created if the user is new?
+- If a user says I am not interested in this post, how does it affect the feed page?page?
+
+</details>
+
+
 
 <details>
 <summary><strong> Routes </summary></strong>
