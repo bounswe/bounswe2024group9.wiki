@@ -49,3 +49,14 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 | Requirements Specification | 30 min | ~40 min | None |
 
 </details>
+
+<details>
+
+<summary> Week 5 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Requirements Analysis & Elicitation for Route Creation | ~45 min | 30 min | [#78](https://github.com/bounswe/bounswe2024group9/issues/78) |
+| Creation of Mock-up Pages for Route Creation | 1 hr | ~1.5 hr | [#79](https://github.com/bounswe/bounswe2024group9/issues/79) |
+
+</details>
