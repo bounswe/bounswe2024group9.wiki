@@ -13,9 +13,9 @@ After login, Mutti enters Dolmabahce Palace into the searching bar. Then, he che
 
 After that, he calls his girlfriend and waits for her. While waiting, he checks the route.
 
-- There will be a image here-
+- TODO: There will be a image here-
 
-After a romantic date, Mutti returns his home happily.
+After a romantic date, Mutti walks his girlfriend to her home. She thanks Mutti for this perfect date and kisses him. Thanks to the BuRota, Mutti returns his home happily.
 
 
 
