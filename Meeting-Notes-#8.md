@@ -52,12 +52,12 @@ Note Taker: Ceylin Gebeş
 | -------- | ------------ | ---------------- | ---------------- |
 |Login and sign up interfaces will be designed | Berkay, Ahmet Burak | 16/03/2024, 23:59 | [#{update here}]({update here})|
 |Feed interface will be designed | Kristina, Halil | 16/03/2024, 23:59 | [#70](https://github.com/bounswe/bounswe2024group9/issues/70), [#71](https://github.com/bounswe/bounswe2024group9/issues/71), [#72](https://github.com/bounswe/bounswe2024group9/issues/72)|
-|Search results and explore interfaces will be designed | Eray, Mutti | 16/03/2024, 23:59 | [#{update here}]({update here})|
+|Search results and explore interfaces will be designed | Eray, Mutti | 16/03/2024, 23:59 | [#Issue 73](https://github.com/bounswe/bounswe2024group9/issues/73)|
 |Route creation interface will be designed | Yiğit Kağan, Özgür | 16/03/2024, 23:59 | [#{update here}]({update here})|
 |Route details interface will be designed | Ceylin, Taha | 16/03/2024, 23:59 | [#{update here}]({update here})|
 |Profiles interface will be designed | Emin | 16/03/2024, 23:59 | [#{update here}]({update here})|
 |Scenario about feed, including route details and comments will be written | Ceylin | 16/03/2024, 23:59 | [#{update here}]({update here})|
 |Scenario about route posting will be written | Yiğit Kağan, Özgür | 16/03/2024, 23:59 | [#{update here}]({update here})|
-|Scenario about search will be written | Mutti, Eray | 16/03/2024, 23:59 | [#{update here}]({update here})|
+|Scenario about search will be written | Mutti, Eray | 16/03/2024, 23:59 | [#Issue 73](https://github.com/bounswe/bounswe2024group9/issues/73)|
 |Scenario about profiles will be written | Emin | 16/03/2024, 23:59 | [#{update here}]({update here})|
 
