@@ -10,7 +10,11 @@
 
 # Search Results
 
-![image](https://github.com/bounswe/bounswe2024group9/assets/68972243/5f7a9123-78fe-4ec3-80bb-214b6a6abd87)
+## Web
+![search result web](https://github.com/bounswe/bounswe2024group9/assets/75087023/2333b4cf-dbed-4340-808f-fc0c91d778e1)
+
+## Mobile
+![search result mobile png](https://github.com/bounswe/bounswe2024group9/assets/75087023/1c1f6615-f879-4bc7-892a-e2b98c383b4f)
 
 
 # Feed
