@@ -51,3 +51,12 @@ E-mail:ahmetcicekk006@gmail.com
 | Discuss requirements with "requirements subteam" members| 2 days | 2 days | Design/Meeting| [#58](https://github.com/bounswe/bounswe2024group9/issues/58) |
 | Attend group meetings| 1 hour | 1 hour | Communication | N/A |
 </details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Create a mockup sign in-sign up page| 1 hour | 3 hours | Design | #32 |
+| Attend group meetings| 2 hours | 2 hours | Communication | N/A |
+</details>
