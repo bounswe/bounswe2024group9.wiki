@@ -1,0 +1,2 @@
+* **Points of Interest (POI):** A point of interest(POI) is a historical or cultural landmark that holds local or touristic activity value.
+* **Route:** A route is a set of POI such that there exists a connected directed graph where vertices are POI and edges are any route between two POI.
