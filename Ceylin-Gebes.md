@@ -77,3 +77,19 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 | Quality control | 20 mins | 20 mins | Testing | None |
 
 </details>
+
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Attend customer meeting with the professor Suzan and take meeting notes| 60 mins | 120 mins | Discussion |[#75](https://github.com/bounswe/bounswe2024group9/issues/75)
+| Attend weekly meeting take meeting notes| 60 mins | 120 mins | Communication | None |
+| Design project logo | 30 mins | 45 mins | Design | [#67](https://github.com/bounswe/bounswe2024group9/issues/67)|
+| Add route details page related requirements | 120 mins | 90 mins | Discussion / Design | [#81](https://github.com/bounswe/bounswe2024group9/issues/81)|
+| Create route details page related elicitation questions| 60 mins | 45 mins | Discussion/Design | [#83](https://github.com/bounswe/bounswe2024group9/issues/83)|
+| Design route details page related mockups for web | 60 mins | 120 mins | Design | [#82](https://github.com/bounswe/bounswe2024group9/issues/82)|
+| Write a user scenario including feed features and displaying route details | 60 mins | 60 mins | Design | {to be updated}|
+| Quality control | 30 mins | 40 mins | Testing | None |
+</details>
