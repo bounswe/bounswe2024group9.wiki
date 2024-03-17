@@ -9,7 +9,7 @@ Note Taker: Elicitation Team
 ```
 
 ## Attendees
-- [x] Suzan Uzkudarli
+- [x] Suzan Uskudarli
 - [x] Mustafa Atak
 - [x] Eray Eroğlu
 - [x] Huriye Ceylin Gebeş
