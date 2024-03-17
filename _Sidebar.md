@@ -20,17 +20,14 @@
 - [Özgür Özerdem](https://github.com/bounswe/bounswe2024group9/wiki/Özgür-Özerdem)
 </details>
 
+
 <details>
 <summary><strong>📍 Project</strong></summary>
 
 - [Glossary 📖 ](https://github.com/bounswe/bounswe2024group9/wiki/Glossary)
-
 - [Requirements 📝](https://github.com/bounswe/bounswe2024group9/wiki/Requirements)
-
 - [Elicitation Questions 🙋‍♀️](https://github.com/bounswe/bounswe2024group9/wiki/Elicitation-Questions)
-
 - [Mockups 🖼](https://github.com/bounswe/bounswe2024group9/wiki/Mockups)
-
 - [Scenarios 🎬](https://github.com/bounswe/bounswe2024group9/wiki/Scenarios)
 
 </details>
