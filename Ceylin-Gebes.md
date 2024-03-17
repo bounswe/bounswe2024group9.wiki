@@ -90,6 +90,6 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 | Add route details page related requirements | 120 mins | 90 mins | Discussion / Design | [#81](https://github.com/bounswe/bounswe2024group9/issues/81)|
 | Create route details page related elicitation questions| 60 mins | 45 mins | Discussion/Design | [#83](https://github.com/bounswe/bounswe2024group9/issues/83)|
 | Design route details page related mockups for web | 60 mins | 120 mins | Design | [#82](https://github.com/bounswe/bounswe2024group9/issues/82)|
-| Write a user scenario including feed features and displaying route details | 60 mins | 60 mins | Design | {to be updated}|
+| Write a user scenario including feed features and displaying route details | 60 mins | 60 mins | Design | [#84](https://github.com/bounswe/bounswe2024group9/issues/84)|
 | Quality control | 30 mins | 40 mins | Testing | None |
 </details>
