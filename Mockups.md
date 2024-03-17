@@ -28,6 +28,9 @@
 ## Mobile Feed Design
 ![Screenshot 2024-03-16 160748](https://github.com/bounswe/bounswe2024group9/assets/73756179/6093b8a3-5351-4e25-a0d9-aa72d2386f26)
 
+# Route Details
+## Web Route Details Page Design
+![web_route_details](https://github.com/bounswe/bounswe2024group9/assets/110239708/dce4e410-db6e-4e27-8250-eeb9fbe537f2)
 
 
 # Route Page
