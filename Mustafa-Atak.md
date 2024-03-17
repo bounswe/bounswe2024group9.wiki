@@ -100,6 +100,7 @@ Here is what did I do week to weeks:
 | Create Mockup Pages for Route Search | ~2 hours | 2 hours | Design | [#73](https://github.com/bounswe/bounswe2024group9/issues/73) | 
 | Write requirements for Route Search | ~1 hours | 50 minutes | Documentation | [#73](https://github.com/bounswe/bounswe2024group9/issues/73) | 
 | Write elicitation questions for Route Search | ~1 hours | 30 minutes | Documentation | [#73](https://github.com/bounswe/bounswe2024group9/issues/73) |
- 
+| Write a good scenario using the mockups!| ~1 hours | 15 minutes | Documentation | [#73](https://github.com/bounswe/bounswe2024group9/issues/73) |
+
 </details>
 
