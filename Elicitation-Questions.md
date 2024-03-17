@@ -102,3 +102,19 @@
 - How many results will be shown on one page, and will more appear as you scroll down? Will there be any limitations?
 </details>
 
+
+<details>
+<summary><strong> Log in </summary></strong>
+
+- Which third-party platforms can be used to login (Gmail, Facebook)?
+- Should logins and registers be via e-mail or username?
+- Do users need to provide any additional information for identification purposes?
+- If logging in with a username, should this username be displayed in the posts?
+- Should everyone be able to choose a non-unique name for themselves as there may be people who want to remain anonymous? 
+- Will the user remain logged in indefinitely after logging in, or will they be automatically logged out if they don't log in for a certain period of time?
+- Will there be a remember me option?
+- If a user chooses to use the remember me option, how do we store the information? 
+- Is there a need for password reset functionality? If so, how should it work?
+- Are there any accessibility requirements for the login page?
+</details>
+
