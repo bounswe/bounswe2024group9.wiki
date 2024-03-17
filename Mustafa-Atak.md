@@ -43,7 +43,6 @@ There is a youtube video if you want more details about me!
 Here is what did I do week to weeks:
 <details>
 <summary><strong>Week 1</strong></summary>
-
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- |  ---------------- | ---------------- | 
 | Create a personal wiki page|~1 hour|30 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
@@ -54,44 +53,37 @@ Here is what did I do week to weeks:
 
 <details>
 <summary><strong>Week 2</strong></summary>
-
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Searching a new better organized and documented github page  | ~1hr | 30 mins | Research | [#26](https://github.com/bounswe/bounswe2024group9/issues/26) | 
 | Updating own wiki page added photo, aligned it etc. | ~15mins | 10 mins | Minor fix, design |  [#27](https://github.com/bounswe/bounswe2024group9/issues/27) | 
 | Put meeting notes under Meeting Notes #3 and organize it according to the issues | ~15mins | 1 hour | Documentation | Not assigned | 
 | Keep track of everyone's tasks related to updating the favorite repo | ~2 days | 2 weeks | Order Track | [#28](https://github.com/bounswe/bounswe2024group9/issues/28) | 
-
 </details>
 
 
 <details>
 <summary><strong>Week 3</strong></summary>
-
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| Weekly meeting | ~60 mins | 40 mins | Communication | None |
+| Weekly meeting | ~60 mins | 40 mins | Communication | Not assigned |
 | Do research on Wikidata, Linked Data, Wikidata API etc. | ~120 mins | 150 mins | Research | [#46](https://github.com/bounswe/bounswe2024group9/issues/46) |
 | Put meeting notes under Meeting Notes #4 and organize it according to the issues | ~1 hour | 45 minutes | Documentation | Not assigned | 
-
-
 </details>
+
 
 <details>
 <summary><strong>Week 4</strong></summary>
-
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ---------------------- | ------------------- | ---------------- | ---------- |
 | Make meeting with subcommunicators (since I am one of them) to decide general topics for mockups, requirements, and elicitation teams. Create a document stating the requirements for the elicitation sub-team. | ~45 mins | 90 mins | Meeting/Planning | [#59](https://github.com/bounswe/bounswe2024group9/issues/59) |
 | Meet with elicitation sub-team, discuss about the scope of elicitation questions and constitute elementary questions. | ~60 mins | 60 mins | Meeting/Planning | [#61](https://github.com/bounswe/bounswe2024group9/issues/61) |
 | Put meeting notes under Meeting Notes #6 and organize it according to the issues | ~30 mins| 30 minutes | Documentation | Not assigned | 
-
 </details>
 
 
 <details>
 <summary><strong>Week 5</strong></summary>
-
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ---------------------- | ------------------- | ---------------- | ---------- |
 | Organize customer meeting | ~60 mins | 90 mins | Communication | Not assigned |
@@ -99,9 +91,5 @@ Here is what did I do week to weeks:
 | Create Mockup Pages for Route Search | ~2 hours | 2 hours | Design | [#73](https://github.com/bounswe/bounswe2024group9/issues/73) | 
 | Write requirements for Route Search | ~1 hours | 50 minutes | Documentation | [#73](https://github.com/bounswe/bounswe2024group9/issues/73) | 
 | Write elicitation questions for Route Search | ~1 hours | 30 minutes | Documentation | [#73](https://github.com/bounswe/bounswe2024group9/issues/73) | 
-
-
-
-
 </details>
 
