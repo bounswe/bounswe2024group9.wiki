@@ -25,5 +25,13 @@ I don't like reading documentations, so i will share another video. I had no ide
 
 For the SPARQL part, I think @Mutti's suggestion is very informative. Even though I prefer videos, I think that tutorial can save lots of your time.
 
+## Ceylin Gebeş
+I personally prefer learning usage of an API from its original documentations, so I mostly wandered in here, [Wikidata's original page](https://www.wikidata.org/wiki/Wikidata:Introduction).
+
+When it comes to Linked Data, I think everyone should check out this Ted Talk on Youtube from the father of World Wide Web, Tim Berners Lee. It is really informatory and helps to understand how linked data works deeply. The video is [here](https://www.youtube.com/watch?v=OM6XIICm_qo). 
+
+About SPARQL, I recommend this [documentation](https://www.w3.org/TR/sparql11-query/) for further learning but it can be a little overwhelming for starters -including me-. However, I believe it would be really useful when it comes to implementation of our project.
+
+
 
 
