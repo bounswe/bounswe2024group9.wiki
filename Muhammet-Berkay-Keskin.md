@@ -52,3 +52,22 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 | Make research on Wikidata, RAM, Domain Analysis etc.| 90 mins |120 mins|Research| [#41](https://github.com/bounswe/bounswe2024group9/issues/41) | 
 | Attend face to face meeting| 60 mins |60 mins|Meeting| N/A| 
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Attend face to face meeting| 60 mins |60 mins|Meeting| N/A| 
+| Learn how to use HTML to create mock ups| 3 hours |4 hours|Learning| N/A| 
+| Create mock ups| 2 hours |2 hours|Design| [#63](https://github.com/bounswe/bounswe2024group9/issues/63) |
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Attend meeting| 60 mins |60 mins|Meeting| N/A| 
+| Create mock ups for mobile| 1 hour |2 hours|Design| [#65](https://github.com/bounswe/bounswe2024group9/issues/65) |
+</details>
