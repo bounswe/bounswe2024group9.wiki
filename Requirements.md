@@ -108,7 +108,6 @@
 * 2.2.2.7 As an extension, the user shall be able to share routes online.
 * 2.2.2.8 Users should be able to create route lists/collections. These collections should have their own pages and provide information about the set of POI whenever possible. 
 * 2.2.2.9 User shall be able to see their current route (the route they are on at the moment) or a planned route (a route they intend to take) along with their location (so that the user shall see their location relative to the planned route)
-* 2.2.2.10 Routes shall span one or more days.
 
 #### 2.2.3 Route Options
 * 2.2.3.1 Each route shall have a name and an optional description.
