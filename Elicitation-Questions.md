@@ -62,6 +62,29 @@
 
 </details>
 
+
+<details>
+
+<summary><strong> Route Details </summary></strong>
+
+- What details could be accessed? (Route description, location details, comments about each route)
+- Will there be details about the person who shared it? Will the number of followers be visible?
+- Will it be possible to access the account of the person who shared the post from the post details? How will access be provided? (Clicking on the profile photo, clicking on the username, swiping right for quick access to the profile, etc.)
+- What quick options can be applied for users from the post details? (Saving, liking, rerouting)
+- Will there be an option for rerouting?
+- Will comments made by users who are not followed be shown on the route?
+- Will comments made by blocked users be shown?
+- Will comments made by users who have been reported on another post be shown?
+- Should comments made by followed users be displayed higher than others?
+- Is there an option to like, save, or share comments?
+- Can someone re-share the post? (rerouting)
+- Which platforms can I share the post on?
+- When sharing the post, is it a link to the post or is the post converted to text? For security reasons, the former should be done.
+- Can the links to posts of private accounts be shared?
+- How will posts shared from a private account be protected when someone who doesn't follow that account tries to view the post?
+
+</details>
+
 <details>
 <summary><strong> Search results and the page design </summary></strong>
 
