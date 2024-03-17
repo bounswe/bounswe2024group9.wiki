@@ -85,7 +85,8 @@ Hi there! I'm Ceylin and this is my personal wiki page for CMPE352 & CMPE451 cou
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Attend customer meeting with the professor Suzan and take meeting notes| 60 mins | 120 mins | Discussion |[#75](https://github.com/bounswe/bounswe2024group9/issues/75)
-| Attend weekly meeting take meeting notes| 60 mins | 120 mins | Communication | None |
+| Attend weekly meeting & take meeting notes| 60 mins | 120 mins | Communication | None |
+| Attend briefing session with teammates that miss the weekly meeting | 30 mins | 20 mins | Communication | None |
 | Design project logo | 30 mins | 45 mins | Design | [#67](https://github.com/bounswe/bounswe2024group9/issues/67)|
 | Add route details page related requirements | 120 mins | 90 mins | Discussion / Design | [#81](https://github.com/bounswe/bounswe2024group9/issues/81)|
 | Create route details page related elicitation questions| 60 mins | 45 mins | Discussion/Design | [#83](https://github.com/bounswe/bounswe2024group9/issues/83)|
