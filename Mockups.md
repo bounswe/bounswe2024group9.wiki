@@ -10,9 +10,6 @@
 
 # Search Results
 
-## Web (Early Prototype)
-![search result web](https://github.com/bounswe/bounswe2024group9/assets/75087023/2333b4cf-dbed-4340-808f-fc0c91d778e1)
-
 ## Web
 ![search result web 2](https://github.com/bounswe/bounswe2024group9/assets/75087023/aa2d651a-3a3e-43bc-a6d3-100fa9ef059d)
 
@@ -23,6 +20,7 @@
 
 # Feed
 ## Web Feed Design
+> _by Kristina_
 ![2024-03-16 (2)](https://github.com/bounswe/bounswe2024group9/assets/68972243/ed15677f-4802-449f-82ec-471b92fb0c91)
 
 ## Mobile Feed Design
@@ -48,3 +46,14 @@
 
 ![rc-iphone-poi-overlay-off](https://github.com/bounswe/bounswe2024group9/assets/75302945/8a761d9a-41a1-4cc1-a31f-309650a9813b)
 ![rc-iphone-poi-overlay-on](https://github.com/bounswe/bounswe2024group9/assets/75302945/4ec3475c-71f3-4bd5-9271-9608e9085616)
+
+
+
+# First (Replaced) Ideas:
+
+## Web Search (Early Prototype)
+![search result web](https://github.com/bounswe/bounswe2024group9/assets/75087023/2333b4cf-dbed-4340-808f-fc0c91d778e1)
+
+## Web Feed (Early Prototype)
+> _by Kristina_
+![SWE_Feed_1](https://github.com/bounswe/bounswe2024group9/assets/68972243/3819b696-e84f-4fa5-83b7-613ef6385d9e)
