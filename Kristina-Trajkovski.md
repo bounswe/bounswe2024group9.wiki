@@ -81,6 +81,8 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 | Add feed related requirements | 3 hrs | 1 hr | Discussion/Design | [#70](https://github.com/bounswe/bounswe2024group9/issues/70)|
 | Add feed related elicitation questions| 1 hr | 1hr | Discussion/Design | [#72](https://github.com/bounswe/bounswe2024group9/issues/72)|
 | Add feed related mockups | 1 hr | 1.5 hrs| Discussion/Design | [#71](https://github.com/bounswe/bounswe2024group9/issues/71)|
+| Add summary and long-term plan to the milestone1 report | 1 hr | 1 hr | Documentation | [#86](https://github.com/bounswe/bounswe2024group9/issues/86)
+| Add contributions to the milestone1 report | 30 mins | 1 hr | Documentation | [#87](https://github.com/bounswe/bounswe2024group9/issues/87)
 </details>
 
 ***
