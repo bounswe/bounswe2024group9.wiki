@@ -24,6 +24,7 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Attend face to face meeting| 60 mins |60 mins|Meeting| N/A| 
 | Create a personal wiki page| 30 mins |20 mins|Documentation| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
 | Create ReadMe for the repository| 60 mins  |50 mins|Documentation, Design| [#3](https://github.com/bounswe/bounswe2024group9/issues/3) |
 | Share favorite repository| 5 mins |5 mins|Documentation| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
@@ -37,6 +38,7 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Attend face to face meeting| 60 mins |60 mins|Meeting| N/A| 
 | Update Favourite Repository| 15 mins |10 mins|Documentation fix| [#25](https://github.com/bounswe/bounswe2024group9/issues/25) | 
 | Add estimated duration to tasks| 5 mins  |5 mins|Documentation fix| [#23](https://github.com/bounswe/bounswe2024group9/issues/23) |
 | Add weekly progress| 10 mins |10 mins|Documentation| [#24](https://github.com/bounswe/bounswe2024group9/issues/24) |  
@@ -48,4 +50,5 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
 | Make research on Wikidata, RAM, Domain Analysis etc.| 90 mins |120 mins|Research| [#41](https://github.com/bounswe/bounswe2024group9/issues/41) | 
+| Attend face to face meeting| 60 mins |60 mins|Meeting| N/A| 
 </details>
