@@ -20,11 +20,24 @@
 - [Özgür Özerdem](https://github.com/bounswe/bounswe2024group9/wiki/Özgür-Özerdem)
 </details>
 
+<details>
+<summary><strong>📍 Project</strong></summary>
+
+- [Glossary 📖 ](https://github.com/bounswe/bounswe2024group9/wiki/Glossary)
+
+- [Requirements 📝](https://github.com/bounswe/bounswe2024group9/wiki/Requirements)
+
+- [Elicitation Questions 🙋‍♀️](https://github.com/bounswe/bounswe2024group9/wiki/Elicitation-Questions)
+
+- [Mockups 🖼](https://github.com/bounswe/bounswe2024group9/wiki/Mockups)
+
+- [Scenarios 🎬](https://github.com/bounswe/bounswe2024group9/wiki/Scenarios)
+
+</details>
 
 ### 📆 Planning
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
 - [Long-term Plan 📅](https://github.com/bounswe/bounswe2024group9/wiki/Long%E2%80%90term-planning-%F0%9F%93%85)
-- [Requirements](https://github.com/bounswe/bounswe2024group9/wiki/Requirements)
 
 ### 📑 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
