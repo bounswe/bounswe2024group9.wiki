@@ -39,6 +39,14 @@ For linked data, I watched the [classic](https://www.youtube.com/watch?v=4x_xzT5
 
 For SparQL, I checked [Wikipedia](https://en.wikipedia.org/wiki/SPARQL)! And also [Wikidata Query Service](https://query.wikidata.org/) was pretty helpful.
 
+## Halil Karabacak
+Wikidata provides a nice webpage related what it is and how to get started using it [at address](https://www.wikidata.org/wiki/Wikidata:Introduction). Then using the links in this page, I completed the "[Coordinets Route](https://www.wikidata.org/w/index.php?title=Q85408938&tour=wbcoordinates&data=ok)" to learn what information I gain about a place using Wikidata, since this is also related to our project. 
+
+For linked data, I watched the [classic](https://www.youtube.com/watch?v=4x_xzT5eF5Q&ab_channel=ManuSporny) after one of my friend's suggestion.
+
+Since I have no idea about query languages, I want to understand the basics and learned much from this [webpage](https://www.ontotext.com/knowledgehub/fundamentals/what-is-sparql/#:~:text=SPARQL%2C%20pronounced%20'sparkle'%2C,can%20be%20mapped%20to%20RDF.)
+
+
 
 
 
