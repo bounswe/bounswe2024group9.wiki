@@ -68,3 +68,12 @@
 
 ## Route Page (Early Prototype)
 ![image](https://github.com/bounswe/bounswe2024group9/assets/85364521/e7c907b3-fe36-4114-8199-3ac4e0187db8)
+
+## Route Creation & Modification (Early Prototype)
+
+### Web
+![old-1](https://github.com/bounswe/bounswe2024group9/assets/75302945/d5d8033f-fe1f-4888-a1e2-097fefe7171e)
+
+### Mobile
+![Group 15](https://github.com/bounswe/bounswe2024group9/assets/75302945/9dc2c589-25f7-4939-8518-e48958815ae7)
+![Group 17](https://github.com/bounswe/bounswe2024group9/assets/75302945/69b99962-fa9c-44e3-9a40-434ae6d1a554)
