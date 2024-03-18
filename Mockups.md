@@ -37,7 +37,8 @@
 
 # Route Details
 ## Web Route Details Page Design
-![web_route_details](https://github.com/bounswe/bounswe2024group9/assets/110239708/dce4e410-db6e-4e27-8250-eeb9fbe537f2)
+> _by Ceylin_
+![web_route_details](https://github.com/bounswe/bounswe2024group9/assets/110239708/53fbe9a7-0d77-47f5-9793-f6a90967cae2)
 
 
 # Route Creation & Modification
