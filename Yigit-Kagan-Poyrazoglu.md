@@ -56,7 +56,7 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 
 | Task | Estimated Duration | Actual Duration | Issues |
 |----|--------|-----|-------|
-| Requirements Analysis & Elicitation for Route Creation | ~45 min | 30 min | [#78](https://github.com/bounswe/bounswe2024group9/issues/78) |
+| Requirements Analysis & Elicitation for Route Creation | ~45 min | 30 min |[#76](https://github.com/bounswe/bounswe2024group9/issues/76),  [#78](https://github.com/bounswe/bounswe2024group9/issues/78) |
 | Creation of Mock-up Pages for Route Creation | 1 hr | ~1.5 hr | [#79](https://github.com/bounswe/bounswe2024group9/issues/79) |
 
 </details>
