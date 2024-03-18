@@ -145,11 +145,17 @@
 <summary><strong> Sign up </summary></strong>
 
 - Will sign ups be via email or username?
+
 - What will be the restrictions when determining username and password?
+
 - Will there be an email verification for sign up?
+
 - Will there be any requirement for unique username or email,for example,"this username is already registered"?
+
 - Will there be some verification system for preventing some blacklisted email addresses from being registered?
+
 - Will the system automatically log in to the created account after signing up?
+
 - Will there be an option for signing up via accounts from other platforms,like Facebook?
 
 </details>
