@@ -1,18 +1,17 @@
 # Sign Up
 
-##Web
+## Web
 ![image](https://github.com/bounswe/bounswe2024group9/assets/68972243/6cdf85e5-0c10-40d2-a444-33881c11c6a8)
 
 
-##Mobile
+## Mobile
 ![image](https://github.com/berkaykeskino/REVERSE/blob/main/Photos/signUpMobile.PNG?raw=true)
 
 
 # Sign In
-
 ![image](https://github.com/bounswe/bounswe2024group9/assets/68972243/32b55dac-dd91-4bb9-9376-e48d8dfa233c)
 
-##Mobile
+## Mobile
 ![image](https://github.com/berkaykeskino/REVERSE/blob/main/Photos/SignInMobile.PNG?raw=true)
 
 
