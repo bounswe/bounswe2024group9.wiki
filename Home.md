@@ -16,6 +16,7 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 - [Scenarios](https://github.com/bounswe/bounswe2024group9/wiki/Scenarios)
 
 # 📓 Meeting Notes:
+- [Meeting Notes #9 - 16/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%239)
 - [Meeting Notes #8 - 14/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%238)
 - [Customer Meeting Notes #1 - 14/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Customer-Meeting-Notes-%231)
 - [Meeting Notes #7 - 10/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%237)
