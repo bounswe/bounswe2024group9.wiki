@@ -32,6 +32,13 @@ When it comes to Linked Data, I think everyone should check out this Ted Talk on
 
 About SPARQL, I recommend this [documentation](https://www.w3.org/TR/sparql11-query/) for further learning but it can be a little overwhelming for starters -including me-. However, I believe it would be really useful when it comes to implementation of our project.
 
+## Muhammet Berkay Keskin
+I like learning the history too. So I watched [this video](https://www.youtube.com/watch?v=P3-nklyrDx4&ab_channel=DennyVrande%C4%8Di%C4%87) to make an introduction. Then followed [this web page](https://www.wikidata.org/wiki/Wikidata:Main_Page)
+
+For linked data, I watched the [classic](https://www.youtube.com/watch?v=4x_xzT5eF5Q&ab_channel=ManuSporny). 
+
+For SparQL, I checked [Wikipedia](https://en.wikipedia.org/wiki/SPARQL)! And also [Wikidata Query Service](https://query.wikidata.org/) was pretty helpful.
+
 
 
 
