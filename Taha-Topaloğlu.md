@@ -71,5 +71,8 @@ Why did I choose this repo:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- |
-|Creating mockups for the project|30 min|1 hour|Design| |
-|Write route details page related elicitation questions
+| Write route details page related elicitation questions|1 hour|1hour|Design| |
+| Creating mockups for the project|30 min|1.5 hour|Design| |
+| Write route details elication questions|1 hour|30 min|Design| |
+| Write milestone report executive summary|1 hour|1 hour|Documentation| |
+</details>
