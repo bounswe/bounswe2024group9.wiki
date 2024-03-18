@@ -30,12 +30,46 @@ Why did I choose this repo:
 <details>
 <summary><strong>Week 1</strong></summary>
 
-| **Task** | **Duration** | **Type of Work** | **Issues** |
-| -------- | ------------ | ---------------- |  ---------------- | 
-| Create a personal wiki page|40 mins|Documentation/Assignment| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
-| Organizing sidebar|30 mins|Design/Documentation| [#4](https://github.com/bounswe/bounswe2024group9/issues/4) | 
-| Studied git and also searched for a repo I would like|2 hours|Practice/Assignment| [#6](https://github.com/bounswe/bounswe2024group9/issues/6) | 
-| Adding labels|15 mins|Design| [#1](https://github.com/bounswe/bounswe2024group9/issues/1) |
-| Attend [weekly](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231) meeting|1 hour|Communication|  |
-| Attend 2nd [weekly](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%232) meeting|50 minutes|Communication|  |
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Create a personal wiki page|30 mins|40 mins|Documentation/Assignment| [#2](https://github.com/bounswe/bounswe2024group9/issues/2) | 
+| Organizing sidebar|20 mins|30 mins|Design/Documentation| [#4](https://github.com/bounswe/bounswe2024group9/issues/4) | 
+| Studied git and also searched for a repo I would like|2 hours|2 hours|Practice/Assignment| [#6](https://github.com/bounswe/bounswe2024group9/issues/6)  |
+| Adding labels|15 mins|15 mins|Design| [#1](https://github.com/bounswe/bounswe2024group9/issues/1) |
+| Attend [weekly](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231) meeting|1 hour|1 hour|Communication|N/A|
+| Attend 2nd [weekly](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%232) meeting|30 minutes|50 minutes|Communication|N/A|
 </details>
+
+<details>
+<summary><strong>Week 2</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+|Further studying git|1 hour|1 hour|Research|N/A|
+|Adding "estimating duration" to progress"|10 min|10 min|Fix|N/A|
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Overall research on Wikidata API and SPARQL|1 hour|1 hour|Research| | 
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- |
+| Finishing previous week's Wikidata search and writing it to search page|1.5 hour|2 hour|Research/Documentation| |
+| Meeting with mockup team members|1 hour|1 hour|Meating|N/A|
+</details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- |
+|Creating mockups for the project|30 min|1 hour|Design| |
+|Write route details page related elicitation questions
