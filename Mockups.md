@@ -40,10 +40,6 @@
 ![web_route_details](https://github.com/bounswe/bounswe2024group9/assets/110239708/dce4e410-db6e-4e27-8250-eeb9fbe537f2)
 
 
-# Route Page
-
-![image](https://github.com/bounswe/bounswe2024group9/assets/85364521/e7c907b3-fe36-4114-8199-3ac4e0187db8)
-
 # Route Creation & Modification
 
 ## Web / Desktop
@@ -66,3 +62,8 @@
 ## Web Feed (Early Prototype)
 > _by Kristina_
 ![SWE_Feed_1](https://github.com/bounswe/bounswe2024group9/assets/68972243/3819b696-e84f-4fa5-83b7-613ef6385d9e)
+
+
+
+## Route Page (Early Prototype)
+![image](https://github.com/bounswe/bounswe2024group9/assets/85364521/e7c907b3-fe36-4114-8199-3ac4e0187db8)
