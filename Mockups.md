@@ -81,3 +81,19 @@
 ### Mobile
 ![Group 15](https://github.com/bounswe/bounswe2024group9/assets/75302945/9dc2c589-25f7-4939-8518-e48958815ae7)
 ![Group 17](https://github.com/bounswe/bounswe2024group9/assets/75302945/69b99962-fa9c-44e3-9a40-434ae6d1a554)
+
+# Profile
+> _by Emin_
+
+## Web Profile Design for Actual Users
+![352_mockup](https://github.com/bounswe/bounswe2024group9/assets/57192244/0c2a6055-0b13-450f-be54-e84eda3e3128)
+
+## Web Profile Design for Other Users
+![Untitled](https://github.com/bounswe/bounswe2024group9/assets/57192244/049ece72-7181-4607-9bf1-658c7037ae9f)
+
+## Mobile Profile Design for Actual Users
+![Untitled-2](https://github.com/bounswe/bounswe2024group9/assets/57192244/45f4f881-cec5-48fc-9393-dec8c193cb33)
+
+## Mobile Profile Design for Other Users
+![Untitled-4](https://github.com/bounswe/bounswe2024group9/assets/57192244/011a789f-42f7-42a9-8a24-031a47a927c4)
+
