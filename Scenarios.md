@@ -78,6 +78,20 @@ After signing up, he locates to the search page and search for "Dolmabahce Palac
 
 He makes sure it is worth to visit and starts the beautiful journey.
 
+ ## Scenario #5
+>_by Burak_
+
+Having completed his doctorate's degree,Burak decides to go back to Turkey and visit some places in Istanbul.He has no idea where to go,he decides to get some help from the internet.After some research,he finds out that there is a platform called BuRota and decides to sign up.He enters email,username and password information and gets verification email to complete the process.
+
+
+![image](https://cdn.discordapp.com/attachments/1215373751013744640/1218889106130472981/siu.PNG?ex=66094df0&is=65f6d8f0&hm=09be5056de6671550178d123a2b8a0d1ba434a3ad3a638cfa0431360c84b5415&)
+
+After signing up, he decides to create a unique profile for himself.He enters his location,intro,sending connection request to some of his friends and connects to Facebook and Instagram from his BuRota account.Since some people spammed the comment section of the posts his friends,he had to block them using the block feature.After spending some time on BuRota,he finds out very interesting places to visit in Istanbul.
+
+![image](https://github.com/bounswe/bounswe2024group9/assets/103972661/a4fc0108-01bd-4030-84f5-3b6ea2fe8884)
+
+After creating his route,he begins the journey and enjoys his time.
+
 
 
 
