@@ -62,5 +62,6 @@ E-mail:ahmetcicekk006@gmail.com
 | Attend group meetings| 2 hours | 2 hours | Communication | N/A |
 | Do some research on Web Development | 2 hours | 2 hours | Research | N/A |
 | Add elicitation questions for sign up page| 30 minutes | 30 minutes | Documentation | #80 |
+| Create a scenario for sign up page | 20 minutes | 20 minutes | Documentation | N/A | 
 
 </details>
