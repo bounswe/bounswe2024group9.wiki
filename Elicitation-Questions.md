@@ -141,3 +141,14 @@
 - Are there any accessibility requirements for the login page?
 </details>
 
+<details>
+<summary><strong> Sign up </summary></strong>
+
+- Should sign ups be via email or username?
+- What will be the restrictions when determining username and password?
+- Should there be an email verification for sign up?
+- Should there be any requirement for unique username or email,for example,"this username is already registered"?
+- Should there be some verification system for preventing some blacklisted email addresses from being registered?
+- Should the system automatically log in to the created account after signing up?
+
+</details>
