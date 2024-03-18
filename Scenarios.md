@@ -3,9 +3,7 @@
 
 Mutti is very bored. He wants to go outside. He never saw the Dolmabahce Palace, but doesn't know what to do there. So, he logs in BuRota.
 
-
-![2](https://github.com/bounswe/bounswe2024group9/assets/103972661/192708d9-f66b-4c6a-8e33-48dd425a203b)
-
+![login2](https://github.com/bounswe/bounswe2024group9/assets/75087023/92bff564-be83-443d-92d5-44ad5e1ae2ba)
 
 After login, Mutti enters Dolmabahce Palace into the searching bar. Then, he checks the searching results and likes the first one.
 
@@ -13,7 +11,7 @@ After login, Mutti enters Dolmabahce Palace into the searching bar. Then, he che
 
 After that, he calls his girlfriend and waits for her. While waiting, he checks the route.
 
-- TODO: There will be a image here-
+![route details](https://github.com/bounswe/bounswe2024group9/assets/75087023/11779a38-70e5-48a4-a6b6-6df4f3552d22)
 
 After a romantic date, Mutti walks his girlfriend to her home. She thanks Mutti for this perfect date and kisses him. Thanks to the BuRota, Mutti returns his home happily.
 
