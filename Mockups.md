@@ -41,6 +41,9 @@
 ![web_route_details](https://github.com/bounswe/bounswe2024group9/assets/110239708/53fbe9a7-0d77-47f5-9793-f6a90967cae2)
 
 
+![web_route_details_mobile](https://github.com/bounswe/bounswe2024group9/assets/85364521/693072d1-2073-4942-a4aa-10cb928815b8)
+> _by Taha_
+
 # Route Creation & Modification
 
 ## Web / Desktop
