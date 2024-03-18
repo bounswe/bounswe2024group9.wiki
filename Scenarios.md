@@ -66,13 +66,13 @@ He is happy with the interface and thinks if he was a professor and this was an 
  ## Scenario #4
 >_by Berkay_
 
-For all 18 years Berkay spent in Tuzla, he has never travelled the famous locations of Istanbul. One day, he gets bored of Tuzla and decides to get out of his shell to visit Topkapi Palace. But he doesn't know what he will do there and what to do next. So he checks if there is a website called "BuRota". Yes, fortunately! He immediately signs up.
+For all 18 years Berkay spent in Tuzla, he has never travelled the famous locations of Istanbul. One day, he gets bored of Tuzla and decides to get out of his shell to visit Dolmabahce Palace. But he doesn't know what he will do there and what to do next. So he checks if there is a website called "BuRota". Yes, fortunately! He immediately signs up.
 
 
 ![2](https://private-user-images.githubusercontent.com/68972243/311850246-32b55dac-dd91-4bb9-9376-e48d8dfa233c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTA3NjUwODgsIm5iZiI6MTcxMDc2NDc4OCwicGF0aCI6Ii82ODk3MjI0My8zMTE4NTAyNDYtMzJiNTVkYWMtZGQ5MS00YmI5LTkzNzYtZTQ4ZDhkZmEyMzNjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMTglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzE4VDEyMjYyOFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTg4YzUzYzZlOTVmNjU3ZjA5N2VjY2ZiN2FjZDZmZDkwOTNlNzNiYzRmYmEyNGE4NTMxMWViODFiODMyMDFkN2EmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.7zCYAnxYbB9QWDf9D0hqnUNQ4st_5fz_5tNi4-fsiOk)
 
 
-After signing up, he locates to the search page and search for "Topkapi Palace". Examines the results and gets some information about Topkapi Palace by reading the information on top of the page.
+After signing up, he locates to the search page and search for "Dolmabahce Palace". Examines the results and gets some information about Dolmabahce Palace by reading the information on top of the page.
 
 ![image](https://private-user-images.githubusercontent.com/75087023/313413209-aa2d651a-3a3e-43bc-a6d3-100fa9ef059d.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTA3NjU1OTgsIm5iZiI6MTcxMDc2NTI5OCwicGF0aCI6Ii83NTA4NzAyMy8zMTM0MTMyMDktYWEyZDY1MWEtM2EzZS00M2JjLWE2ZDMtMTAwZmE5ZWYwNTlkLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMTglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzE4VDEyMzQ1OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTAxMmE5N2I0NWJiMTE4OTM1Nzk5YmM4Y2FiZDk3OGNhMTYxMWE3NGZjZDA2NDBmY2VkZGM3YWIxMmE2ZjAxZjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.5417shauIt7WlIIK3LugkJF_M7qrF-zkeAlgokBJOQo)
 
