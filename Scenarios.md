@@ -48,4 +48,22 @@ She surfed around her feed a little bit and found a route that fits their criter
 
 She wanted to read info about the places in the route and clicked one of the nodes in the map on the page. She could see both detailed information about the place post owner’s comments about that place in a box. “Cool!” she said to herself. After reading some comments from other users and writing down some tips from comments, she clicked “Reroute it!” button to start this journey with his friend. (Spoiler: They both enjoyed their Sunday thanks to BuRota!)
 
- 
+ ## Scenario #3
+>_by Yigit and Ozgur_
+
+After having a nice walk around the campus Yigit decides to save this route so he can recommend to his friends. From his phone he first adds the points he went through with the exact order.
+
+
+![2](https://private-user-images.githubusercontent.com/75302945/313406181-4ec3475c-71f3-4bd5-9271-9608e9085616.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTA3NjM1MDYsIm5iZiI6MTcxMDc2MzIwNiwicGF0aCI6Ii83NTMwMjk0NS8zMTM0MDYxODEtNGVjMzQ3NWMtNzFmMy00YmQ1LTkyNzEtOTYwOGU5MDg1NjE2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMTglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzE4VDEyMDAwNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPThhYWQ3M2VhNDRmMjNiOTZjMzcyZTUxZDljZDQxMTljYjdhN2I0Y2QzMjY5MjMwODZhNGE5MWNiYWMyZmRlMDYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.m04KdTovM2NKjJfzLwUk6o0-BV3ovOnGzaYbbTJxGqk)
+
+
+Then he checks out the map to see what the route looks like as a whole.
+
+![image](https://private-user-images.githubusercontent.com/75302945/313406176-8a761d9a-41a1-4cc1-a31f-309650a9813b.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTA3NjM1MDYsIm5iZiI6MTcxMDc2MzIwNiwicGF0aCI6Ii83NTMwMjk0NS8zMTM0MDYxNzYtOGE3NjFkOWEtNDFhMS00Y2MxLWEzMWYtMzA5NjUwYTk4MTNiLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAzMTglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMzE4VDEyMDAwNlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTNlODA0OWQ4YTQ0NjNkNzIxODQ4YWNhYjlkMzJlZTI5NGY5Mzc5NWEzYzk0MzBhODNjMjZjNmMzNjkxMTRiMDQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.DWJLMb2Xv6yDLWMf5P2HSfm7uuPTQVJQKYOqGzL3At0)
+
+He is happy with the interface and thinks if he was a professor and this was an assignment he would give and A+ to all team.
+
+
+
+
+
