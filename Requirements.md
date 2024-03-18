@@ -79,6 +79,16 @@
 - 1.1.5.3.1 Users shall also be able to share their trips on other platforms like Facebook and Instagram.
 - 1.1.5.3.2 Users shall be able to connect their accounts to Facebook or Instagram,which will be visible to other users.
 
+#### 1.1.6 Notifications
+##### 1.1.6.1 **Account related**
+- 1.1.6.1.1 A notification should be sent to the user when the user did not login for a long time.
+- 1.1.6.1.2 A welcome notification shall be sent to the user when the user first creates an account.
+##### 1.1.6.2 **Social interaction notifications**
+- 1.1.6.2.1 A notification shall be made when user y follows user x
+- 1.1.6.2.2 A notification shall be made when user y likes the route of user x
+##### 1.1.6.3 **Recomendation Notifications**
+- 1.1.6.3.1 New Routes should be suggested to users by the system.
+
 ## 2. System Requirements
 ### 2.1 Feed Mechanism
 - 2.1.1 All users should see routes shared by the people they follow publicly in their feed excluding the user itself.
