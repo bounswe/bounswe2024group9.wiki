@@ -71,7 +71,6 @@ Here is what did I do week to weeks:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| Weekly meeting | ~60 mins | 40 mins | Communication | Not assigned |
 | Do research on Wikidata, Linked Data, Wikidata API etc. | ~120 mins | 150 mins | Research | [#46](https://github.com/bounswe/bounswe2024group9/issues/46) |
 | Put meeting notes under Meeting Notes #4 and organize it according to the issues | ~1 hour | 45 minutes | Documentation | Not assigned | 
 
@@ -104,3 +103,11 @@ Here is what did I do week to weeks:
 
 </details>
 
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Create a new tag for Tracker Issues and assign the previous issues with that new tag | ~15 mins | 10 mins | Design | Not assigned |
+
+</details>
