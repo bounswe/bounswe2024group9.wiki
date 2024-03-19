@@ -89,7 +89,7 @@
 ##### 1.1.6.3 **Recomendation Notifications**
 - 1.1.6.3.1 New Routes should be suggested to users by the system.
 
-## 2. System Requirements
+### 2. System Requirements
 ### 2.1 Feed Mechanism
 - 2.1.1 All users should see routes shared by the people they follow publicly in their feed excluding the user itself.
 - 2.1.1 Routes in the feed should include the following information: city, country, username, profile photo of the user, route title, starting and ending of route, number of likes, an optional text message, and no comments.
@@ -144,3 +144,20 @@
 * 2.4.7 Map downloaded shall mimic Google Maps or OSM downloads with some differences:
     - 2.4.7.1 Area shall be large enough to cover the route but not too large. 
     - 2.4.7.2 Map should contain all POI in the area and nothing other than the POI in the area (not final).
+
+## 2. Non-Functional Requirements
+### 2.1 Security
+* 2.1.1  Each user shall be able to decide which data,like email and location, shall be visible to other users.
+* 2.1.2 Strong encryption mechanisms shall be implemented to ensure that no third parties shall be able to access any sensitive data.
+* 2.1.3 A user-friendly and easy-to-use password recovery mechanism shall be implemented.
+* 2.1.4 Some tips shall be provided to users to ensure that they create strong passwords.
+* 2.1.5 Strict controls shall be implemented to restrict the access to sensitive data like email and phone numbers.These data shall only be accessed when it is necessary,like password recovery.
+* The system should use HTTPS over HTTP protocol to provide more security.
+### 2.2 Response
+* 2.2.1 A request by the user to the server such as searching a node, or route etc. should be responded less than 2 seconds. 
+* 2.2.2 User shouldn’t make more than two requests at a time.
+### 2.3 Availability
+* 2.3.1 The application shall be available on both a website and a native mobile application on Android platforms.
+* 2.3.2 The application should support English and Turkish characters.
+### 2.4 Reliability
+* 2.4.1 Application should always run on the server always
