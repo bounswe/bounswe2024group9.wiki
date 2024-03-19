@@ -38,5 +38,39 @@ Hello this is my personal wiki web page for CMPE352. My name is Özgür Özerdem
 | Check out new repos and make sure the repos I shared are proper | 40 mins |30 mins | research | [#34](https://github.com/bounswe/bounswe2024group9/issues/34)
 </details>
 
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Attend group meeting | 1 hour | 1 hour | Communication | N/A | 
+
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Discuss requirements with "requirements subteam" members| 1 days | 2 days | Design/Meeting| [#58](https://github.com/bounswe/bounswe2024group9/issues/58) |
+|Create requirements questions for the assigned group| 30 minutes | 30 minutes | Meeting | N/A |
+| Take notes for the meeting| 1 hour | 1 hour | Communication | [notes](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%237) |
+| Attend group meetings| 1 hour | 1 hour | Communication | N/A |
+</details>
+
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Create a mockup for Route Creation| 2 hour | 3 hours | Design | [#79](https://github.com/bounswe/bounswe2024group9/issues/79) |
+| Attend group meetings| 2 hours | 2 hours | Communication | N/A |
+| Do some research on Wikidata, SPARQL, Wikidata API etc.|1 hour|1 hour| Research| [#54](https://github.com/bounswe/bounswe2024group9/issues/54) | 
+| Add elicitation and Requirements for Route Creation| 2 hour | 1 hour | Documentation | [#68](https://github.com/bounswe/bounswe2024group9/issues/68) |
+| Create a scenario for Route Creation | 1 hour | 1 hour | Documentation | [#89](https://github.com/bounswe/bounswe2024group9/issues/89) | 
+| Add Contributions to milestone report | 1 hour | 2 hour | Documentation | N/A | 
+</details>
+
+
 ***
 
