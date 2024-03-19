@@ -73,6 +73,6 @@ Why did I choose this repo:
 | -------- | ------------ | ------------ | ---------------- |  ---------------- |
 | Write route details page related requirements|1 hour|1hour|Design|[#81](https://github.com/bounswe/bounswe2024group9/issues/81)|
 | Creating mockups for the project|30 min|1.5 hour|Design|[#82](https://github.com/bounswe/bounswe2024group9/issues/82)|
-| Write route details elication questions|1 hour|30 min|Design|[#83](https://github.com/bounswe/bounswe2024group9/issues/83)|
-| Write milestone report executive summary|1 hour|1 hour|Documentation| |
+| Write route details elicitation questions|1 hour|30 min|Design|[#83](https://github.com/bounswe/bounswe2024group9/issues/83)|
+| Add contributions to Milestone 1 Report|1 hour|1 hour|Documentation| |
 </details>
