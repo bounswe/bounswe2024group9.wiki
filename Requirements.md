@@ -57,6 +57,7 @@
 - 1.1.4.5 All users except guests shall be able to edit their profile information.
 - 1.1.4.6 All users except guests shall be able to edit their profile information such as profile photo, hiding their followers & followings.
 - 1.1.4.7 Users should be able to delete their accounts.
+- 1.1.4.8 Users shall be able to report other users' posts.
 
 #### 1.1.5 Social Interaction
 ##### 1.1.5.1 **Interaction with other users**
