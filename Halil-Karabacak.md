@@ -16,6 +16,7 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 
 ## Weekly Efforts
 
+<details>
 <summary><strong>Week 5</strong></summary>
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
