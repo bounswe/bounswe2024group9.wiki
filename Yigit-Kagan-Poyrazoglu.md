@@ -58,5 +58,6 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 |----|--------|-----|-------|
 | Requirements Analysis & Elicitation for Route Creation | ~45 min | 30 min |[#76](https://github.com/bounswe/bounswe2024group9/issues/76),  [#78](https://github.com/bounswe/bounswe2024group9/issues/78) |
 | Creation of Mock-up Pages for Route Creation | 1 hr | ~1.5 hr | [#79](https://github.com/bounswe/bounswe2024group9/issues/79) |
-
+| Written subsection c) of Milestone 1 report | 30 min | 40 min | [#88](https://github.com/bounswe/bounswe2024group9/issues/88) |
+| Added personal work to Milestone 1 report | 30 min | 30 min | [#94](https://github.com/bounswe/bounswe2024group9/issues/94) |
 </details>
