@@ -54,7 +54,7 @@ Why did I choose this repo:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Overall research on Wikidata API and SPARQL|1 hour|1 hour|Research| | 
+| Overall research on Wikidata API and SPARQL|1 hour|1 hour|Research|[#52](https://github.com/bounswe/bounswe2024group9/issues/52)| 
 </details>
 
 <details>
@@ -62,7 +62,7 @@ Why did I choose this repo:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- |
-| Finishing previous week's Wikidata search and writing it to search page|1.5 hour|2 hour|Research/Documentation| |
+| Finishing previous week's Wikidata search and writing it to search page|1.5 hour|2 hour|Research/Documentation|[#52](https://github.com/bounswe/bounswe2024group9/issues/52) |
 | Meeting with mockup team members|1 hour|1 hour|Meating|N/A|
 </details>
 
@@ -71,8 +71,8 @@ Why did I choose this repo:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- |
-| Write route details page related elicitation questions|1 hour|1hour|Design| |
-| Creating mockups for the project|30 min|1.5 hour|Design| |
-| Write route details elication questions|1 hour|30 min|Design| |
+| Write route details page related requirements|1 hour|1hour|Design|[#81](https://github.com/bounswe/bounswe2024group9/issues/81)|
+| Creating mockups for the project|30 min|1.5 hour|Design|[#82](https://github.com/bounswe/bounswe2024group9/issues/82)|
+| Write route details elication questions|1 hour|30 min|Design|[#83](https://github.com/bounswe/bounswe2024group9/issues/83)|
 | Write milestone report executive summary|1 hour|1 hour|Documentation| |
 </details>
