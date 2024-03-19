@@ -159,3 +159,25 @@
 - Will there be an option for signing up via accounts from other platforms,like Facebook?
 
 </details>
+
+<details>
+<summary><strong> Profile page </summary></strong>
+
+- Will there be private profiles? If yes, how do they interact with public profiles?
+
+- Will private profiles’ likes and comments in public profiles’ posts be visible to everyone or just the 2 users in that specific interaction?
+
+- If there are private profiles, can their names appear in search results?
+
+- How will the password resetting be done, if the user forgets it? Will there be a recovery email or security questions?
+
+- Can users block other users and report them? Are comments made by blocked users on routes also hidden from us?
+
+- Can users directly communicate with each other, like Instagram DM?
+
+- Can users delete their account, and use the same email/phone number to login again?
+
+- Can users share other users' posts?
+
+</details>
+
