@@ -16,6 +16,17 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 
 ## Weekly Efforts
 
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Add feed related requirements | 3 hrs | 1 hr | Discussion/Design | [#70](https://github.com/bounswe/bounswe2024group9/issues/70)|
+| Add feed related elicitation questions| 1 hr | 1hr | Discussion/Design | [#72](https://github.com/bounswe/bounswe2024group9/issues/72)|
+| Add feed related mockups | 1 hr | 1.5 hrs| Discussion/Design | [#71](https://github.com/bounswe/bounswe2024group9/issues/71)|
+| Add contributions to the milestone1 report | 30 mins | 1 hr | Documentation | [#91](https://github.com/bounswe/bounswe2024group9/issues/91)
+| Complete the Part-4 of Deliverable| 30 mins | 1 hr | Documentation | [#99](https://github.com/bounswe/bounswe2024group9/issues/99)
+</details>
+
 <details>
 <summary><strong>Week 4</strong></summary>
 
