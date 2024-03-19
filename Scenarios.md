@@ -90,6 +90,24 @@ After signing up, he decides to create a unique profile for himself.He enters hi
 
 After creating his route,he begins the journey and enjoys his time.
 
+ ## Scenario #6
+>_by Emin_
+
+Emin was boring at home and try to plan a trip for himself for the weekend. So he opens BuRota application from his phone. He reaches a profile who was suggested for him before. So he goes to his profile and checks what he posted as routes.
+
+![Untitled-4](https://github.com/bounswe/bounswe2024group9/assets/57192244/eccfb8cd-4029-43c8-843d-2f6558dd2cad)
 
 
+After that he said "What is this? Is this a joke? Why do I get these kind of profiles' suggestions?" and goes back to his profile by touching his avatar on the down-right corner, in order to fix the suggested profiles.
 
+![Untitled-2](https://github.com/bounswe/bounswe2024group9/assets/57192244/8583df6d-5eb3-40a4-8fef-bdeaf4aef5c7)
+
+Then he says there shall be options for me to select what is suggested to me and touches the settings button on the up.
+
+![Untitled-5](https://github.com/bounswe/bounswe2024group9/assets/57192244/15032c25-9232-4459-8102-d1fe4bf1ebae)
+
+Now he continues with the "Interests" tab here.
+
+![Untitled-6](https://github.com/bounswe/bounswe2024group9/assets/57192244/53abd8f5-a9b0-4b2e-8040-873cde4d5aa7)
+
+Then he selects what topics he was into one by one and touches the "Done" button downside. So he will not see any unrelated suggestions now. Emin is happy.
