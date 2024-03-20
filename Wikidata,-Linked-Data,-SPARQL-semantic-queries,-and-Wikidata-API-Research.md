@@ -55,5 +55,5 @@ Another textbook from libgen which I found useful is [Linked Data-Evolving the W
 
 For studying linked data,I found [this website](http://linkeddatabook.com/editions/1.0/) useful.It provides very detailed information about linked data
 
-And the best resource for getting info about Wikidata is the [official website](https://www.wikidata.org/wiki/[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page):Main_Page)
+And the best resource for getting info about Wikidata is the [official website](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 
