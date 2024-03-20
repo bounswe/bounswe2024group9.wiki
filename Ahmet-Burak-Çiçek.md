@@ -58,11 +58,11 @@ E-mail:ahmetcicekk006@gmail.com
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Create a mockup for Sign Up & Login page| 1 hour | 3 hours | Design | #65 |
+| Create a mockup for Sign Up & Login page| 1 hour | 3 hours | Design | [#65](https://github.com/bounswe/bounswe2024group9/issues/65) |
 | Attend group meetings| 2 hours | 2 hours | Communication | N/A |
 | Do some research on Web Development | 2 hours | 2 hours | Research | N/A |
-| Add elicitation questions for sign up page| 30 minutes | 30 minutes | Documentation | #80 |
+| Add elicitation questions for sign up page| 30 minutes | 30 minutes | Documentation | [#80](https://github.com/bounswe/bounswe2024group9/issues/80) |
 | Create a scenario for sign up page | 20 minutes | 20 minutes | Documentation | N/A | 
-| Search for some useful resources on Wikidata,SparQL and linked data| 1 hour | 1 hour | Research| #53 |
+| Search for some useful resources on Wikidata,SparQL and linked data| 1 hour | 1 hour | Research| [#53](https://github.com/bounswe/bounswe2024group9/issues/53) |
 
 </details>
