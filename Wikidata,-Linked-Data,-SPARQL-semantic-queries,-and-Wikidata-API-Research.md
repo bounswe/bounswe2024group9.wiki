@@ -46,7 +46,14 @@ For linked data, I watched the [classic](https://www.youtube.com/watch?v=4x_xzT5
 
 Since I have no idea about query languages, I want to understand the basics and learned much from this [webpage](https://www.ontotext.com/knowledgehub/fundamentals/what-is-sparql/#:~:text=SPARQL%2C%20pronounced%20'sparkle'%2C,can%20be%20mapped%20to%20RDF.)
 
+## Ahmet Burak Çiçek
+When it comes to learning anything about computer science,I resort to textbooks.So my go-to resource for SparQL is [Learning SparQL textbook](https://www.learningsparql.com/).A PDF of the book is available on [libgen](https://libgen.is/book/index.php?md5=0260204859FC568E931C5EF0B3E56C25).
 
+Apart from the textbook which may become cumbersome to follow in some situations,I found [this website](https://sparql.dev/article/How_to_write_basic_SPARQL_queries.html) useful.It provides summary info about SparQL and is life-saving if the time is limited.
 
+Another textbook from libgen which I found useful is [Linked Data-Evolving the Web Into a Global Data Space](https://libgen.is/book/index.php?md5=320B51F636D702321622FC208C9EF2C8).
 
+For studying linked data,I found [this website](http://linkeddatabook.com/editions/1.0/) useful.It provides very detailed information about linked data
+
+And the best resource for getting info about Wikidata is the [official website](https://www.wikidata.org/wiki/[Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page):Main_Page)
 
