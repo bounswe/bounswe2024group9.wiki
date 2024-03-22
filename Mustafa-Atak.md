@@ -109,5 +109,6 @@ Here is what did I do week to weeks:
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ---------------------- | ------------------- | ---------------- | ---------- |
 | Create a new tag for Tracker Issues and assign the previous issues with that new tag | ~15 mins | 10 mins | Design | [#105](https://github.com/bounswe/bounswe2024group9/issues/105) |
+| Create a new issue template called Tracker Issue Template| ~15 mins | 20 mins | Design | [#105](https://github.com/bounswe/bounswe2024group9/issues/105) |
 
 </details>
