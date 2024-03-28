@@ -14,11 +14,6 @@
    - 1.1.1.2.3 Basic users should be able to get mails about important actions on their accounts and recommended routes.
    - 1.1.1.2.4 Basic users should be able to route, re-route other users’ routes.
 
-##### 1.1.1.3 **Contributors**
-   - 1.1.1.3.1 Contributors shall be able to perform the same actions as basic users.
-   - 1.1.1.3.2 Contributors should be able to take some privileged actions such as correction on information given in a route.
-   - 1.1.1.3.3 Contributors should be able to edit node information.
-
 ##### 1.1.1.4. **Admins**
    - 1.1.1.4.1 Admins shall be able to perform the same actions as contributors.
    - 1.1.1.4.2 Admins shall be able to edit, remove, delete, lock routes.
