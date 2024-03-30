@@ -88,5 +88,5 @@ Scenario Feedbacks:
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ---------------- |
-| Inform the rest of the team about meeting  | Mutti, Yigit, Taha, Emin | 31/03/2024, 23:59 | [#110](https://github.com/bounswe/bounswe2024group9/issues/110) |
+| Inform the rest of the team about meeting  | Mutti, Yigit, Taha, Emin | 31/03/2024, 23:59 | [#110](https://github.com/bounswe/bounswe2024group9/issues/110) [Notes #10](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2310) |
 | Prepare the note about feedback meeting  | Mustafa (Mutti) | 31/03/2024, 23:59 | [#109](https://github.com/bounswe/bounswe2024group9/issues/109) |
