@@ -46,9 +46,9 @@ We also noted that we should start implementing our application soon, so learnin
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** | **Reviewer(s)** |
 | -------- | ------------ | ---------------- | ---------------- |--------------------|
-| Revise the requirements (structure, glossary, details + open/assign other issues to team members as necessary) | Mutti, Halil | 07.04.2024. | [ADD ISSUE] | Kristina |
-| Change colors of login/signup mockups | Berkay, Ahmet | 07.04.2024. | [ADD ISSUE]| Emin |
-| Revise elicitation questions (format, structure, deletion, answers) | Ceylin, Yiğit Kağan | 07.04.2024.| [ADD ISSUE] | Özgür |
+| Revise the requirements (structure, glossary, details + open/assign other issues to team members as necessary) | Mutti, Halil | 07.04.2024. | [#111](https://github.com/bounswe/bounswe2024group9/issues/111) | Kristina |
+| Change colors of login/signup mockups | Berkay, Ahmet | 07.04.2024. | [#112](https://github.com/bounswe/bounswe2024group9/issues/112) | Emin |
+| Revise elicitation questions (format, structure, deletion, answers) | Ceylin, Yiğit Kağan | 07.04.2024.| [#113](https://github.com/bounswe/bounswe2024group9/issues/113) | Özgür |
 | Login and Signup Diagrams | Ceylin, Taha | 14.04.2024.| [ADD ISSUE] | Berkay, Ahmet|
 | Feed Diagrams | Mutti, Eray| 14.04.2024.| [ADD ISSUE] | Kristina, Halil|
 | Search Results Diagrams| Kristina, Halil | 14.04.2024.| [ADD ISSUE] | Mutti, Eray|
