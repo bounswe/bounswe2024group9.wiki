@@ -5,7 +5,7 @@
 
 
 ## Mobile
-![image](https://github.com/berkaykeskino/REVERSE/blob/main/Photos/su1.PNG?raw=true)
+![image](https://raw.githubusercontent.com/berkaykeskino/REVERSE/main/Photos/su1.png)
 
 
 # Sign In
@@ -14,7 +14,7 @@
 ![image](https://github.com/bounswe/bounswe2024group9/assets/68972243/32b55dac-dd91-4bb9-9376-e48d8dfa233c)
 
 ## Mobile
-![image](https://github.com/berkaykeskino/REVERSE/blob/main/Photos/su1.png?raw=true)
+![image](https://github.com/berkaykeskino/REVERSE/blob/main/Photos/si1.png?raw=true)
 
 
 # Search Results
