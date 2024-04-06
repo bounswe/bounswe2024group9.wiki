@@ -85,4 +85,32 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 | Add contributions to the milestone1 report | 30 mins | 1 hr | Documentation | [#87](https://github.com/bounswe/bounswe2024group9/issues/87)
 </details>
 
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Go over the feedback received in Milestone 1, assign tasks | 15 mins | 20 mins | Discussion | N/A
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Start working on design diagrams related to search results | 4 hours | 1.5 hours (to be continued) | Design  | [#114](https://github.com/bounswe/bounswe2024group9/issues/114)
+
+
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Complete design diagrams related to search results | 2 hours | 1.5 hours | Design  | [#114](https://github.com/bounswe/bounswe2024group9/issues/114)
+| Research API implementation and start working on it | 2-3 hours | | Research/Implementation | N/A
+
+</details>
+
 ***
