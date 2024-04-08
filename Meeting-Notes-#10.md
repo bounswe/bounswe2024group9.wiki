@@ -52,7 +52,7 @@ We also noted that we should start implementing our application soon, so learnin
 | Login and Signup Diagrams | Ceylin, Taha | 14.04.2024.| [ADD ISSUE] | Berkay, Ahmet|
 | Feed Diagrams | Mutti, Eray| 14.04.2024.| [ADD ISSUE] | Kristina, Halil|
 | Search Results Diagrams| Kristina, Halil | 14.04.2024.| [#114](https://github.com/bounswe/bounswe2024group9/issues/114) | Mutti, Eray|
-| Route Creation Diagrams | Ahmet, Berkay | 14.04.2024.| [ADD ISSUE] | Yiğit Kağan, Özgür |
+| Route Creation Diagrams | Ahmet, Berkay | 14.04.2024.| [#116](https://github.com/bounswe/bounswe2024group9/issues/116) | Yiğit Kağan, Özgür |
 |Route Details Diagrams| Emin | 14.04.2024.| [ADD ISSUE] | Ceylin, Taha|
 |Profile Diagrams| Yiğit Kağan, Özgür |14.04.2024.| [ADD ISSUE] | Emin|
 
