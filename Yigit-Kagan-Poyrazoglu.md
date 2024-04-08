@@ -62,3 +62,41 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 | Written subsection c) of Milestone 1 report | 30 min | 40 min | [#88](https://github.com/bounswe/bounswe2024group9/issues/88) |
 | Added personal work to Milestone 1 report | 30 min | 30 min | [#94](https://github.com/bounswe/bounswe2024group9/issues/94) |
 </details>
+
+<details>
+<summary> Week 6 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Nothing | NaN | NaN | NaN |
+
+</details>
+
+<details>
+<summary> Week 7 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Nothing | NaN | NaN | NaN |
+
+</details>
+
+<details>
+<summary> Week 8 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Nothing | NaN | NaN | NaN |
+
+</details>
+
+<details>
+<summary> Week 9 </summary>
+
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|-------|
+| Study lectures regarding diagrams | 1 hr | NaN | No issue |
+| Revise elicitation questions | 1 hr | NaN | [#113](https://github.com/bounswe/bounswe2024group9/issues/113) |
+| Create diagrams for profile creation | 2 hrs | NaN | [#116](https://github.com/bounswe/bounswe2024group9/issues/116) |
+
+</details>
