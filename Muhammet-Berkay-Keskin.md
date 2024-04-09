@@ -90,7 +90,7 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 </details>
 
 <details>
-<summary><strong>Week 7</strong></summary>
+<summary><strong>Week 8</strong></summary>
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
