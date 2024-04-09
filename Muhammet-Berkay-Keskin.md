@@ -73,3 +73,26 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 | Complete research on Wikidata, RAM, Domain Analysis etc.| 120 mins |150 mins|Research| [#51](https://github.com/bounswe/bounswe2024group9/issues/51) | 
 | Add scenario| 15 mins |20 mins| - | [#93](https://github.com/bounswe/bounswe2024group9/issues/93) | 
 </details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Learn creating diagrams| 30 mins |30 mins| Research | N/A| 
+</details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Create class diagram for route creation| 60 mins |30 mins| Design | [#117](https://github.com/bounswe/bounswe2024group9/issues/117)| 
+</details>
