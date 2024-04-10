@@ -49,7 +49,7 @@ We also noted that we should start implementing our application soon, so learnin
 | Revise the requirements (structure, glossary, details + open/assign other issues to team members as necessary) | Mutti, Halil | 07.04.2024. | [#111](https://github.com/bounswe/bounswe2024group9/issues/111) | Kristina |
 | Change colors of login/signup mockups | Berkay, Ahmet | 07.04.2024. | [#112](https://github.com/bounswe/bounswe2024group9/issues/112) | Emin |
 | Revise elicitation questions (format, structure, deletion, answers) | Ceylin, Yiğit Kağan | 07.04.2024.| [#113](https://github.com/bounswe/bounswe2024group9/issues/113) | Özgür |
-| Login and Signup Diagrams | Ceylin, Taha | 14.04.2024.| [ADD ISSUE] | Berkay, Ahmet|
+| Login and Signup Diagrams | Ceylin, Taha | 14.04.2024.| [#118](https://github.com/bounswe/bounswe2024group9/issues/118) | Berkay, Ahmet|
 | Feed Diagrams | Mutti, Eray| 14.04.2024.| [#115](https://github.com/bounswe/bounswe2024group9/issues/115)  | Kristina, Halil|
 | Search Results Diagrams| Kristina, Halil | 14.04.2024.| [#114](https://github.com/bounswe/bounswe2024group9/issues/114) | Mutti, Eray|
 | Route Creation Diagrams | Ahmet, Berkay | 14.04.2024.| [#117](https://github.com/bounswe/bounswe2024group9/issues/117) | Yiğit Kağan, Özgür |
