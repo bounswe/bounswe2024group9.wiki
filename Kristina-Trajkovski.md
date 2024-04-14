@@ -109,7 +109,16 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Complete design diagrams related to search results | 2 hours | 1.5 hours | Design  | [#114](https://github.com/bounswe/bounswe2024group9/issues/114)
-| Research API implementation and start working on it | 2-3 hours | | Research/Implementation | N/A
+| Research API implementation and start working on it | 2-3 hours | 4+ hours| Research/Implementation | N/A
+
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Work on API Implementation| 3-4 hours |  | Implementation | [#120](https://github.com/bounswe/bounswe2024group9/issues/120)
 
 </details>
 
