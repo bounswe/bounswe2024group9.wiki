@@ -95,8 +95,17 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 
 | Task | Estimated Duration | Actual Duration | Issues |
 |----|--------|-----|-------|
-| Study lectures regarding diagrams | 1 hr | NaN | No issue |
+| Study lectures regarding diagrams | 1 hr | 40 min | [#123](https://github.com/bounswe/bounswe2024group9/issues/123) |
 | Revise elicitation questions | 1 hr | NaN | [#113](https://github.com/bounswe/bounswe2024group9/issues/113) |
-| Create diagrams for profile creation | 2 hrs | NaN | [#116](https://github.com/bounswe/bounswe2024group9/issues/116) |
+| Create diagrams for profile creation | 2 hrs | 2.30 hrs | [#116](https://github.com/bounswe/bounswe2024group9/issues/116) |
+
+</details>
+
+<details>
+<summary> Week 10 </summary>
+| Task | Estimated Duration | Actual Duration | Issues |
+|----|--------|-----|----|
+| Research on Wikidata API, React Native | 2 hrs | NaN | NaN |
+| Create the frontend page with Halil about search page | 2 hrs | NaN | NaN |
 
 </details>
