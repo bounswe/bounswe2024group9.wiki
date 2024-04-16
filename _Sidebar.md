@@ -24,12 +24,22 @@
 <details>
 <summary><strong>📍 Project</strong></summary>
 
+<details>
+<summary><strong> 💎 Customer Requirements Milestone</strong></summary>
+
 - [Glossary 📖 ](https://github.com/bounswe/bounswe2024group9/wiki/Glossary)
 - [Requirements 📝](https://github.com/bounswe/bounswe2024group9/wiki/Requirements)
 - [Elicitation Questions 🙋‍♀️](https://github.com/bounswe/bounswe2024group9/wiki/Elicitation-Questions)
 - [Mockups 🖼](https://github.com/bounswe/bounswe2024group9/wiki/Mockups)
 - [Scenarios 🎬](https://github.com/bounswe/bounswe2024group9/wiki/Scenarios)
+</details>
+
+<details>
+<summary><strong>👑  Design and Implementation</strong></summary>
+
 - [Design 🖌](https://github.com/bounswe/bounswe2024group9/wiki/Design-Diagrams)
+</details>
+
 </details>
 
 
