@@ -27,4 +27,4 @@ We study on the concept of API and how we can manage our database management as 
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ---------------- |
-| Share the download links and tutorials related to mobile development. | Halil | 15/04/2024, 23:59 | []
+| Share the download links and tutorials related to mobile development. | Halil | 15/04/2024, 23:59 | [#121](https://github.com/bounswe/bounswe2024group9/issues/121)
