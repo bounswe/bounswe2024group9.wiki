@@ -4,7 +4,7 @@ The link to our work in progress is [here](https://hackmd.io/YdheLxICRxKK9ObnAn2
 
 # 1. Class Diagrams
 
-_by Kristina, Mutti, Berkay, Yigit Kaan, Ozgur, Ceylin, Taha, Emin_
+_by Halil, Kristina, Eray, Mutti, Berkay, Yigit Kaan, Ozgur, Ceylin, Taha, Emin_
 
 ```mermaid
 classDiagram
