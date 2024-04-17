@@ -13,7 +13,6 @@ Note Taker: Özgür
 - [X] Mustafa Atak
 - [ ] Ahmet Burak Çiçek
 - [X] Eray Eroğlu
-- [X] Muhammet Berkay Keskin
 - [X] Özgür Özerdem
 - [X] Kristina Trajkovski
 
