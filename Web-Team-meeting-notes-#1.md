@@ -28,6 +28,6 @@ We discussed about how the mobile team is proceding with the development and dec
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** |
 | -------- | ------------ | ---------------- | ---------------- |
-| Research and start developing the api related codes part | Kristina,Mutti | 16/04/2024, 23:59 | [#121]
-| Prepare the first draft of the login/sign up pages. | Ahmet Burak, Özgür | 19/04/2024, 23:59 | [#121]
-| Prepare the first draft of the Search. | Eray Emin | 16/04/2024, 23:59 | [#121]
+| Research and start developing the api related codes part | Kristina,Mutti | 16/04/2024, 23:59 | [#126](https://github.com/bounswe/bounswe2024group9/issues/126)
+| Prepare the first draft of the login/sign up pages. | Ahmet Burak, Özgür | 19/04/2024, 23:59 | [#122](https://github.com/bounswe/bounswe2024group9/issues/122)
+| Prepare the first draft of the Search. | Eray, Emin | 16/04/2024, 23:59 | []
