@@ -36,6 +36,7 @@ The importance of uploading notes immediately after the meeting was discussed.
 Important Notes for future:
 * The values in the durations array under the Route class are in minutes.
 * Wikidata result will be converted to node when creating the route
+* Photos array in Route is used for creating a slideshow at a feed, search result pages.
 
 Decisions: 
 * The **_kristina_wikidata_practice_** branch, where wikidata-related operations are implemented, needs to be reviewed. In order to speed up the work, this task was taken from Ceylin and Taha and given to Halil.
