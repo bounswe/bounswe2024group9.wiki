@@ -37,6 +37,10 @@ There is a youtube video if you want more details about me!
 * Git me: [github-profile](https://github.com/Mutti499) 
 * Stalk me: [http://www.muttti.com/](https://mutti499.github.io//)
 
+Momentarly Updates:
+- 18.04.2024 : Private Database Models Route and Node implemented in API 
+- 19.04.2024 : Meeting Notes 12 written
+
 
 
 ***
