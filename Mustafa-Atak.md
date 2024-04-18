@@ -39,7 +39,7 @@ There is a youtube video if you want more details about me!
 
 Momentarly Updates:
 - 18.04.2024 : Private Database Models Route and Node implemented in API 
-- 19.04.2024 : Meeting Notes 12 written
+- 19.04.2024 : Meeting Notes 12 written 2hours
 
 
 
