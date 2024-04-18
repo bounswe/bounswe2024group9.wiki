@@ -85,7 +85,7 @@ After the current pages are completed, Kristina stated that she would like to ta
 | Web development branch will be opened | Özgür, Ahmet | 21.04.2024 23:59 | [#122](https://github.com/bounswe/bounswe2024group9/issues/122) | |
 | Complete pages for search result and search bar | Eray, Emin | 21.04.2024 23:59 | | |
 | Connect API with search result and search bar pages |  Eray, Emin | 21.04.2024 23:59 | | |
-| Complete mobile implementations | Mobile Team | 21.04.2024 23:59 | | |
+| Complete mobile implementations | Mobile Team (will be mentioned in MEETING NOTES 11) | 21.04.2024 23:59 | | |
 
 
 
