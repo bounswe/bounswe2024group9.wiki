@@ -43,6 +43,7 @@ Momentarly Updates:
 - 20.04.2024 : Private Database Model User implemented in API 2 hours
 - 20.04.2024 : Basic frontend written to test api endpoints 1 hours
 - 21.04.2024 : Remote database implemented and api hosted on web server 2 hours
+- 22.04.2024 : System requirements and non funcitonal rquirements organized from the scratch 1 hours
 
 ***
 Here is what did I do week to weeks:
