@@ -46,10 +46,12 @@
 <details>
 <summary><strong>📓 Meeting Notes</strong></summary>
 
-- [Meeting Notes #12 - 19/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2312)
+- [Meeting Notes #13 - 19/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2313)
 - [Mobile Team Meeting Notes #2 - 16/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Editing-Mobile-Team-Meeting-Notes-%232)
 - [Web Team Meeting Notes #1 - 14/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Web-Team-meeting-notes-%231)
 - [Mobile Team Meeting Notes #1 - 12/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Mobile-Team-Meeting-Notes-%231)
+- [Meeting Notes #12 - 11/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2312)
+- [Meeting Notes #11 - 08/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2311)
 - [Feedback Meeting Notes #1 - 28/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Feedback-Meeting-Notes-%231)
 - [Meeting Notes #10 - 28/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2310)
 - [Meeting Notes #9 - 16/03/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%239)
