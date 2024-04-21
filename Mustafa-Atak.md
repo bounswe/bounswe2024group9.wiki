@@ -41,8 +41,8 @@ Momentarly Updates:
 - 18.04.2024 : Private Database Models Route and Node implemented in API 
 - 19.04.2024 : Meeting Notes 12 written 2hours
 - 20.04.2024 : Private Database Model User implemented in API 2 hours
-- 20.04.2024 : Exrremely Basic frontend written to test api endpoints 1 hours
-
+- 20.04.2024 : Basic frontend written to test api endpoints 1 hours
+- 21.04.2024 : Remote database implemented and api hosted on web server 2 hours
 
 ***
 Here is what did I do week to weeks:
