@@ -46,6 +46,7 @@ Momentarly Updates:
 - 22.04.2024 : System requirements and non funcitonal rquirements organized from the scratch 1 hours
 - 23.04.2024 : Search result mockups are updated for mobile and web 1:30 hours
 - 23.04.2024 : All 6 scenarios are detailed and organized 1 hour
+- 24.04.2024 : Search Results and Search Bar page designed, implemented 3 hour
 
 ***
 Here is what did I do week to weeks:
