@@ -45,6 +45,7 @@ Momentarly Updates:
 - 21.04.2024 : Remote database implemented and api hosted on web server 2 hours
 - 22.04.2024 : System requirements and non funcitonal rquirements organized from the scratch 1 hours
 - 23.04.2024 : Search result mockups are updated for mobile and web 1:30 hours
+- 23.04.2024 : All 6 scenarios are detailed and organized 1 hour
 
 ***
 Here is what did I do week to weeks:
