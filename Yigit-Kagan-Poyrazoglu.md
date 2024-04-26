@@ -70,6 +70,8 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 |----|--------|-----|-------|
 | Nothing | NaN | NaN | NaN |
 
+</details>
+
 
 <details>
 <summary> Week 9 </summary>
