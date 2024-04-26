@@ -8,7 +8,22 @@
 | Reviewer | 🟨 | Person who reviews the task |
 | Not contributed | ⬜ | Person who has not contributed to the item |
 
-| Task | 1MBK | 2HCG | 3MA | 4MEİ | 5TT | 6EE | 7YKP | 8KT | 9HK | 10ABÇ | ÖÖ |
+# Abbreviations
+* MBK: Muhammet Berkay Keskin
+* HCG: Huriye Ceylin Gebeş
+* MA: Mustafa (Mutti) Atak
+* MEİ: Mehmet Emin İpekdal
+* TT: Taha Topaloğlu
+* EE: Eray Eroğlu
+* YKP: Yiğit Kağan Poyrazoğlu
+* KT: Kristina Trajovski
+* HK: Halil Karabacak
+* ABÇ: Ahmet Burak Çiçek
+* ÖÖ: Özgür Özerdem
+
+
+
+| Task | MBK | HCG | MA | MEİ | TT | EE | YKP | KT | HK | ABÇ | ÖÖ |
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Label designation for issues | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Creating personal wiki pages | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
@@ -36,7 +51,7 @@
 | Implement database API part of the project | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | 🟥 | ⬜ | ⬜ |
 | Implement Wikidata Search part of the project | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟦 | ⬜ | ⬜ |
 | Dockerization and deployment of the project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ |
-
+| Create RAM diagram | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
 
 
