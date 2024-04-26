@@ -46,6 +46,7 @@
 <details>
 <summary><strong>📓 Meeting Notes</strong></summary>
 
+- [Meeting Notes #15 - 25/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2315-%E2%80%90-25-04-2024)
 - [Meeting Notes #14 - 21/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2314)
 - [Meeting Notes #13 - 19/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2313)
 - [Mobile Team Meeting Notes #2 - 16/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Editing-Mobile-Team-Meeting-Notes-%232)
