@@ -12,7 +12,6 @@
 | - | - | - | - | - | - | - | - | - | - | - | - |
 | Label designation for issues | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Creating personal wiki pages | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
-| Creating readme.md for repository | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Creating communication plan | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Creating wiki page structure | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Prepare a meeting note template | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
