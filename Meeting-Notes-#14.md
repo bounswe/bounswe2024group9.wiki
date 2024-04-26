@@ -52,7 +52,7 @@ New tasks:
 |Revise requirements - System |Mutti, Kristina, Eray, Emin, Ahmet, Özgür|25.04.2024.|[Add issue]| [Add reviewer] |
 |Revise requirements - User|Halil, Yiğit Kağan, Ceylin, Taha, Berkay|25.04.2024.|[Add issue]| [Add reviewer] |
 |Conenct front end log in and sign up to database |Özgür, Ahmet Burak|25.04.2024.|[Add issue]| [Add reviewer] |
-|Search and Search Results - Front End Web |Mutti, Kristina, Eray, Emin|25.04.2024.|[Add issue]| [Add reviewer] |
+|Search and Search Results - Front End Web |Mutti, Kristina, Eray, Emin|25.04.2024.|[#129](https://github.com/bounswe/bounswe2024group9/issues/129)| Halil, Yiğit Kağan |
 
 
 
