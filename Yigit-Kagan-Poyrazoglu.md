@@ -64,31 +64,12 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 </details>
 
 <details>
-<summary> Week 6 </summary>
+<summary> Week 6 - 8 </summary>
 
 | Task | Estimated Duration | Actual Duration | Issues |
 |----|--------|-----|-------|
 | Nothing | NaN | NaN | NaN |
 
-</details>
-
-<details>
-<summary> Week 7 </summary>
-
-| Task | Estimated Duration | Actual Duration | Issues |
-|----|--------|-----|-------|
-| Nothing | NaN | NaN | NaN |
-
-</details>
-
-<details>
-<summary> Week 8 </summary>
-
-| Task | Estimated Duration | Actual Duration | Issues |
-|----|--------|-----|-------|
-| Nothing | NaN | NaN | NaN |
-
-</details>
 
 <details>
 <summary> Week 9 </summary>
@@ -102,10 +83,14 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 </details>
 
 <details>
-<summary> Week 10 </summary>
+<summary> Week 10-11 </summary>
+
 | Task | Estimated Duration | Actual Duration | Issues |
 |----|--------|-----|----|
-| Research on Wikidata API, React Native | 2 hrs | NaN | NaN |
-| Create the frontend page with Halil about search page | 2 hrs | NaN | NaN |
+| Research on Wikidata API, React Native | 2 hrs | 4 hrs | No issue |
+| Create the frontend page with Halil about search page | 2 hrs | ~2.30 hrs | No issue |
+| Research multi-container communication with Docker Compose | 2 hrs | 2 hrs | No issue |
+| Deploy the app | 3 hrs | 3 hrs (so far) | [#140](https://github.com/bounswe/bounswe2024group9/issues/140) |
+| Maintenance & Bugfixing of Images | 2-3 hrs | 1 hr (so far) | [#145](https://github.com/bounswe/bounswe2024group9/issues/145) |
 
 </details>
