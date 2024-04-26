@@ -32,6 +32,7 @@
 - [Elicitation Questions 🙋‍♀️](https://github.com/bounswe/bounswe2024group9/wiki/Elicitation-Questions)
 - [Mockups 🖼](https://github.com/bounswe/bounswe2024group9/wiki/Mockups)
 - [Scenarios 🎬](https://github.com/bounswe/bounswe2024group9/wiki/Scenarios)
+- [RAM ](https://github.com/bounswe/bounswe2024group9/wiki/Responsibility-Assignment-Matrix-(RAM))
 </details>
 
 <details>
