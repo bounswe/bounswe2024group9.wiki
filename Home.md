@@ -13,3 +13,5 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 _We think these repositories are worth mentioning!_
 
 [Wikidata, SPARQL, API Research](https://github.com/bounswe/bounswe2024group9/wiki/Wikidata,-Linked-Data,-SPARQL-semantic-queries,-and-Wikidata-API-Research) _Snippet of our training for later use in our project_
+
+[Implementation Tools and Tutorials](https://github.com/bounswe/bounswe2024group9/wiki/Implementation-Tools-and-Tutorials) _This is where we got our hands dirty..._
