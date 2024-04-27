@@ -44,4 +44,4 @@
 * **User information:** Data provided by users to personalize their profiles or enhance their experience within the application. This can include settings preferences or personal information, depending on the user's willingness to share information.
 
 ## V
-* **Valid e-mail address:** : An electronic address conforming to the standard format accepted for e-mail communication, containing a username followed by the "@" symbol and a domain name.
+* **Valid e-mail address:** : An electronic address conforming to the standard format accepted for e-mail communication, containing a username -in e-mail context- followed by the "@" symbol and a domain name.
