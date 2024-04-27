@@ -35,7 +35,7 @@
 | Implementation of Gantt Chart | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ |
 | Research and reporting about Wikidata API, SparQL and Linked Data | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | 🟦 | 🟦 | ⬜ |
 | Create mockups | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟥 | 🟦 | 🟦 | 🟦 |
-| Write user scenarios | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 |
+| Write user scenarios | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | 🟦 | 🟦 |
 | Define requirements elicitation questions | 🟦 | 🟦 | 🟥 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
 | Requirements specification | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟥 | 🟦 | 🟦 |
 | Create class diagrams | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
