@@ -43,7 +43,7 @@ Note Taker: Berkay
 | -------- | ------------ | ---------------- | ---------------- |-----------------|
 | Create static search results |Berkay, Emin|27.04.2024.|[Add issue]| [Add reviewer] |
 | Provide connection between web login and backend | Özgür, Ahmet |27.04.2024.|[Add issue]| [Add reviewer] |
-| Prepare the docker environment for integration |Yiğit Kağan|27.04.2024.|[Add issue]| [Add reviewer] |
+| Prepare the docker environment for integration |Yiğit Kağan|27.04.2024.|[#140](https://github.com/bounswe/bounswe2024group9/issues/140)| [Add reviewer] |
 | Provide connection between mobile and backend | Halil |27.04.2024.|[Add issue]| [Add reviewer] |
 | Revise diagrams |Eray, Kristina|27.04.2024.|[#144](https://github.com/bounswe/bounswe2024group9/issues/144)| Mutti |
 | Create RAM |Ceylin, Berkay|27.04.2024.|[Add issue]| [Add reviewer] |
