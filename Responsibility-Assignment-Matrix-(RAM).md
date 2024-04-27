@@ -25,7 +25,7 @@
 
 | Task | MBK | HCG | MA | MEİ | TT | EE | YKP | KT | HK | ABÇ | ÖÖ |
 | - | - | - | - | - | - | - | - | - | - | - | - |
-| Label designation for issues | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ |
+| Label designation for issues | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | 🟥 | ⬜ | ⬜ | ⬜ |
 | Creating personal wiki pages | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
 | Creating communication plan | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Creating wiki page structure | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -38,10 +38,6 @@
 | Write user scenarios | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 |
 | Define requirements elicitation questions | 🟦 | 🟦 | 🟥 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
 | Requirements specification | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟥 | 🟦 | 🟦 |
-| Organize customer meeting #1 | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ |
-| Create Milestone 1 report | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ |
-| Contributions on Milestone 1 report | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
-| Organize feedback meeting for Milestone #1 | ⬜ | ⬜ | 🟥 | 🟦 | 🟦 | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Create class diagrams | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
 | Create use-case diagrams | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
 | Create sequence diagrams | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
