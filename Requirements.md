@@ -14,7 +14,7 @@
 
 ##### 1.1.2.1 **Sign Up & Login**
 - 1.1.2.1.1 Users shall be able to sign up, log in and log out.
-- 1.1.2.1.2 Users should provide an appropriate and unique username along with a valid and unique e-mail address, and passwords to sign up.
+- 1.1.2.1.2 Users should provide an appropriate and unique username along with a valid and unique e-mail address among all users, and passwords to sign up.
 - 1.1.2.1.3 GSM number and e-mail address provided by users during sign up shall be confirmed via a sign-up confirmation code.
 - 1.1.2.1.4 Users should be able to use their GSM number as a method of signing up.
 - 1.1.2.1.5 User password should be strong, meeting the security criteria. 
