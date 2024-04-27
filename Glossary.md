@@ -33,7 +33,7 @@
 * **Route:** A route is a set of POI such that there exists a connected directed graph where vertices are POI and edges are any route between two POI.
 
 ## S
-* **Security criteria:**  Standards or requirements set to ensure the strength and integrity of user passwords, typically including a combination of letters, numbers, and special characters.
+* **Security criteria:**  Standards or requirements set to ensure the strength and integrity of user passwords, typically including a combination of letters, numbers, and special characters. A password meeting the security criteria for this project must include at least an uppercase letter, a lowercase letter, a number and have a length between 8-16 characters.
 * **Shared route:** A route created by a user and made available to other users for viewing and interaction within the platform. Users can share routes to showcase interesting locations, provide travel recommendations, or share their own experiences with others.
 * **Sign-up confirmation code:** A unique code sent to a user's provided e-mail address or phone number during the sign-up process to confirm the validity of the provided contact information.
 
