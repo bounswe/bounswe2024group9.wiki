@@ -9,9 +9,9 @@ This page includes some of the links to our most useful resources during the imp
 
 
 ## Kristina Trajkovski
--[Wikidata + Python - Youtube Tutorial](https://www.youtube.com/watch?v=6L6LkDd3gTs)
--[Django Rest API - Youtube Tutorial](https://www.youtube.com/watch?v=t-uAgI-AUxc)
+- [Wikidata + Python - Youtube Tutorial](https://www.youtube.com/watch?v=6L6LkDd3gTs)
+- [Django Rest API - Youtube Tutorial](https://www.youtube.com/watch?v=t-uAgI-AUxc)
 
 ## Mustafa Atak
 
--[User Authentication with React](https://dev.to/miracool/how-to-manage-user-authentication-with-react-js-3ic5)
+- [User Authentication with React](https://dev.to/miracool/how-to-manage-user-authentication-with-react-js-3ic5)
