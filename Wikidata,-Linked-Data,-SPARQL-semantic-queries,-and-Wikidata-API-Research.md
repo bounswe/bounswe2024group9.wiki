@@ -57,3 +57,6 @@ For studying linked data,I found [this website](http://linkeddatabook.com/editio
 
 And the best resource for getting info about Wikidata is the [official website](https://www.wikidata.org/wiki/Wikidata:Main_Page)
 
+## Yigit Kagan Poyrazoglu
+
+I think SPARQL [official documentation](https://www.w3.org/TR/sparql11-query/) is the best place to begin research for it. For the rest of the topics, my friends have done an exhaustive research and I have nothing else to contribute.
