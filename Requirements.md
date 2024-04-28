@@ -44,12 +44,12 @@
 - 1.1.4.1.1 Users shall be able to block/unblock a user. 
     - 1.1.4.1.1.1 If a user blocks someone, the blocked user will still be able to see the profile of the user who blocked them.
 - 1.1.4.1.2 Users shall be able to report inappropriate actions of other users.
-- 1.1.1.1.4 Users shall be able to follow and unfollow other users.
-- 1.1.4.1.3 Users should be able to set who can visit their pages. 
-- 1.1.4.1.4 Users can like/remove like and comment on routes of the users they follow. 
-- 1.1.4.1.5 Users shall be able to reroute the routes of other users.
-- 1.1.4.1.6 Users shall be able to turn off comments during post creation. The original poster shall be able to delete any comment under his/her post.
-- 1.1.1.12 Users shall be able to choose which users can interact with their shared route.
+- 1.1.4.1.3 Users shall be able to follow and unfollow other users.
+- 1.1.4.1.4 Users should be able to set who can visit their pages. 
+- 1.1.4.1.5 Users can like/remove like and comment on routes of the users they follow. 
+- 1.1.4.1.6 Users shall be able to reroute the routes of other users.
+- 1.1.4.1.7 Users shall be able to turn off comments during post creation. The original poster shall be able to delete any comment under his/her post.
+- 1.1.4.1.8 Users shall be able to choose which users can interact with their shared route.
  
 ##### 1.1.4.2 **Interaction with the System**
 - 1.1.4.2.1 The user shall be able to do a semantic search on the platform.
