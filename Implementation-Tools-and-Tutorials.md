@@ -11,6 +11,9 @@ This page includes some of the links to our most useful resources during the imp
 ## Kristina Trajkovski
 - [Wikidata + Python - Youtube Tutorial](https://www.youtube.com/watch?v=6L6LkDd3gTs)
 - [Django Rest API - Youtube Tutorial](https://www.youtube.com/watch?v=t-uAgI-AUxc)
+- [Wikidata Query Service](https://query.wikidata.org/) _Where I spent many many many hours :)_
+- [SPARQL Wrapper](https://sparqlwrapper.readthedocs.io/en/latest/main.html)
+- [React Project in 10 Steps](https://www.freecodecamp.org/news/how-to-build-a-react-project-with-create-react-app-in-10-steps/)
 
 ## Mustafa Atak
 
