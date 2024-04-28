@@ -43,8 +43,8 @@
 ##### 1.1.4.1 **Interaction with Other Users**
 - 1.1.4.1.1 Users shall be able to block/unblock a user. 
     - 1.1.4.1.1.1 If a user blocks someone, the blocked user will still be able to see the profile of the user who blocked them.
-- 1.1.4.1.2 Users shall be able to report inappropriate actionsof other users.
-- 1.1.1.1.4 Users shall be able to folllow and unfollow other users.
+- 1.1.4.1.2 Users shall be able to report inappropriate actions of other users.
+- 1.1.1.1.4 Users shall be able to follow and unfollow other users.
 - 1.1.4.1.3 Users should be able to set who can visit their pages. 
 - 1.1.4.1.4 Users can like/remove like and comment on routes of the users they follow. 
 - 1.1.4.1.5 Users shall be able to reroute the routes of other users.
