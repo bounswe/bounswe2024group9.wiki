@@ -1,30 +1,55 @@
 This page will hold our design diagrams and ideas. Enjoy!
 
 The link to our work in progress is [here](https://hackmd.io/YdheLxICRxKK9ObnAn2L2g).
-
 # 1. Class Diagrams
 
-_by Halil, Kristina, Eray, Mutti, Berkay, Yigit Kaan, Ozgur, Ceylin, Taha, Emin_
+_by Kristina, Mutti, Berkay, Yigit Kaan, Ozgur, Eray, Ceylin, Taha, Emin_
 
 ```mermaid
 classDiagram
     class User {
+        -user_id: int
+        -username: string
+        -password: string
+        -profilePicture: Image
+        -Routes: Route[]
+        -Followers: User[]
+        -Following: User[]
+        +login(username: String, password: String): boolean 
+        +signup(username: String, email: String, password:            String): boolean
+        +logout()
+        +deleteProfile()
+        +forgotPassword()
+        +getUserId() : int
+        +getUsername() : string
+        +getPassword() : string
+        +getName() : string
+        +getRoutes() : Route[]
+        +setUsername(username: String)
+        +setPassword(password: String)
+        +setName(name: String)
         +search(query:string)
-        +view_all_results():WikiResult[], Route[]
+        +view_results():WikiResult[], Route[]
     }
+    
     class HomePage {
         +search(query: string)
     }
     class FeedPage {
         +displayFeed(routes: Route[])
+        +search(query: string)
     }
     class UserPage{
-        -userFollows: UserFollows
         -Profile: ProfileController
+        -visibility: Boolean
         +displayProfile(user: User)
         +displayProfilePic(user: User)
         +displayFollowing(user: User)
         +displayFollowers(user: User)
+        +updateProfilePicture(img: Image)
+        +followUser(userToFollow: User)
+        +unfollowUser(userToUnfollow: User)
+        +changeVisibility(user: User)
         
     }
     class ResultPage {
@@ -35,7 +60,6 @@ classDiagram
     class RouteCreationPage{
         +displayOnSidebar(result: WikiResult[])
         +displayOnMap(result: WikiResult[])
-        
     }
     
     class RouteDetailsPage{
@@ -49,22 +73,18 @@ classDiagram
         +displayLikes(route: Route)
         +displayComments(route: Route)
         +displayMapView(route: Route)
-        
     }
     
     class WikiResult {
+        -itemID: string
         -name: string
         -description: string
-        -historicalMeaning: string
-        -artists: string[]
-        -period: string
-        -coordinates: string
-        +getName(): string
-        +getDescription(): string
-        +getHistoricalMeaning(): string
-        +getArtists(): string[]
-        +getPeriod(): string
-        +getCoordinates(): string
+        -photo: string
+        -inceptionYear: int
+        -longitude: float
+        -latitude: float
+        -top_5_nearby: WikiResult[]
+        -top_5_period: WikiResult[]
     }
     class PrivateDatabase {
         -userData:UserData
@@ -79,63 +99,28 @@ classDiagram
         +search(query: string): WikiResult[]
         +getDetails(WikiResult): WikiResult
     }
-    class SearchController {
+    class PageController{
         -wikidataAPI: WikidataAPI
         -privateDatabase: PrivateDatabase
         +search(query: string): WikiResult[]
-        +getDetails(result: WikiResult): WikiResult
-    }
-    class ResultController {
-        -wikidataAPI: WikidataAPI
-        -privateDatabase: PrivateDatabase
-        +fetchResults(results: WikiResult[])
-        +fetchResultDetails(result: WikiResult)
-        +fetchRelatedRoutes(results: Route[])
-    }
-    class ProfileController {
-        -visibility: Boolean
-        +updateProfilePicture(img: Image)
-        +followUser(userToFollow: User)
-        +unfollowUser(userToUnfollow: User)
-        +getFeed(user: User): Route[]
-        +changeVisibility(user: User)
-        
-    }
-    class FeedController {
-        -privateDatabase: PrivateDatabase
-        -userFollows: UserFollows
-        +fetchFeed(user: User): Route[]
-    }
-    class RouteCreationController {
-        -privateDatabase: PrivateDatabase 
-        +search(query: string):WikiResult
+
         +addPOI(result: WikiResult)
         +addDescription(description: string)
+
         +saveRoute(route: Route)
-        
-    }
-    
-    class RouteDetailsController {
-        -wikidataAPI: WikidataAPI
-        -privateDatabase: PrivateDatabase
-        +search(query: string):WikiResult
         +rateRoute(route: Route)
         +likeRoute(route: Route)
         +commentRoute(route: Route)
-        +saveRoute(route: Route)
         +shareRoute(route: Route)
         +updateRoute(route: Route)
+        
+         +fetchFeed(user: User): Route[]
     }
-            
-    
-    class UserFollows {
-        -database: PrivateDatabase
-        +getFollowing(user: User): User[]
-        +getFollowers(user: User): User[]
-    }
-    class Node{
+
+
+    class POI{
         -name: string
-        -node_id: int
+        -poi_id: int
         -photo: string
     }
      class Route {
@@ -147,7 +132,7 @@ classDiagram
         -likes: number
         -comments: string[]
         -saves: number
-        -nodes: Node[]
+        -pois: POI[]
         -duration: int[]
         -duration_between: int[]
         -mapView: string
@@ -158,29 +143,9 @@ classDiagram
         +getLikes(): number
         +getComments(): string[]
         +getSaves(): number
-        +getNodes(): Node[]
+        +getPOIs(): POI[]
         +getMapView(): string
     }
-    
-    class UserData {
-        -user_id: int
-        -username: string
-        -password: string
-        -name: string
-        -profilePicture: Image
-        -Routes: Route[]
-        -Followers: User[]
-        -Following: User[]
-        +getUserId() : int
-        +getUsername() : string
-        +getPassword() : string
-        +getName() : string
-        +getRoutes() : Route[]
-        +setUsername(username: String)
-        +setPassword(password: String)
-        +setName(name: String)
-    }
-    
     class LoginPage {
         +displayLoginPage()
     }
@@ -215,49 +180,35 @@ classDiagram
         -isCredentialsValid(username: String, password: String): boolean
         -gmailAuthenticationController: GmailAuthenticationController
     }
+    
+
 
     
     
-    User --> LoginPage : displays_login_page
-    User --> SignupPage : displays_signup_page
-    User --> HomePage : searches
-    User --> ResultPage: views results
-    User --> UserPage : views_profile
-    User --> FeedPage : views_feed
-    User --> RouteCreationPage : creates_route
-    User --> RouteDetailsPage : views_route
+    User --> PageController
     
-    UserPage -- ProfileController : take_action
-    FeedPage -- FeedController : contains_controller
-    HomePage -- SearchController: contains_controller
-    ResultPage -- ResultController: contains_controller
-    RouteCreationPage -- RouteCreationController : contains_controller
+    PageController --> LoginPage : displays_login_page
+    PageController --> SignupPage : displays_signup_page
+    PageController --> HomePage : searches
+    PageController --> ResultPage: views results
+    PageController --> UserPage : views_profile
+    PageController --> FeedPage : views_feed
+    PageController --> RouteCreationPage : creates_route
+    PageController --> RouteDetailsPage : views_route
+    
+    UserPage -- UserPage : take_action
+
     LoginPage -- LoginController : contains login controller
     SignupPage -- SignupController : contains signup controller
     LoginController -- AuthenticationController : authenticates
     SignupController -- AuthenticationController : authenticates
     LoginController -- GmailAuthenticationController : authenticates Gmail
     SignupController -- GmailAuthenticationController : authenticates Gmail
-    RouteDetailsPage -- RouteDetailsController : contains route controller
 
-    
-    UserPage --> UserFollows : manages_follows
-    FeedController --> PrivateDatabase : queries
-    FeedController --> UserFollows : checks_following
-    SearchController --> WikidataAPI : provides_query_to
-    ResultController --> WikidataAPI : fetch_results
-    SearchController --> PrivateDatabase : searches_for_related_routes
-    ResultController --> PrivateDatabase : retrieves_related_routes
-    RouteCreationController --> WikidataAPI : provides_query_to
-    RouteCreationController --> PrivateDatabase : saves_into
-    RouteDetailsController --> WikidataAPI : provides_query_to
-    RouteDetailsController --> PrivateDatabase : read_write_data
-    UserFollows -->PrivateDatabase : takes_data
-    
-    PrivateDatabase --> UserData : contains_details
-    
-    ProfileController --> PrivateDatabase: read_write_data
-    
+    PageController --> WikidataAPI : fetch_wiki_results
+    PageController --> PrivateDatabase : fetch_data
+ 
+    PrivateDatabase --> User : contains_details    
     AuthenticationController --> PrivateDatabase: get_data
     GmailAuthenticationController --> PrivateDatabase: get_data
     
@@ -266,7 +217,7 @@ classDiagram
     WikidataAPI --> WikiResult : contains details
     PrivateDatabase --> Route : contains details
     
-    Route --> Node : includes
+    Route --> POI : includes
 ```
 # 2. Use Case Diagrams
 
@@ -391,18 +342,18 @@ _By Kristina_
 ```mermaid
 sequenceDiagram
     participant User
-    participant SearchController
+    participant PageController
     participant Database
     participant WikidataAPI
     participant ResultController
     participant ResultPage
 
-    User->>SearchController: search(query)
-    SearchController->>SearchController: search(query)
+    User->>PageController: search(query)
+    PageController->>PageController: search(query)
 
 
     par SearchDatabase
-        SearchController->>Database: search(query)
+        PageController->>Database: search(query)
         Database->>Database: search(query)
         Database-->>Database: RouteResults
             Database->>ResultController: fetchRelatedRoutes(RouteResults)
@@ -411,14 +362,14 @@ sequenceDiagram
     end
 
     par SearchWikidata
-        SearchController->>WikidataAPI: search(query)
+        PageController->>WikidataAPI: search(query)
         WikidataAPI->>WikidataAPI: search(query)
         WikidataAPI-->>WikidataAPI: WikiResults
-        WikidataAPI->>ResultController: fetchResults(WikiResults)
+        WikidataAPI->>PageController: fetchResults(WikiResults)
     end
 
 
-    ResultController->>ResultPage: displayResults(WikiResults), displayRelatedRoutes(RouteResults)
+    PageController->>ResultPage: displayResults(WikiResults), displayRelatedRoutes(RouteResults)
     
     ResultPage-->>User: status
 
@@ -434,16 +385,16 @@ _by Mutti_
 ```mermaid
     sequenceDiagram
         participant User
-        participant FeedController
+        participant PageController
         participant Database
         participant FeedPage
 
-        User->>FeedController: viewFeed()
-        FeedController->>Database: getFollowing(User)
-        Database-->>FeedController: FollowingUsers
-        FeedController->>Database: fetchFeed(FollowingUsers)
-        Database-->>FeedController: FeedRoutes
-        FeedController->>FeedPage: displayFeed(FeedRoutes)
+        User->>PageController: viewFeed()
+        PageController->>Database: getFollowing(User)
+        Database-->>PageController: FollowingUsers
+        PageController->>Database: fetchFeed(FollowingUsers)
+        Database-->>PageController: FeedRoutes
+        PageController->>FeedPage: displayFeed(FeedRoutes)
         FeedPage-->>User: displayFeedResults
 
 
@@ -497,7 +448,7 @@ _by Ozgur, Yigit Kagan_
     sequenceDiagram
         participant User
         participant UserPage
-        participant ProfileController
+        participant PageController
         participant PrivateDatabase
         
         User ->> UserPage: viewProfile()
@@ -514,10 +465,10 @@ _by Ozgur, Yigit Kagan_
         end
         
         alt EditPfp
-        UserPage ->> ProfileController: updateProfilePicture()
-        ProfileController ->> PrivateDatabase: updateTable(ProfilePicture, image)
-        PrivateDatabase -->> ProfileController: status
-        ProfileController -->> UserPage: status
+        UserPage ->> PageController: updateProfilePicture()
+        PageController ->> PrivateDatabase: updateTable(ProfilePicture, image)
+        PrivateDatabase -->> PageController: status
+        PageController -->> UserPage: status
         end
  
     
@@ -531,21 +482,21 @@ _by Ozgur, Yigit Kagan_
     sequenceDiagram
     participant User
     participant UserPage
-    participant ProfileController
+    participant PageController
     participant PrivateDatabase
     
     User ->> UserPage: viewProfile()
-    UserPage ->> ProfileController: take_action(User)
+    UserPage ->> PageController: take_action(User)
     alt Follow
         
-        ProfileController->>PrivateDatabase: follow(User)
+        PageController->>PrivateDatabase: follow(User)
     end
     alt Unfollow
     
-    ProfileController->>PrivateDatabase: unfollow(User)
+    PageController->>PrivateDatabase: unfollow(User)
     end
-    PrivateDatabase-->>ProfileController: status
-    ProfileController-->>UserPage: status
+    PrivateDatabase-->>PageController: status
+    PageController-->>UserPage: status
 ```
 
 ## 3.4 Route Creation Diagram
@@ -554,18 +505,18 @@ _by Burak_
 sequenceDiagram
     participant User
     participant RouteCreationPage
-    participant SearchController
+    participant PageController
     participant Database 
     participant SearchResults
 
 
     User->>RouteCreationPage: CreateRoute()
-    RouteCreationPage->>SearchController: search(query)
-    SearchController->>Database:FetchDestination(query)
+    RouteCreationPage->>PageController: search(query)
+    PageController->>Database:FetchDestination(query)
     SearchResults->>User:ViewResults
     Database->>Database:search(query)
-    Database->>SearchController:Destinations
-    SearchController->>SearchResults:Destinations
+    Database->>PageController:Destinations
+    PageController->>SearchResults:Destinations
     SearchResults-->>User:DisplayResults
     User-->>RouteCreationPage:Save(query)
     RouteCreationPage-->>Database:Insert(query)
@@ -581,7 +532,7 @@ sequenceDiagram
     participant Database
     
     alt SignUp
-        User-->UserInterface:EnterSignUpCredentials()
+        User->>UserInterface:EnterSignUpCredentials()
         UserInterface-->Database:SignUpValidate()
     end
     
@@ -589,7 +540,11 @@ sequenceDiagram
         User-->UserInterface:EnterLoginCredentials()
         UserInterface-->Database:LoginValidate()
     end
-
+    
+    alt Logout
+        User-->UserInterface:Logout()
+        UserInterface-->Database:setUserNull()
+    end
 ```
 
 ## 3.6 Route Details
@@ -598,33 +553,36 @@ _by Emin_
     sequenceDiagram
     participant User
     participant RoutePage
-    participant RouteController
+    participant PageController
     participant PrivateDatabase
     
     User ->> RoutePage: viewRoute(RouteId)  
-    RoutePage ->> RouteController: take_action(RouteId)
+    RoutePage ->> PageController: take_action(RouteId)
 
     alt Comment
-    RouteController->>PrivateDatabase: comment(RouteId)
+    PageController->>PrivateDatabase: comment(RouteId)
     end
     alt Like
-    RouteController->>PrivateDatabase: like(RouteId)
+    PageController->>PrivateDatabase: like(RouteId)
     end
     alt Save
-    RouteController->>PrivateDatabase: save(RouteId)
+    PageController->>PrivateDatabase: save(RouteId)
     end
     alt Share
-    RouteController->>PrivateDatabase: share(RouteId)
-    PrivateDatabase-->>RouteController: shareLink
+    PageController->>PrivateDatabase: share(RouteId)
+    PrivateDatabase-->>PageController: shareLink
     end
-    PrivateDatabase-->>RouteController: status
-    RouteController-->>RoutePage: status
+    PrivateDatabase-->>PageController: status
+    PageController-->>RoutePage: status
 
-    RoutePage ->> RouteController: take_action(RouteId, object)
+    RoutePage ->> PageController: take_action(RouteId, object)
     alt Reroute
-    RouteController->>PrivateDatabase: update(RouteId, object)
+    PageController->>PrivateDatabase: update(RouteId, object)
     end  
-    PrivateDatabase-->>RouteController: status
-    RouteController-->>RoutePage: status
+    PrivateDatabase-->>PageController: status
+    PageController-->>RoutePage: status
 ```
+
+
+
 ------------------------------------------
