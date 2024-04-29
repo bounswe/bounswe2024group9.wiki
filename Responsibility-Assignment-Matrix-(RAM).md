@@ -43,7 +43,7 @@
 | Create sequence diagrams | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
 | Research on Django, REST API and Databases | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ |
 | Implement mobile part of the project | 🟦 | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | ⬜ | 🟥 | ⬜ | ⬜ |
-| Implement web part of the project | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟥 | ⬜ | 🟦 | 🟦 |
+| Implement web part of the project | 🟨 | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟥 | ⬜ | 🟦 | 🟦 |
 | Implement database API part of the project | 🟦 | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | 🟥 | ⬜ | ⬜ |
 | Implement Wikidata Search part of the project | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟦 | ⬜ | ⬜ |
 | Dockerization and deployment of the project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ |
