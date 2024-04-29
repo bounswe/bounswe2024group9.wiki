@@ -18,3 +18,11 @@ This page includes some of the links to our most useful resources during the imp
 ## Mustafa Atak
 
 - [User Authentication with React](https://dev.to/miracool/how-to-manage-user-authentication-with-react-js-3ic5)
+
+## Ceylin Gebes
+
+- [React Native Documentation](https://reactnative.dev/docs/getting-started)
+- [How to Create a Rest API](https://blog.logrocket.com/django-rest-framework-create-api)
+- [Django User Authentication](https://docs.djangoproject.com/en/5.0/topics/auth/default/#auth-web-requests)
+- [Google Authentication API Tutorial](https://ibjects.medium.com/google-signin-tutorial-for-react-native-81a57fb67b18)
+- [Google Authentication API Tutorial 2](https://peerlist.io/blog/engineering/implementing-google-signin-in-react-native)
