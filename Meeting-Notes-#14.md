@@ -48,8 +48,8 @@ New tasks:
 |Revise scenarios |Mutti|25.04.2024.|[Add issue]| [Add reviewer] |
 | Implement route search (back end) | Berkay |25.04.2024.|[Add issue]| [Add reviewer] |
 |Create Route + Route Results - Front End Web |Halil, Yiğit Kağan|25.04.2024.|[Add issue]| [Add reviewer] |
-|Create Route + Route Results - Front End Mobile|Mutti, Kristina|25.04.2024.|[Add issue]| [Add reviewer] |
-|Revise requirements - System |Mutti, Kristina, Eray, Emin, Ahmet, Özgür|25.04.2024.|[Add issue]| [Add reviewer] |
+|Create Route + Route Results - Front End Mobile|Mutti, Kristina|25.04.2024.|_cancelled for now_| N/A |
+|Revise requirements - System |Mutti, Kristina, Eray, Emin, Ahmet, Özgür|25.04.2024.|[#135](https://github.com/bounswe/bounswe2024group9/issues/135)| Halil |
 |Revise requirements - User|Halil, Yiğit Kağan, Ceylin, Taha, Berkay|25.04.2024.|[Add issue]| [Add reviewer] |
 |Conenct front end log in and sign up to database |Özgür, Ahmet Burak|25.04.2024.|[Add issue]| [Add reviewer] |
 |Search and Search Results - Front End Web |Mutti, Kristina, Eray, Emin|25.04.2024.|[#129](https://github.com/bounswe/bounswe2024group9/issues/129)| Halil, Yiğit Kağan |
