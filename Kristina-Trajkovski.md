@@ -109,7 +109,7 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Complete design diagrams related to search results | 2 hours | 1.5 hours | Design  | [#114](https://github.com/bounswe/bounswe2024group9/issues/114)
-| Research API implementation and start working on it | 2-3 hours | 4+ hours| Research/Implementation | N/A
+| Research API implementation and start working on it | 2-3 hours | 4+ hours| Research/Implementation | [research materials](https://github.com/bounswe/bounswe2024group9/wiki/Implementation-Tools-and-Tutorials#kristina-trajkovski)
 
 </details>
 
@@ -118,7 +118,30 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-| Work on API Implementation| 3-4 hours |  | Implementation | [#120](https://github.com/bounswe/bounswe2024group9/issues/120)
+| Work on API Implementation| 3-4 hours | 5-6 hours | Implementation | [#120](https://github.com/bounswe/bounswe2024group9/issues/120), [PR #124](https://github.com/bounswe/bounswe2024group9/pull/124)
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+|Update the Long Term Plan| 1 hour | 1 hour | Planning (Correction) |[#125](https://github.com/bounswe/bounswe2024group9/issues/125)
+|Contribute to the Creation of the Private Database with Mustafa Atak| 3 hours | 1 hour | Implementation - Back End |[#126](https://github.com/bounswe/bounswe2024group9/issues/126), [PR #131](https://github.com/bounswe/bounswe2024group9/pull/131)
+|Work on the Front End of the Search and Results Pages with Eray Eroğlu and Mustafa Atak | 3-4 hours | 3-4 hours | Implementation - Front End Web|[#129](https://github.com/bounswe/bounswe2024group9/issues/129), [#142](https://github.com/bounswe/bounswe2024group9/issues/142), [PR #143](https://github.com/bounswe/bounswe2024group9/pull/143)
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Provide the Functionalities for Sign Up and Log In - Authenticaiton with Mustafa Atak| 2 hrs | 4 hrs | Implementation - Back End | [#133](https://github.com/bounswe/bounswe2024group9/issues/133), [#150](https://github.com/bounswe/bounswe2024group9/issues/150), [PR #151](https://github.com/bounswe/bounswe2024group9/pull/151)
+| Test the deployed application, provide feedback on Docker functions by Yiğit Kağan Poyrazoğlu| 30 mins | 30 mins | Testing, Deployment | [#145](https://github.com/bounswe/bounswe2024group9/issues/145), [#156](https://github.com/bounswe/bounswe2024group9/issues/156)
+| Revise and Reform Design Diagrams with Eray Eroğlu | 1 hr | 2hrs | Design, Corrections | [#144](https://github.com/bounswe/bounswe2024group9/issues/144)
+| Revise and Reform System and Non-Functional Requirements | 1 hr| 2hrs | Requirements, Corrections | [#135](https://github.com/bounswe/bounswe2024group9/issues/135)
 
 </details>
 
