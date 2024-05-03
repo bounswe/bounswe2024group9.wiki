@@ -37,16 +37,6 @@ There is a youtube video if you want more details about me!
 * Git me: [github-profile](https://github.com/Mutti499) 
 * Stalk me: [http://www.muttti.com/](https://mutti499.github.io//)
 
-Momentarly Updates:
-- 18.04.2024 : Private Database Models Route and Node implemented in API 
-- 19.04.2024 : Meeting Notes 12 written 2hours
-- 20.04.2024 : Private Database Model User implemented in API 2 hours
-- 20.04.2024 : Basic frontend written to test api endpoints 1 hours
-- 21.04.2024 : Remote database implemented and api hosted on web server 2 hours
-- 22.04.2024 : System requirements and non funcitonal rquirements organized from the scratch 1 hours
-- 23.04.2024 : Search result mockups are updated for mobile and web 1:30 hours
-- 23.04.2024 : All 6 scenarios are detailed and organized 1 hour
-- 24.04.2024 : Search Results and Search Bar page designed, implemented 3 hour
 
 ***
 Here is what did I do week to weeks:
@@ -121,3 +111,18 @@ Here is what did I do week to weeks:
 | Create a new issue template called Tracker Issue Template| ~15 mins | 20 mins | Design | [#105](https://github.com/bounswe/bounswe2024group9/issues/105) |
 
 </details>
+
+
+Momentarly Updates (will be put in the details part as well):
+- 18.04.2024 : Private Database Models Route and Node implemented in API 
+- 19.04.2024 : Meeting Notes 12 written 2hours
+- 20.04.2024 : Private Database Model User implemented in API 2 hours
+- 20.04.2024 : Basic frontend written to test api endpoints 1 hours
+- 21.04.2024 : Remote database implemented and api hosted on web server 2 hours
+- 22.04.2024 : System requirements and non funcitonal rquirements organized from the scratch 1 hours
+- 23.04.2024 : Search result mockups are updated for mobile and web 1:30 hours
+- 23.04.2024 : All 6 scenarios are detailed and organized 1 hour
+- 24.04.2024 : Search Results and Search Bar page designed, implemented 3 hour
+- 25-26-27.04.2024 : Signup and Login pages revised and put inside the code in order to make them able to work with other pages 8 hours
+- 28.04.2024 : Authentication revised 
+- 29-30.04.2024 Page deployment searched and completed on DigitalOcean
