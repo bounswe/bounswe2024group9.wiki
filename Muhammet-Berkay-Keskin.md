@@ -79,6 +79,7 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Make adjustments on mock ups| 45 mins |60 mins| Design | [#112](https://github.com/bounswe/bounswe2024group9/issues/112)| 
 </details>
 
 <details>
@@ -94,5 +95,24 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
-| Create class diagram for route creation| 60 mins |30 mins| Design | [#117](https://github.com/bounswe/bounswe2024group9/issues/117)| 
+| Create class, use case, sequence diagram for route creation with Ahmet| 120 mins |90 mins| Design | [#117](https://github.com/bounswe/bounswe2024group9/issues/117)| 
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Set up the computer for Mobile Development| 30 mins |90 mins| _ | N/A| 
+| Learn how to use React, Android Studio and Django together| 2 hours |5 hours| Learning | N/A| 
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+| Implement Sign up page for mobile| 3 hours |7 hours| Implementation | N/A| 
+| Create RAM diagrams| 1 hours |2 hours| Documentation | N/A| 
+| Create Static Route Examples| 60 mins |90 mins| Front end | N/A| 
 </details>
