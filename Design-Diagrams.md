@@ -380,7 +380,7 @@ sequenceDiagram
 ```
 
 ## 3.2 Feed Diagram
-_by Mutti_
+_by Mutti, Eray_
 
 ```mermaid
     sequenceDiagram
