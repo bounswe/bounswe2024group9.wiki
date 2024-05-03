@@ -18,7 +18,7 @@ This page includes some of the links to our most useful resources during the imp
 ## Mustafa Atak
 
 - [User Authentication with React](https://dev.to/miracool/how-to-manage-user-authentication-with-react-js-3ic5)
-
+- [Digital Ocean Deploying - Youtube Tutorial](https://www.youtube.com/watch?v=RYIiIZ2GvdM)
 ## Ceylin Gebes
 
 - [React Native Documentation](https://reactnative.dev/docs/getting-started)
