@@ -71,6 +71,29 @@ Hello this is my personal wiki web page for CMPE352. My name is Özgür Özerdem
 | Add Contributions to milestone report | 1 hour | 2 hour | Documentation | N/A | 
 </details>
 
+<details>
+<summary><strong>Week 5-8</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+
+| Attend weekly group meetings| 1hour per week | 1 hour per week | Communication | N/A |
+
+
+</details>
+
+<details>
+<summary><strong>Week 9-11</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** 
+| -------- | ------------ | ------------ | ---------------- |  ---------------- |
+| Study diagrams| 2 hour | 1 hours | Design | NaN
+| Create diagrams| 2 hour | 2.5 hours | Design | [#123](https://github.com/bounswe/bounswe2024group9/issues/123)
+| Research web development and React| 4 hour | 5 hours | Design | NaN
+| Create login and signup pages for web| 6 hour | 5 hours | Design | [#122](https://github.com/bounswe/bounswe2024group9/issues/122)
+
+</details>
+
 
 ***
 
