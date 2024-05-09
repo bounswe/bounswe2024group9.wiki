@@ -38,6 +38,6 @@ We also talked about how every member can contribute to all parts. We talked how
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** | **Reviewer(s)** |
 | -------- | ------------ | ---------------- | ---------------- |-----------------|
 | Search development |Halil Özgür Ceylin|16/05/2024, 20:00||  |
-| Testin | Everybody |16/08/2024, 20:00|| |
+| Testing | Everybody |16/08/2024, 20:00|| |
 
 
