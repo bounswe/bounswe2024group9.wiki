@@ -42,6 +42,12 @@
 - [Implementation Tools and Tutorials 💻](https://github.com/bounswe/bounswe2024group9/wiki/Implementation-Tools-and-Tutorials)
 </details>
 
+<details>
+<summary><strong>Testing 🔬</strong></summary> 
+
+- [User Testing 🧪](https://github.com/bounswe/bounswe2024group9/wiki/%F0%9F%A7%AA-Testing)
+</details>
+
 </details>
 
 
