@@ -126,3 +126,5 @@ Momentarly Updates (will be put in the details part as well):
 - 25-26-27.04.2024 : Signup and Login pages revised and put inside the code in order to make them able to work with other pages 8 hours
 - 28.04.2024 : Authentication revised 
 - 29-30.04.2024 Page deployment searched and completed on DigitalOcean
+- 12.05.2024 : Help Kristina to write test and documentations, test them
+- 13.05.2024 : write User Test for web login signup
