@@ -46,7 +46,7 @@
 <summary><strong>Testing 🔬</strong></summary> 
 
 - [User Testing 🧪](https://github.com/bounswe/bounswe2024group9/wiki/%F0%9F%A7%AA-Testing)
-- [User Testing Visuals](https://github.com/bounswe/bounswe2024group9/wiki/User-Test-Visuals)
+- [User Testing Visuals 🖼️](https://github.com/bounswe/bounswe2024group9/wiki/User-Test-Visuals-🖼%EF%B8%8F)
 </details>
 
 </details>
