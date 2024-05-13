@@ -49,11 +49,11 @@ The goal of this test is to verify the login and signup functionalities on our m
 | --------------------------------- | ------------------------------------------- | ---- | -------------------------------- | 
 | 1. Open the mobile app from [here](https://github.com/bounswe/bounswe2024group9/blob/main/BuRouteMobile/deploy/app-release.apk) and run it on your android device| You should see a Login page first with username and password fields, a login button, and a login with google button| Pass || 
 | 2.Click on Sign Up | You should navigate to the Sign Up screen which there are inputs for username, email and password| Pass ||
-| 3.Enter your credentials and click on submit without agreeing to KVKK terms | You should get an alert 'You must agree to KVKK to continue!' and not be able to create| Fail | KVKK box not added yet so in this version, you are able to create an account without accepting it| 
+| 3.Enter your credentials and click on submit without agreeing to KVKK terms | You should get an alert 'You must agree to KVKK to continue!' and not be able to create| Pass | It is included in final APK | 
 | 4.Now agree to KVKK and continue | You should get an alert 'User saved successfully!'| Pass| |
 | 5.Click on ok in 'User saved successfully!' alert | You should navigate to search screen| Pass| |
 | 6.Reopen the app and go to Sign Up screen again, enter the credentials you entered before and click on submit| You should not be able to save the same user again| Pass| The app does not give any alert indicating the user already exists|
-| 7.Go to Log in screen by clicking on Log in here| You should navigate to Log in screen| Fail| In the current version, that button is not working|
+| 7.Go to Log in screen by clicking on Log in here| You should navigate to Log in screen| Pass| It is included in final APK |
 | 8.Enter the credentials and click on Login button| You should navigate to search screen| Pass| |
 
 The necessary codes for Log in screen button in the 7. step and KVKK box in the 3. step are included now, they are just not in the current APK version. The issue with the step 6 must be solved.
