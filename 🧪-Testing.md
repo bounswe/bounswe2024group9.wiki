@@ -41,7 +41,7 @@ Prerequisite: The tester should not have an existing account.
 As some parts of the test resulted in partial success, necessary updates to the signup process and KVKK terms link are recommended. Once these updates are implemented, it would be beneficial to rerun the affected test cases to ensure all functionalities are working as expected and comply with the intended user experience and regulatory requirements.
 
 ## 1.3. Mobile Sign up, Log in
-_by Berkay_
+_by Berkay, Ceylin_
 
 The goal of this test is to verify the login and signup functionalities on our mobile platform.
 
