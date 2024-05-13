@@ -1,5 +1,7 @@
 # 1. User Tests
 
+
+
 ## 1.1. Mobile Search
 _by Kristina_
 
@@ -19,4 +21,21 @@ Prerequisite: Must be logged in (first two steps)
 
 As the test failed I have submitted a bug report in form of an issue [here](https://github.com/bounswe/bounswe2024group9/issues/162). Therefore, this test shall be repeated once the bug is solved. 
 
+## 1.2. Web Login and Signup Authentication Test
+_by Mutti_
 
+The goal of this test is to verify the login and signup functionalities on our web platform.
+
+Prerequisite: The tester should not have an existing account.
+
+| **Steps** | **Expected Result** | **Actual Result** | **Notes** |
+|---------------------------------|-------------------------------------------|-----------------|--------------------------------|
+| 1. Open the web platform by navigating to [the main web page](https://stingray-app-vct2u.ondigitalocean.app/) | You should be directed to a Login page featuring fields for username and password, a login button, and an option to reset your password. | Pass |  |
+| 2. Try to access the /search subpage without logging in. | The user is redirected to the Login page, displaying fields for username and password, a 'Login' button, and a 'Forgot password?' link, with a message prompting to log in to continue | Pass |  |
+| 3. Try to login with incorrect credentials (username: "wronguser", password: "wrongpass") | An error message 'Invalid username or password' is displayed, indicating that the entered credentials are incorrect. The user remains on the login page with the option to retry entering their credentials or to reset their password. | Pass |  |
+| 4. Navigate to the signup page by clicking 'Sign up now'. | You should be directed to the Sign Up page, which displays fields for username, email, password, confirm password, and an option to agree to the KVKK terms with link to see the terms. There should also be a 'Sign Up' button and a link for users who already have an account to sign in. | Partial  | The KVKK part does not have a link to acutual terms page. It should be updated  |
+| 5. Try to sign up with incorrect information (username: "test", email: "test", password: "123", confirm password: "1234") | Error messages should be displayed indicating the issues: invalid email format, insufficient password complexity, and mismatch between the password and confirm password fields. The system should prevent the registration from completing. | Partial _( Got the following )_ Error: "Password and confirm password do not match" | This error indicates a mismatch between the entered passwords, which prevents the registration process from completing. Additional checks for email format and password complexity were not triggered in this attempt. |
+| 6. Sign up with valid information (username: "newuser123", email: "tester@example.com", password: "Test1234!", confirm password: "Test1234!") | After registration, the system should automatically log the user in and redirect to the search page, indicating successful login and access to the platform's features. | Pass |  |
+| 8. Attempt to logout | Successful logout and redirection to the login page. | Pass |  |
+
+As some parts of the test resulted in partial success, necessary updates to the signup process and KVKK terms link are recommended. Once these updates are implemented, it would be beneficial to rerun the affected test cases to ensure all functionalities are working as expected and comply with the intended user experience and regulatory requirements.
