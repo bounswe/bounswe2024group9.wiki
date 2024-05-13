@@ -48,7 +48,7 @@ The goal of this test is to verify the login and signup functionalities on our m
 | **Steps** | **Expected Result** | **Actual Result** | **Notes** |
 | --------------------------------- | ------------------------------------------- | ---- | -------------------------------- | 
 | 1. Open the mobile app from [here](https://github.com/bounswe/bounswe2024group9/blob/main/BuRouteMobile/deploy/app-release.apk) and run it on your android device| You should see a Login page first with username and password fields, a login button, and a login with google button| Pass || 
-| 2.Click on Sign Up | You should navigate to the Sign Up page| Pass ||
+| 2.Click on Sign Up | You should navigate to the Sign Up screen which there are inputs for username, email and password| Pass ||
 | 3.Enter your credentials and click on submit without agreeing to KVKK terms | You should get an alert 'You must agree to KVKK to continue!' and not be able to create| Fail | KVKK box not added yet so in this version, you are able to create an account without accepting it| 
 | 4.Now agree to KVKK and continue | You should get an alert 'User saved successfully!'| Pass| |
 | 5.Click on ok in 'User saved successfully!' alert | You should navigate to search screen| Pass| |
