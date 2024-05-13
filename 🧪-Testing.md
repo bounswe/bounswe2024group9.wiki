@@ -70,8 +70,8 @@ Prerequisite: you need to have an account
 | 1. Open login page from [here](https://stingray-app-vct2u.ondigitalocean.app/login) and login with your account| You should see a Login page and be able to use it to login with your credidentials| Pass || 
 | 2. Search for "Galata"| You should see results with the word galata in it such as "Galata Tower" and "Galata Bridge" with short descriptions | Partial | The results were correct, but there was no description for them|
 | 3. Click  "Galata Bridge"  | You should be directed to the page for "Galata Bridge" which should include longitude,latitude,style and Inception informations along with a section of similar period locations and nearby locations | Pass | |
-| 4. Click to "Galata" in nearby locations which should direct you to the page for "Galata"| Pass ||
-| 5. Click "Galatasaray University" in similar period locations section which should redirect you to the page for "Galatasaray University"| Pass | |
+| 4. Click to "Galata" in nearby locations| You should be directed  to the page for "Galata"| Pass ||
+| 5. Click "Galatasaray University" in similar period locations section |You should be directed  to the page for "Galatasaray University"| Pass | |
 
 
 Overall the test was successfull
