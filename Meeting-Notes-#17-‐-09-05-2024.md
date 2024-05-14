@@ -1,6 +1,6 @@
 ## Meeting Information
 ```
-Date: 02.09.2024.
+Date: 09.05.2024
 Time: 20:00
 Online/Offline: online
 Location: discord
