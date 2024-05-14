@@ -128,3 +128,4 @@ Momentarly Updates (will be put in the details part as well):
 - 29-30.04.2024 Page deployment searched and completed on DigitalOcean
 - 12.05.2024 : Help Kristina to write test and documentations, test them
 - 13.05.2024 : write User Test for web login signup
+- 14.05.2024 : Code dynamic posts in frontend
