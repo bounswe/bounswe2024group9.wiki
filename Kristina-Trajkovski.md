@@ -145,4 +145,8 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 </details>
 
+Important files:
+[response_1715811903511.json](https://github.com/bounswe/bounswe2024group9/files/15327275/response_1715811903511.json)
+[response_1715812903203.json](https://github.com/bounswe/bounswe2024group9/files/15327297/response_1715812903203.json)
+
 ***
