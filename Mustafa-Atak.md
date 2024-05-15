@@ -118,10 +118,10 @@ Here is what did I do week to weeks:
 
 | **Task**                                                 | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------------------------------------------------------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| Arrange a feedback meeting with Suzan teacher about our deliverables |                        |                     |                  |            |
-| Attend the Feedback Meeting                              |                        |                     |                  |            |
-| Write the feedback meeting notes                         |                        |                     |                  |            |
-| Inform our friends about key points taken from the Feedback meeting |                        |                     |                  |            |
+| Arrange a feedback meeting with Suzan teacher about our deliverables |   None                |       None           |                  |     N/A    |
+| Attend the Feedback Meeting                              |        ~1:30 hours         |        1:30 hours       |                  |   N/A    |
+| Write the feedback meeting notes                         |       ~4 5min      |      ~1:15 hours       |                  |   [#109](https://github.com/bounswe/bounswe2024group9/issues/109)    |
+| Inform our friends about key points taken from the Feedback meeting |        ~1 hours        |    ~1:30 hours       |                  |   [#110](https://github.com/bounswe/bounswe2024group9/issues/110)  |
 
 </details>
 
@@ -130,8 +130,8 @@ Here is what did I do week to weeks:
 
 | **Task**                                         | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ------------------------------------------------ | ---------------------- | ------------------- | ---------------- | ---------- |
-| Start to revise requirements with Halil          |                        |                     |                  | [#111](https://github.com/bounswe/bounswe2024group9/issues/111) |
-| Search how to implement Diagrams                 |                        |                     |                  | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
+| Start to revise requirements with Halil          |       ~2:30 hours        |     3 hours      |                  | [#111](https://github.com/bounswe/bounswe2024group9/issues/111) |
+| Search how to implement Diagrams                 |       ~2 hours      |     ~1 hours       |     Research       | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
 
 </details>
 
@@ -140,10 +140,10 @@ Here is what did I do week to weeks:
 
 | **Task**                                                                 | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ------------------------------------------------------------------------ | ---------------------- | ------------------- | ---------------- | ---------- |
-| Create a class diagram for feed page                                     |                        |                     |                  | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
-| Create a use case diagram for feed page                                  |                        |                     |                  | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
-| Create a sequence diagram for feed page which is originated from use case diagrams and class diagrams that I implemented |                        |                     |                  | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
-| Review other diagrams and discuss how will the structure implemented with Kristina and Halil |                        | 1:30 hour           |                  |            |
+| Create a class diagram for feed page                                     |      ~45 min         |      1 hour     |                  | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
+| Create a use case diagram for feed page                                  |       ~45 min      |      25 min       |                  | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
+| Create a sequence diagram for feed page which is originated from use case diagrams and class diagrams that I implemented |      ~90 min      |                     |     1 hour    | [#115](https://github.com/bounswe/bounswe2024group9/issues/115) |
+| Review other diagrams and discuss how will the structure implemented with Kristina and Halil |   NONE          | 1:30 hour           |                  |   N/A  |
 
 </details>
 
@@ -152,13 +152,13 @@ Here is what did I do week to weeks:
 
 | **Task**                                                             | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------------------------------------------------------------------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| Research how to use DJANGO, SPARQL and its queries                   |                        |                     |                  |            |
-| Help Kristina to implement wikidata API. Add new filters for better experience |                        |                     |                  | [#120](https://github.com/bounswe/bounswe2024group9/issues/120) |
-| 18.04.2024 : Private Database Models Route and Node implemented in API |                        |                     |                  |            |
-| 19.04.2024 : Meeting Notes 12 written                                | 2 hours                |                     |                  |            |
-| 20.04.2024 : Private Database Model User implemented in API          | 2 hours                |                     |                  |            |
-| 20.04.2024 : Basic frontend written to test API endpoints            | 1 hour                 |                     |                  |            |
-| 21.04.2024 : Remote database implemented and API hosted on web server | 2 hours                |                     |                  |            |
+| Research how to use DJANGO, SPARQL and its queries                   |        ~3 hours       |        ~2 hours     |    Research       |   N//A   |
+| Help Kristina to implement wikidata API. Add new filters for better experience |     ~1:30 hours    |      ~1:30 hours     |                  | [#120](https://github.com/bounswe/bounswe2024group9/issues/120) |
+| 18.04.2024 - Private Database Models Route and Node implemented in API |                        |                     |                  |   [#126](https://github.com/bounswe/bounswe2024group9/issues/126)     |
+| 19.04.2024 - Meeting Notes 12 written                                |     ~1 hour      |     2 hours         |                  |    N/A, [Note](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2312)     |
+| 20.04.2024 - Private Database Model User implemented in API          |      ~1:30 hours     2 hours        |                  |   [#126](https://github.com/bounswe/bounswe2024group9/issues/126)         |
+| 20.04.2024 - Basic frontend written to test API endpoints            |     ~1 hour    |       1 hour        |                  |   [#126](https://github.com/bounswe/bounswe2024group9/issues/126)         |
+| 21.04.2024 - Remote database implemented and API hosted on web server |    ~2:30 hours    |        2 hours         |                  |   [#126](https://github.com/bounswe/bounswe2024group9/issues/126)     |
 
 </details>
 
@@ -167,12 +167,13 @@ Here is what did I do week to weeks:
 
 | **Task**                                                               | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ---------------------------------------------------------------------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| 22.04.2024 : System requirements and non-functional requirements organized from the scratch | 1 hour                 |                     |                  |            |
-| 23.04.2024 : Search result mockups are updated for mobile and web      | 1:30 hours             |                     |                  |            |
-| 23.04.2024 : All 6 scenarios are detailed and organized                | 1 hour                 |                     |                  |            |
-| 24.04.2024 : Search Results and Search Bar page designed, implemented  | 3 hours                |                     |                  |            |
-| 25-26-27.04.2024 : Signup and Login pages revised and put inside the code in order to make them able to work with other pages | 8 hours                |                     |                  |            |
-| 28.04.2024 : Authentication revised                                    |                        |                     |                  |            |
+| 22.04.2024 - System requirements and non-functional requirements organized from the scratch |     ~1:30 hours     |      1 hour         |                  |     [#135](https://github.com/bounswe/bounswe2024group9/issues/135)   |
+| Help Eray to make him understand the  API use     |     ~30 min |   20 min          |                  |   [#130](https://github.com/bounswe/bounswe2024group9/issues/130)      |
+| 23.04.2024 - Search result mockups are updated for mobile and web      |     ~1 hour  |   1:30 hours          |                  |  [#137](https://github.com/bounswe/bounswe2024group9/issues/137)    |
+| 23.04.2024 - All 6 scenarios are detailed and organized                |     ~30 min     |        1 hour        |                  |    [#136](https://github.com/bounswe/bounswe2024group9/issues/136)    |
+| 24.04.2024 - Search Results and Search Bar page designed, implemented  |     ~4 hours     |      3 hours       |                  |            |
+| 25-26-27.04.2024 - Signup and Login pages revised and put inside the code in order to make them able to work with other pages |      ~4 hours     |  8 hours        |          |            |
+| 28.04.2024 - Authentication revised                                    |         ~30 min         |       30 min      |                  |            |
 
 </details>
 
@@ -181,7 +182,7 @@ Here is what did I do week to weeks:
 
 | **Task**                                             | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ---------------------------------------------------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| 29-30.04.2024 : Page deployment searched and completed on DigitalOcean |                        |                     |                  |            |
+| 29-30.04.2024 - Page deployment searched and completed on DigitalOcean |                        |                     |                  |            |
 
 </details>
 
@@ -190,7 +191,7 @@ Here is what did I do week to weeks:
 
 | **Task**                                                     | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ------------------------------------------------------------ | ---------------------- | ------------------- | ---------------- | ---------- |
-| 12.05.2024 : Help Kristina to write test and documentations, test them |                        |                     |                  |            |
+| 12.05.2024 - Help Kristina to write test and documentations, test them |                        |                     |                  |            |
 
 </details>
 
@@ -199,11 +200,12 @@ Here is what did I do week to weeks:
 
 | **Task**                                                     | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ------------------------------------------------------------ | ---------------------- | ------------------- | ---------------- | ---------- |
-| 13.05.2024 : Write User Test for web login signup            |                        |                     |                  |            |
-| 14.05.2024 : Code dynamic posts in frontend                  |                        |                     |                  |            |
-| 15.05.2024 : User test is completed                          |                        |                     |                  |            |
-| 15.05.2024 : User following, post liking, commenting, bookmarking added. Web and API |                        |                     |                  |            |
-| 15.05.2024 : New pages and buttons added. Frontend improved  |                        |                     |                  |            |
+| 13.05.2024 - Write User Test for web login signup            |                        |                     |                  |            |
+| 13.05.2024 - Help Kristina to solev a bug in swagger           |    ~10 minutes      |     1 Hour      |                  |            |
+| 14.05.2024 - Code dynamic posts in frontend                  |                        |                     |                  |            |
+| 15.05.2024 - User test is completed                          |                        |                     |                  |            |
+| 15.05.2024 - User following, post liking, commenting, bookmarking added. Web and API |                        |                     |                  |            |
+| 15.05.2024 - New pages and buttons added. Frontend improved  |                        |                     |                  |            |
 
 </details>
 
