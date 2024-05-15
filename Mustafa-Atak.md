@@ -171,9 +171,9 @@ Here is what did I do week to weeks:
 | Help Eray to make him understand the  API use     |     ~30 min |   20 min          |                  |   [#130](https://github.com/bounswe/bounswe2024group9/issues/130)      |
 | 23.04.2024 - Search result mockups are updated for mobile and web      |     ~1 hour  |   1:30 hours          |                  |  [#137](https://github.com/bounswe/bounswe2024group9/issues/137)    |
 | 23.04.2024 - All 6 scenarios are detailed and organized                |     ~30 min     |        1 hour        |                  |    [#136](https://github.com/bounswe/bounswe2024group9/issues/136)    |
-| 24.04.2024 - Search Results and Search Bar page designed, implemented  |     ~4 hours     |      3 hours       |                  |            |
-| 25-26-27.04.2024 - Signup and Login pages revised and put inside the code in order to make them able to work with other pages |      ~4 hours     |  8 hours        |          |            |
-| 28.04.2024 - Authentication revised                                    |         ~30 min         |       30 min      |                  |            |
+| 24.04.2024 - Search Results and Search Bar page designed, implemented  |     ~4 hours     |      3 hours       |                  |    [#129](https://github.com/bounswe/bounswe2024group9/issues/129)  |
+| 25-26-27.04.2024 - Signup and Login pages revised and put inside the code in order to make them able to work with other pages |      ~4 hours     |  8 hours        |          |  [#133](https://github.com/bounswe/bounswe2024group9/issues/133)   |
+| 28.04.2024 - Authentication revised                                    |         ~30 min         |       30 min      |                  |   [#150](https://github.com/bounswe/bounswe2024group9/issues/137)  |
 
 </details>
 
@@ -182,7 +182,7 @@ Here is what did I do week to weeks:
 
 | **Task**                                             | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ---------------------------------------------------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| 29-30.04.2024 - Page deployment searched and completed on DigitalOcean |                        |                     |                  |            |
+| 29-30.04.2024 - Page deployment searched and completed on DigitalOcean |        ~5 hours       |        7 hours      |                  |  [#155](https://github.com/bounswe/bounswe2024group9/issues/155)     |
 
 </details>
 
@@ -191,7 +191,7 @@ Here is what did I do week to weeks:
 
 | **Task**                                                     | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ------------------------------------------------------------ | ---------------------- | ------------------- | ---------------- | ---------- |
-| 12.05.2024 - Help Kristina to write test and documentations, test them |                        |                     |                  |            |
+| 12.05.2024 - Help Kristina to write test code and documentations, revise them |     ~30 min       |    15 min       |                  |   [#160](https://github.com/bounswe/bounswe2024group9/issues/160)     |
 
 </details>
 
@@ -201,62 +201,10 @@ Here is what did I do week to weeks:
 | **Task**                                                     | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ------------------------------------------------------------ | ---------------------- | ------------------- | ---------------- | ---------- |
 | 13.05.2024 - Write User Test for web login signup            |                        |                     |                  |            |
-| 13.05.2024 - Help Kristina to solev a bug in swagger           |    ~10 minutes      |     1 Hour      |                  |            |
+| 13.05.2024 - Help Kristina to solev a bug in swagger           |    ~10 minutes      |     1 Hour      |                  |   [#160](https://github.com/bounswe/bounswe2024group9/issues/160)     |
 | 14.05.2024 - Code dynamic posts in frontend                  |                        |                     |                  |            |
 | 15.05.2024 - User test is completed                          |                        |                     |                  |            |
 | 15.05.2024 - User following, post liking, commenting, bookmarking added. Web and API |                        |                     |                  |            |
 | 15.05.2024 - New pages and buttons added. Frontend improved  |                        |                     |                  |            |
 
 </details>
-
-Momentarly Updates (will be put in the details part as well):
-WEEK 6
-
-
-
-WEEK 7
-- Arrange a feedback meeting with Suzan teacher bout our deliverables
-- Attend the Feedback Meeting
-- Write the feedback meeting notes
-- Inform our friends about key points taken from Feedback meeting
-
-Week 8
-
-- Start to revise requirements with Halil #111
-- Search how to implement Diagrams #115
-
-Week 9 
-- Create a class diagram for feed page. #115
-- Create an use case diagram for feed page #115
-- Create a sequence diagram for feed page which is originated from use case diagrams and class diagrams thata I implemented. #115
-- Review other diagrams and discuss how will the structure implemented with Kristina and Halil. 1 30 hour
-
-Week 10
-- Research how to use DJANGO, SPARQL and its queries.
-- Help Kristina to implement wikidata api. Add new filters for better experience #120
-- 18.04.2024 : Private Database Models Route and Node implemented in API 
-- 19.04.2024 : Meeting Notes 12 written 2hours
-- 20.04.2024 : Private Database Model User implemented in API 2 hours
-- 20.04.2024 : Basic frontend written to test api endpoints 1 hours
-- 21.04.2024 : Remote database implemented and api hosted on web server 2 hours
-
-WEEK 11
-- 22.04.2024 : System requirements and non funcitonal rquirements organized from the scratch 1 hours
-- 23.04.2024 : Search result mockups are updated for mobile and web 1:30 hours
-- 23.04.2024 : All 6 scenarios are detailed and organized 1 hour
-- 24.04.2024 : Search Results and Search Bar page designed, implemented 3 hour
-- 25-26-27.04.2024 : Signup and Login pages revised and put inside the code in order to make them able to work with other pages 8 hours
-- 28.04.2024 : Authentication revised 
-
-WEEK 12
-- 29-30.04.2024 Page deployment searched and completed on DigitalOcean
-
-WEEEK 13
-- 12.05.2024 : Help Kristina to write test and documentations, test them
-
-WEEK 14
-- 13.05.2024 : write User Test for web login signup
-- 14.05.2024 : Code dynamic posts in frontend
-- 15.05.2024 : User test is completed.
-- 15.05.2024 : User following, post liking, commenting, bookmarking added. web and api
-- 15.05.2024 : New pages and buttons added. Frontend improved.
