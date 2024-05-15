@@ -55,6 +55,7 @@
 <details>
 <summary><strong>📓 Meeting Notes</strong></summary>
 
+- [Meeting Notes #18 - 14/05/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2318)
 - [Meeting Notes #17 - 09/05/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2317-%E2%80%90-09-05-2024)
 - [Meeting Notes #16 - 02/05/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2316-%E2%80%90-02-05-2024)
 - [Meeting Notes #15 - 25/04/2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2315-%E2%80%90-25-04-2024)
