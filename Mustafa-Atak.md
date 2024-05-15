@@ -200,11 +200,10 @@ Here is what did I do week to weeks:
 
 | **Task**                                                     | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | ------------------------------------------------------------ | ---------------------- | ------------------- | ---------------- | ---------- |
-| 13.05.2024 - Write User Test for web login signup            |                        |                     |                  |            |
 | 13.05.2024 - Help Kristina to solev a bug in swagger           |    ~10 minutes      |     1 Hour      |                  |   [#160](https://github.com/bounswe/bounswe2024group9/issues/160)     |
-| 14.05.2024 - Code dynamic posts in frontend                  |                        |                     |                  |            |
-| 15.05.2024 - User test is completed                          |                        |                     |                  |            |
-| 15.05.2024 - User following, post liking, commenting, bookmarking added. Web and API |                        |                     |                  |            |
-| 15.05.2024 - New pages and buttons added. Frontend improved  |                        |                     |                  |            |
+| 14.05.2024 - Code dynamic posts in frontend                  |       ~2 hours          |       3 hours         |                  |    [#171](https://github.com/bounswe/bounswe2024group9/issues/171)  |
+| 15.05.2024 - Complete the user test for Login Signup                          |      ~1 hour          |      1:30 hour       |                  |  [#165](https://github.com/bounswe/bounswe2024group9/issues/165)     |
+| 15.05.2024 - User following, post liking, commenting, bookmarking added. Web and API |       ~5 hours        |     6 hours       |                  |  [#177](https://github.com/bounswe/bounswe2024group9/issues/177)         |
+| 15.05.2024 - New pages and buttons added. Frontend improved  |       ~20 min           |        30 min        |                  |  [#177](https://github.com/bounswe/bounswe2024group9/issues/177)      |
 
 </details>
