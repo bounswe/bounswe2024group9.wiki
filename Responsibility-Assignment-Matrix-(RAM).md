@@ -48,6 +48,14 @@
 | Implement Wikidata Search part of the project | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | 🟦 | ⬜ | ⬜ |
 | Dockerization and deployment of the project | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ |
 | Create RAM diagram | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Project Plan Update | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ |
+| Unit testing | ⬜ | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 |
+| User testing | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | 🟦 |
+| Mobile bug fix | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ |
+| Backend implementation | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ |
+| Frontend implementation | 🟦 | 🟦 | ⬜ | 🟦 | ⬜ | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ |
+| Database documentation | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ |
+| Dockerization and deployment of the project | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | 🟥 | ⬜ | ⬜ | ⬜ | ⬜ |
 
 
 
