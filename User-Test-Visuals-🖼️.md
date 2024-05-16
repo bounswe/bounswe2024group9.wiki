@@ -82,3 +82,41 @@ _by Berkay, Ceylin_
 
 ## 4. Web Search
 _by Ozgur and Ahmet Burak_
+
+**Step 1:**  Login to you account.
+
+**Result of Step 1:** Successfully logged in.
+
+
+
+
+**Step 2:**  Search for the word "galata".
+
+**Result of Step 1:** A number of places with "galata" word in it has been found.
+
+<img src="https://github.com/bounswe/bounswe2024group9/assets/101806441/778200e4-ba5e-4490-963e-8a6be77b8576" width="400">
+
+
+
+**Step 3:**  Click on "Galata Bridge".
+
+**Result of Step 1:** Page for "Galata Bridge" was succeffuly opened.
+
+<img src="https://github.com/bounswe/bounswe2024group9/assets/101806441/589883b5-d1bd-47a6-a91e-9f704265925c" width="600">
+
+**Step 4:**  From the nearby loactions click "Galata".
+
+**Result of Step 1:** Page for "Galata" was succeffuly opened.
+
+<img src="https://github.com/bounswe/bounswe2024group9/assets/101806441/5d437c16-6653-436b-913d-89753ab86682" width="600">
+
+**Step 1-5:**  From the similar era locations click "Galatasaray University".
+
+**Result of Step 1:** Page for "Galatasaray University" was succeffuly opened.
+
+
+<img src="https://github.com/bounswe/bounswe2024group9/assets/101806441/eb2c2376-0a2e-4c93-b6a7-5b03f2c11c85" width="600">
+
+
+
+
