@@ -145,6 +145,21 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 </details>
 
+<details>
+<summary><strong>Week 12 and 13</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Implement the generation of the API documentation via Swagger | 2 hrs | 1hr | documentation | [#160](https://github.com/bounswe/bounswe2024group9/issues/160), [PR #168](https://github.com/bounswe/bounswe2024group9/pull/168)
+| Create Unit Tests for the Wikidata API| 2 hrs | 2hrs | testing | [#160](https://github.com/bounswe/bounswe2024group9/issues/160), [PR #168](https://github.com/bounswe/bounswe2024group9/pull/168)
+| Update Final Project Plan | 30 mins | 30 mins | planning |[#163](https://github.com/bounswe/bounswe2024group9/issues/160)
+| Create Routes and all the related functions in the back end with Mustafa and Ceylin| 2 hrs | 6 hrs | implementation/web/back end | [#171](https://github.com/bounswe/bounswe2024group9/issues/171), [PR #181](https://github.com/bounswe/bounswe2024group9/pull/181)|
+| Revise the front end for the route creation page | 1 hr | 1 hr | implementation/web/front end | [#178](https://github.com/bounswe/bounswe2024group9/issues/178), [PR #181](https://github.com/bounswe/bounswe2024group9/pull/181)|
+| Create a user test for mobile search | 1 hr | 1 hr | testing | [#161](https://github.com/bounswe/bounswe2024group9/issues/161)
+| Work on database API documentation with Mustafa | 1 hr | 1 hr | documentation |[#179](https://github.com/bounswe/bounswe2024group9/issues/179)
+
+</details>
+
 Important files:
 [response_1715811903511.json](https://github.com/bounswe/bounswe2024group9/files/15327275/response_1715811903511.json)
 [response_1715812903203.json](https://github.com/bounswe/bounswe2024group9/files/15327297/response_1715812903203.json)
