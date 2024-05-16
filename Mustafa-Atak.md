@@ -205,5 +205,5 @@ Here is what did I do week to weeks:
 | 15.05.2024 - Complete the user test for Login Signup                          |      ~1 hour          |      1:30 hour       |  Testing             |  [#165](https://github.com/bounswe/bounswe2024group9/issues/165)     |
 | 15.05.2024 - User following, post liking, commenting, bookmarking added. Web and API |       ~5 hours        |     6 hours       | Implementation - Full Stack Web & API                |  [#177](https://github.com/bounswe/bounswe2024group9/issues/177)         |
 | 15.05.2024 - New pages and buttons added. Frontend improved  |       ~20 min           |        30 min        |     Implementation - Front End      |  [#177](https://github.com/bounswe/bounswe2024group9/issues/177)      |
-
+| Documentation added for database api in swagger |       ~2 hours          |        2:30 hours        |     Documentation      |  [#179](https://github.com/bounswe/bounswe2024group9/issues/179)      |
 </details>
