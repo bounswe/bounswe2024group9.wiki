@@ -96,12 +96,15 @@ Hello this is my personal wiki web page for CMPE352. My name is Özgür Özerdem
 
 <details>
 <summary><strong>Week 12-13</strong></summary>
-| **Task** | **Issues, Materials** |
-| ------------------------------- |  ---------- | 
-| Prepare user test for web login and sign up  | [#164](https://github.com/bounswe/bounswe2024group9/issues/164)  
-| Prepare unit test for web login and sign up  | [#159](https://github.com/bounswe/bounswe2024group9/issues/159)  
-| Prepare scenarios for the Milestrone 3 report  | [#188](https://github.com/bounswe/bounswe2024group9/issues/188)  
-| Taking notes | [notes](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2317-%E2%80%90-09-05-2024) 
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** 
+| -------- | ------------ | ------------ | ---------------- |  ---------------- |
+| Prepare user test for web login and sign up | 2 hour | 1 hours | Testing | [#164](https://github.com/bounswe/bounswe2024group9/issues/164) 
+| Prepare unit test for web login and sign up | 2.5 hours |2.5 hours | Testing | [#159](https://github.com/bounswe/bounswe2024group9/issues/159) 
+| Prepare scenarios for the Milestrone 3 report | 2 hours | 2 hours| Documentation |  [#188](https://github.com/bounswe/bounswe2024group9/issues/188)  
+| Taking notes| 1 hour | 1 hours | Communication | [notes](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2317-%E2%80%90-09-05-2024) 
+
+
 </details>
 
 ***
