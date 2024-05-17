@@ -94,6 +94,15 @@ Hello this is my personal wiki web page for CMPE352. My name is Özgür Özerdem
 
 </details>
 
+<details>
+<summary><strong>Week 12-13</strong></summary>
+| **Task** | **Issues, Materials** |
+| ------------------------------- |  ---------- | 
+| Prepare user test for web login and sign up  | [#164](https://github.com/bounswe/bounswe2024group9/issues/164)  
+| Prepare unit test for web login and sign up  | [#159](https://github.com/bounswe/bounswe2024group9/issues/159)  
+| Prepare scenarios for the Milestrone 3 report  | [#188](https://github.com/bounswe/bounswe2024group9/issues/188)  
+| Taking notes | [notes](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%2317-%E2%80%90-09-05-2024) 
+</details>
 
 ***
 
