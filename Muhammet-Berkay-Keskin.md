@@ -116,3 +116,15 @@ Here you can find weekly effort reports of Muhammet Berkay Keskin:
 | Create RAM diagrams| 1 hours |2 hours| Documentation | [#147](https://github.com/bounswe/bounswe2024group9/issues/147)| 
 | Create Static Route Examples| 60 mins |90 mins| Front end | [#149](https://github.com/bounswe/bounswe2024group9/issues/149)| 
 </details>
+
+<details>
+<summary><strong>Week 14</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ---------------- | ---------------- |  ---------------- | 
+|Mobile login sign up user test|30 mins|30 mins| Testing| [#169](https://github.com/bounswe/bounswe2024group9/issues/169)|
+|Create route creation page for web|1 hour|2 hours| Design|[#175](https://github.com/bounswe/bounswe2024group9/issues/175)|
+|Revise front end route creation|1 hour|30 mins|Design|[#178](https://github.com/bounswe/bounswe2024group9/issues/178)|
+|Update RAM for final milestone|1 hour|45 mins| Documentation|[#184](https://github.com/bounswe/bounswe2024group9/issues/184)|
+|Update mobile sign up page according to user test|30 mins|30 mins| Front end|[#185](https://github.com/bounswe/bounswe2024group9/issues/185)|
+</details>
