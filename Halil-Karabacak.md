@@ -16,6 +16,70 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 
 ## Weekly Efforts
 
+
+<details>
+<summary><strong>Week 14</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Implement mobile feed  | ~2 hours | 3 hr | Frontend | [#190](https://github.com/bounswe/bounswe2024group9/issues/190) |
+| Revise mobile search result | ~2 hours | 1 hr | Frontend | [#190](https://github.com/bounswe/bounswe2024group9/issues/190) |
+| Revise mobile route creation | ~2 hours | 3 hr | Frontend | [#190](https://github.com/bounswe/bounswe2024group9/issues/190) |
+| Add feed functionality to backend | ~2 hours | 4 hr | Backend | [#172](https://github.com/bounswe/bounswe2024group9/issues/172) |
+| Complete the mobile app & Connect all pages | As long as it takes hours | 10 hr | Mobile | [#190](https://github.com/bounswe/bounswe2024group9/issues/190) |
+| Mobile search result unit tests | ~2 hours | 1 hr | Testing| [#167](https://github.com/bounswe/bounswe2024group9/issues/167) |
+</details>
+
+
+<details>
+<summary><strong>Week 13</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Mobile search bug  | ~2 hours | 1 hr | Bugfix | [#162](https://github.com/bounswe/bounswe2024group9/issues/162) |
+
+</details>
+
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Revise & Re-classify User Requirements  | ~2 hours | 2 hr | Correction | [#138](https://github.com/bounswe/bounswe2024group9/issues/138) |
+| Mobile - Implement Search Result page | ~4 hours | 2 hr | Implementation | [#127](https://github.com/bounswe/bounswe2024group9/issues/127) |
+| Mobile - Control API & Work division across members | ~4 hours | 2 hr | Implementation | [#141](https://github.com/bounswe/bounswe2024group9/issues/141), [#128](https://github.com/bounswe/bounswe2024group9/issues/128), [#157](https://github.com/bounswe/bounswe2024group9/issues/157) |
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Make research about Django REST API and possible frameworks for development | ~2 hours | 2 hr | Research | [#119](https://github.com/bounswe/bounswe2024group9/issues/119) |
+| Mobile & Backend - Prepare a simple demo to team members connecting Django REST to React Native | ~4 hours | 2 hr | Research | [#121](https://github.com/bounswe/bounswe2024group9/issues/121) |
+</details>
+
+<details>
+<summary><strong>Week 9</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Search Result Diagrams | ~2 hr | | Research | [#114](https://github.com/bounswe/bounswe2024group9/issues/114) | 
+| Review other diagrams and discuss how will the structure implemented with Kristina and Mutti | ~2 hours | 2 hr | Discussion | [None] |
+</details>
+
+
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Start to revise requirements with Mutti | ~2:30 hours | 3 hr | Documentation | [#111](https://github.com/bounswe/bounswe2024group9/issues/111)|
+</details>
+
+
 <details>
 <summary><strong>Week 5</strong></summary>
 
