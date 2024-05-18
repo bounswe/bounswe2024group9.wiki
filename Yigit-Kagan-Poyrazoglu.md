@@ -96,3 +96,9 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 | Maintenance & Bugfixing of Images | 2-3 hrs | 1 hr (so far) | [#145](https://github.com/bounswe/bounswe2024group9/issues/145) |
 
 </details>
+
+<summary> Week 12+ </summary>
+
+Due to the fact that the time window between Milestone 2 and Milestone 3 were quite short, and in addition to the fact that I was very busy (a lot of homeworks overlapped), I did not document my effort in an organized manner. 
+
+</details>
