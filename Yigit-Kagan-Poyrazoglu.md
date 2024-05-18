@@ -99,6 +99,8 @@ yigit.poyrazoglu@std.bogazici.edu.tr
 
 <summary> Week 12+ </summary>
 
-Due to the fact that the time window between Milestone 2 and Milestone 3 were quite short, and in addition to the fact that I was very busy (a lot of homeworks overlapped), I did not document my effort in an organized manner. 
+<details>
+
+Due to the fact that the time window between Milestone 2 and Milestone 3 were quite short, and in addition to the fact that I was very busy (a lot of homeworks overlapped), I did not document my effort in an organized manner. I've provided my overall efforts at the Milestone 3 report.
 
 </details>
