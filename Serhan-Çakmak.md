@@ -18,9 +18,9 @@ Hi there! I'm Serhan
 * RPG
 
 ## Contact Me
-* Github: []()
+* Github: [serhan-cakmak](https://github.com/serhan-cakmak)
 * E-mail: [serhan.cakmak@std.bogazici.edu.tr](mailto:serhan.cakmak@std.bogazici.edu.tr)
-* LinkedIn: [Serhan Çakmak]()
+* LinkedIn: [Serhan Çakmak](https://www.linkedin.com/in/serhan-%C3%A7akmak-934890219/)
 
 ## Weekly Efforts
 
