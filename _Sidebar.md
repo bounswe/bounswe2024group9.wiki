@@ -11,7 +11,7 @@
 - [Eray Eroğlu](https://github.com/bounswe/bounswe2024group9/wiki/Eray-Ero%C4%9Flu)
 - [Halil Karabacak](https://github.com/bounswe/bounswe2024group9/wiki/Halil-Karabacak)
 - [Damla Kayikci](https://github.com/bounswe/bounswe2024group9/wiki/Damla-Kayikci)
-- Serhan Çakmak
+- [Serhan Çakmak](https://github.com/bounswe/bounswe2024group9/wiki/Serhan-%C3%87akmak)
 - Fatih Akgöz
 - ~~Yigit Kagan Poyrazoglu~~
 - ~~Muhammet Berkay Keskin~~
