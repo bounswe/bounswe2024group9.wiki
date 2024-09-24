@@ -30,6 +30,14 @@
 </details>
 
 
+<details>
+<summary><strong>📓 Meeting Notes</strong></summary>
+</details>
+
+<details>
+<summary><strong>📓 Lap Reports</strong></summary>
+</details>
+
 <details> <summary><strong>CMPE 352</strong></summary>
 <details>
 <summary><strong>📍 Project</strong></summary>
