@@ -6,7 +6,7 @@ Hi, I am Eray and this is my wiki page for CMPE352 and CMPE451 courses. As you c
 * Java
 * C/C++
 * SQL
-* Javascript (let's say I am on learning process)
+* Javascript/Typescript
 
 ## Personal Interests
 * Watching sports
