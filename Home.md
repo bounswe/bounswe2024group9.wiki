@@ -6,8 +6,6 @@ We are junior CMPE students at Boğaziçi University and we take CMPE 352/451 co
 # About Our Project:
 *Stay tuned for developments and prepare to be fascinated.*
 
-![BuRota Logo](https://github.com/bounswe/bounswe2024group9/assets/68972243/38df63a1-f4b4-4499-9ba7-e2b89e40ef78)
-
 # 📚 Our Personal Bests:
 [Our Favourite Repositories](https://github.com/bounswe/bounswe2024group9/wiki/Repository-Research)
 _We think these repositories are worth mentioning!_
