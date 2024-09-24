@@ -1,10 +1,11 @@
 
 ## Introduction
 
-![100_0324](https://github.com/user-attachments/assets/844a093e-a8df-4f8c-8f10-5390f4efe30a)
+![100_0324](https://github.com/user-attachments/assets/c9a0a54d-9b3c-4997-86ce-52f72c1a42f0)
 
 
-Hi there! I'm Damla and this is my personal wiki page for CMPE451 course. I'm a sen'or computer engineer student in Bogazici University   . I'm interested in artificial intelligence and computer networks. My biggest goal is to pursue a career that will allow me to combine my personal interests with my professional skills. I believe that communication and collaboration is essential for a successful project development, and I am confident that we will achieve this with my team.
+
+Hi there! I'm Damla and this is my personal wiki page for CMPE451 course. I'm a senior computer engineering student at Bogazici University. I'm interested in artificial intelligence and computer networks. My biggest goal is to pursue a career that will allow me to combine my personal interests with my professional skills. I believe that communication and collaboration are essential for successful project development, and I am confident that we will achieve this with my team.
 
 ## Skills
 * Python
