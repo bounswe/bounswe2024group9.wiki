@@ -29,6 +29,12 @@
 
 </details>
 
+<details>
+<summary><strong> 📆 Planning</strong></summary> 
+
+- [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
+</details>
+
 
 <details>
 <summary><strong>📓 Meeting Notes</strong></summary>
