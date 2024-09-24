@@ -1,7 +1,8 @@
 
 ## Introduction
 
-![IMG_0840](https://github.com/bounswe/bounswe2024group9/assets/110239708/04974b74-7e0b-4462-8d6b-04a472769c7f)
+![100_0324](https://github.com/user-attachments/assets/844a093e-a8df-4f8c-8f10-5390f4efe30a)
+
 
 Hi there! I'm Damla and this is my personal wiki page for CMPE451 course. I'm a sen'or computer engineer student in Bogazici University   . I'm interested in artificial intelligence and computer networks. My biggest goal is to pursue a career that will allow me to combine my personal interests with my professional skills. I believe that communication and collaboration is essential for a successful project development, and I am confident that we will achieve this with my team.
 
