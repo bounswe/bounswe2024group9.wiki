@@ -25,6 +25,8 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 * LinkedIn: [Kristina Trajkovski](https://www.linkedin.com/in/kristina-trajkovski)
 
 ## Weekly Progress
+<details>
+<summary><strong>ARCHIVED - Weekly Progress CMPE352</strong></summary>
 
 <details>
 <summary><strong>Week 1</strong></summary>
@@ -159,9 +161,9 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 | Work on database API documentation with Mustafa | 1 hr | 1 hr | documentation |[#179](https://github.com/bounswe/bounswe2024group9/issues/179)
 
 </details>
-
 Important files:
 [response_1715811903511.json](https://github.com/bounswe/bounswe2024group9/files/15327275/response_1715811903511.json)
 [response_1715812903203.json](https://github.com/bounswe/bounswe2024group9/files/15327297/response_1715812903203.json)
+</details>
 
 ***
