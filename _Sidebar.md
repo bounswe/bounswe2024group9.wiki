@@ -42,6 +42,8 @@
 
 <details>
 <summary><strong>📓 Lap Reports</strong></summary>
+
+- [Lab Report 1](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Report-1-%E2%80%90-24.09.2024)
 </details>
 
 <details> <summary><strong>CMPE 352</strong></summary>
