@@ -38,6 +38,8 @@
 
 <details>
 <summary><strong>📓 Meeting Notes</strong></summary>
+
+- [Lab Meeting Notes #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Meeting-Notes-%231)
 </details>
 
 <details>
