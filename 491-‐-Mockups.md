@@ -1,3 +1,3 @@
 # Code Execution
-![image](https://github.com/user-attachments/assets/a0db50cc-8a78-405c-9122-bfc4a4ad4004)
+![image](https://github.com/user-attachments/assets/040d75a5-0bc1-4422-a17c-11b7b07383be)
 > _by Serhan_
