@@ -1,7 +1,7 @@
 
 ***
 ```
-Date: 24.09.2024
+Date: 01.10.2024
 Report Taker: Halil Karabacak
 ```
 
