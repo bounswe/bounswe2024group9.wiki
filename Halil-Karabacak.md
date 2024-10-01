@@ -16,6 +16,8 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 
 ## Weekly Efforts
 
+<details>
+<summary><strong>CMPE 352</strong></summary>
 
 <details>
 <summary><strong>Week 14</strong></summary>
@@ -135,4 +137,4 @@ Welcome to my personal wiki web page for CMPE352. My name is Halil Karabacak. I 
 | Discover interesting repositories | 30 mins | 45 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
 | Attend extra meeting | 20 mins | 20 mins |Communication | None |
 </details>
-
+</details>
