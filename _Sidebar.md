@@ -53,7 +53,8 @@
 <details>
 <summary><strong>📓 Lab Reports</strong></summary>
 
-- [Lab Report 1](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Report-1-%E2%80%90-24.09.2024)
+- [Lab Report #1](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Report-1-%E2%80%90-24.09.2024)
+- [Lab Report #2](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Report-%232-%E2%80%90-01.10.2024)
 </details>
 
 <details> <summary><strong>CMPE 352</strong></summary>
