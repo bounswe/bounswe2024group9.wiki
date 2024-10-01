@@ -11,15 +11,13 @@ Note Taker:
 ## Attendees
 - [ ] Mehmet Emin İpekdal
 - [ ] Mustafa Atak
-- [ ] Ahmet Burak Çiçek
 - [ ] Eray Eroğlu
 - [ ] Huriye Ceylin Gebeş
 - [ ] Halil Karabacak
-- [ ] Muhammet Berkay Keskin
-- [ ] Özgür Özerdem
-- [ ] Yiğit Kağan Poyrazoğlu
-- [ ] Taha Topaloğlu
 - [ ] Kristina Trajkovski
+- [ ] Serhan Çakmak
+- [ ] Damla Kayıkçı
+- [ ] Fatih Akgöz
 
 ## Agenda
 1. Discuss and state what to discuss in meeting.
