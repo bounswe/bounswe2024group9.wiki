@@ -9,4 +9,4 @@
 | -------- | ------------ |
 | Github | Task management via issues and project documentation |
 | Discord | Discussions about tasks, useful material exchange and online meetings |
-| Whatsapp | Urgent communication and brainstoming |
+| Whatsapp | Urgent communication and brainstorming |
