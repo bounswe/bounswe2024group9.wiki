@@ -46,7 +46,9 @@
 <summary><strong>📓 Meeting Notes</strong></summary>
 
 - [Lab Meeting Notes #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Meeting-Notes-%231)
+- [Meeting Notes #1 - 26.09.2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231-%E2%80%90-26.09.2024)
 </details>
+
 
 <details>
 <summary><strong>📓 Lab Reports</strong></summary>
