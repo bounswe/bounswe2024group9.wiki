@@ -30,6 +30,12 @@
 </details>
 
 <details>
+<summary><strong>📍 Project</strong></summary>
+
+- [🖼 Mockups](https://github.com/bounswe/bounswe2024group9/wiki/491-%E2%80%90-Mockups)
+
+</details>
+<details>
 <summary><strong> 📆 Planning</strong></summary> 
 
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
