@@ -43,7 +43,7 @@ Note Taker: Ceylin Gebeş
 | -------- | ------------ | ---------------- | ---------------- |-----------------|
 |Create log in / log out / sign up / profile creation / profile deletion requirements, class diagrams, use case diagrams, sequence diagrams, mockups | Emin, Fatih | 05/10/2024, 20:00 | NA | Mutti, Eray |
 |Create forum / feed / question creation requirements, class diagrams, use case diagrams, sequence diagrams, mockups | Ceylin, Halil | 05/10/2024, 20:00 | NA | Emin, Fatih |
-|Create code execution / question details / comment / try out code snippet requirements, class diagrams, use case diagrams, sequence diagrams, mockups | Kristina, Damla, Serhan | 05/10/2024, 20:00 | NA | Ceylin, Halil |
+|Create code execution / commenting details / try out code snippet requirements, class diagrams, use case diagrams, sequence diagrams, mockups | Kristina, Damla, Serhan | 05/10/2024, 20:00 | NA | Ceylin, Halil |
 |Create browsing (wikidata) / question search / search results requirements, class diagrams, use case diagrams, sequence diagrams, mockups |  Mutti, Eray  | 05/10/2024, 20:00 | NA | Kristina, Damla, Serhan |
 |Create non-functional requirements | Serhan | 05/10/2024, 20:00 | NA | Emin |
 
