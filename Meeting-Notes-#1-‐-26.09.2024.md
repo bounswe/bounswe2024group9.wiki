@@ -41,7 +41,9 @@ Note Taker: Ceylin Gebeş
 
 | **Item** | **Responsible Person** | **Due Date** | **Relevant Issue** | **Reviewer(s)** |
 | -------- | ------------ | ---------------- | ---------------- |-----------------|
-|Example task for everyone. |Everyone |18/02/2024, 23:59|[#11](https://github.com/bounswe/bounswe2024group9/issues/11)| Ceylin |
+|Create log in / log out / sign up / profile creation / profile deletion requirements, class diagrams, use case diagrams, sequence diagrams, mockups | Emin, Fatih | 05/10/2024, 20:00 | NA | Mutti, Eray |
+|Create forum / feed requirements, class diagrams, use case diagrams, sequence diagrams, mockups | Ceylin, Halil | 05/10/2024, 20:00 | NA | Emin, Fatih |
+|Create code execution / question details / comment / try out code snippet requirements, class diagrams, use case diagrams, sequence diagrams, mockups | Kristina, Damla, Serhan | 05/10/2024, 20:00 | NA | Ceylin, Halil |
+|Create browsing (wikidata) / question search / search results requirements, class diagrams, use case diagrams, sequence diagrams, mockups |  Mutti, Eray  | 05/10/2024, 20:00 | NA | Kristina, Damla, Serhan |
+|Create non-functional requirements | Serhan | 05/10/2024, 20:00 | NA | Emin |
 
-## Conclusions
-Can be included if needed.
