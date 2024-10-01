@@ -1,17 +1,18 @@
+```
 Date: 24.09.2024
-Report Taker: Eray Eroglu
-
+Report Taker: Halil Karabacak
+```
 
 ## Attendees
--⁠ ⁠[x] Mehmet Emin İpekdal
--⁠ [x] Mustafa Atak
--⁠ [X] Eray Eroğlu
-- ⁠[X] Huriye Ceylin Gebeş
-- ⁠[X] Halil Karabacak
-- ⁠[X] Kristina Trajkovski
--⁠ ⁠[X] Serhan Çakmak
-- ⁠[X] Damla Kayıkçı
--⁠ ⁠[ ] Fatih Akgöz
+- [x] Mehmet Emin İpekdal
+- [x] Mustafa Atak
+- [X] Eray Eroğlu
+- [X] Huriye Ceylin Gebeş
+- [X] Halil Karabacak
+- [X] Kristina Trajkovski
+- [X] Serhan Çakmak
+- [X] Damla Kayıkçı
+- [ ] Fatih Akgöz
 
 
 ## Works Done
