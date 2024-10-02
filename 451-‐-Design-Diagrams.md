@@ -1,0 +1,76 @@
+# Class Diagram
+### 1.1
+```mermaid
+classDiagram
+    class User {
+        -user_id: int
+        -username: string
+        -password: string
+        -Posts: Post[]
+
+        +view_post_details(int post_id):Post post
+        +comment(int post_id):Post post
+        +run_snippet(string code): string output
+    }
+    
+    class Post {
+        -post_id: int
+        -post_details: string
+        -post_title: string
+        -post_code_snippet: string
+        -labels: string[]
+        -comments: Comment[]
+        + run_snippet(string code): string output
+        +add_coment(int comment_id)
+        
+    }
+    
+    class CodeExecutionApi {
+        +run_snippet(string code):string output
+    }
+    
+    class Comment {
+        -comment_id: int
+        -post_id: int
+        -user_id: int
+        -text: string
+        -code_snippet: string
+    }
+    
+    User --> Post : views post/comments
+    Post --> CodeExecutionApi : runs snippet
+    Post --> Comment : contains comment
+```
+
+# Use Case Diagrams
+
+### 2.1 Post Details & Code Execution
+_by Kristina_
+
+```mermaid
+  flowchart 
+  User --> ViewPost;
+  ViewPost-->ExecuteCodeSnippet;
+  ViewPost-->Comment;
+  Comment-. includes .-> AddCommentDescription;
+  Comment-. extends .-> AddCodeSnippet;
+  ViewPost-->Upvote/Downvote
+  
+ ```
+ 
+ # Sequence Diagrams
+ 
+ ### 3.1 Code Execution 
+ _by Kristina_
+ 
+ ```mermaid
+sequenceDiagram
+    participant User
+    participant PostDetailsPage
+    participant CodeExecutionApi
+    
+    User->>PostDetailsPage: run_code_snippet();
+    PostDetailsPage->>CodeExecutionApi: run_snippet(string code);
+    CodeExecutionApi-->>PostDetailsPage: string code_output;
+    PostDetailsPage-->>User:display_output();
+```
