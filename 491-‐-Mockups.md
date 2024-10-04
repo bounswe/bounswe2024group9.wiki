@@ -3,7 +3,7 @@
 ## Web
 > _by Serhan_
 
-![image](https://github.com/user-attachments/assets/040d75a5-0bc1-4422-a17c-11b7b07383be)
+![image](https://github.com/user-attachments/assets/2c3e2e2e-a2d2-4dbf-b031-a0caedf64e42)
 
 ## Mobile
 > _by Kristina_
