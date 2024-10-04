@@ -57,7 +57,17 @@ _by Kristina_
   ViewPost-->Upvote/Downvote
   
  ```
- 
+
+### 2.2 Post Creation
+_by Damla_
+ ```mermaid
+     flowchart 
+  User --> CreatePostTemplate;
+  CreatePostTemplate-->AddTitle;
+  CreatePostTemplate-->AddBody;
+  CreatePostTemplate-->SpecifyLanguage;
+  AddBody-->AddCodeSnippet
+  ```
  # Sequence Diagrams
  
  ### 3.1 Code Execution 
