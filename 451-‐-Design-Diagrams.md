@@ -62,10 +62,11 @@ _by Kristina_
 _by Damla_
  ```mermaid
      flowchart 
-  User --> CreatePostTemplate;
-  CreatePostTemplate-->AddTitle;
-  CreatePostTemplate-->AddBody;
-  CreatePostTemplate-->SpecifyLanguage;
+  User --> CreatePost;
+  CreatePost-. includes .->AddTitle;
+  CreatePost-. includes .->AddBody;
+  CreatePost-. includes .->SpecifyLanguage;
+  CreatePost-->Comment
   AddBody-->AddCodeSnippet
   ```
  # Sequence Diagrams
