@@ -74,3 +74,15 @@ sequenceDiagram
     CodeExecutionApi-->>PostDetailsPage: string code_output;
     PostDetailsPage-->>User:display_output();
 ```
+
+### 3.2 Commenting
+_by Damla_
+
+```
+sequenceDiagram
+   participant User
+   participant PostDetailsPage
+   
+   User->>PostDetailsPage: makeComment();
+   PostDetailsPage-->>User:displayComment();
+```
