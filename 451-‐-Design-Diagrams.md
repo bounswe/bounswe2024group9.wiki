@@ -82,17 +82,20 @@ _by Damla_
 sequenceDiagram
    participant User
    participant PostDetailsPage
-   participant CommentDetails
-   
-   User->>PostDetailsPage: makeComment();
-   PostDetailsPage->>CommentDetails: saveComment();
+   participant CommentDatabase
+
+   User->>PostDetailsPage: writeComment();
+   PostDetailsPage->>CommentDatabase: storeComment();
+   CommentDatabase-->>PostDetailsPage: commentStored();
    PostDetailsPage-->>User: displayComment();
    
    User->>PostDetailsPage: editComment();
-   PostDetailsPage->>CommentDetails: updateComment();
+   PostDetailsPage->>CommentDatabase: updateCommentInDB();
+   CommentDatabase-->>PostDetailsPage: commentUpdated();
    PostDetailsPage-->>User: displayUpdatedComment();
    
    User->>PostDetailsPage: deleteComment();
-   PostDetailsPage->>CommentDetails: removeComment();
-   PostDetailsPage-->>User: confirmDeletion();
+   PostDetailsPage->>CommentDatabase: deleteCommentFromDB();
+   CommentDatabase-->>PostDetailsPage: commentDeleted();
+   PostDetailsPage-->>User: confirmCommentDeletion();
 ```
