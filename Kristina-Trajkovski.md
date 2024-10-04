@@ -26,6 +26,15 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 ## Weekly Progress
 <details>
+<summary><strong>Weeks 1 and 2</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Write the requirements, create mockups, and design diagrams for forum details and code execution page| 4 hrs | 4hr | design, requirements | [#202](https://github.com/bounswe/bounswe2024group9/issues/202)|
+|Create a long term plan with Halil | 2hrs| 1hr| planning | [#205](https://github.com/bounswe/bounswe2024group9/issues/205)|
+
+</details>
+<details>
 <summary><strong>ARCHIVED - Weekly Progress CMPE352</strong></summary>
 
 <details>
