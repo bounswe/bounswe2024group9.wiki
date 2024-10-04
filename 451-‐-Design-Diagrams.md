@@ -78,7 +78,7 @@ sequenceDiagram
 ### 3.2 Commenting
 _by Damla_
 
-```
+```mermaid
 sequenceDiagram
    participant User
    participant PostDetailsPage
