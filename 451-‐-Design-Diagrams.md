@@ -82,7 +82,17 @@ _by Damla_
 sequenceDiagram
    participant User
    participant PostDetailsPage
+   participant CommentDetails
    
    User->>PostDetailsPage: makeComment();
-   PostDetailsPage-->>User:displayComment();
+   PostDetailsPage->>CommentDetails: saveComment();
+   PostDetailsPage-->>User: displayComment();
+   
+   User->>PostDetailsPage: editComment();
+   PostDetailsPage->>CommentDetails: updateComment();
+   PostDetailsPage-->>User: displayUpdatedComment();
+   
+   User->>PostDetailsPage: deleteComment();
+   PostDetailsPage->>CommentDetails: removeComment();
+   PostDetailsPage-->>User: confirmDeletion();
 ```
