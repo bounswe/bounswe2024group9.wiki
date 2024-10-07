@@ -94,7 +94,7 @@ _by Damla_
   ```
 
 ### 2.3 Browsing Programming Languages
-_by Mutti_
+_by Eray_
 
 ```mermaid
 flowchart
