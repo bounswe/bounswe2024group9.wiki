@@ -37,7 +37,30 @@ classDiagram
         -code_snippet: string
     }
     
+    class SearchQuery {
+        +queryText: string
+        +filters: FilterOptions
+        +executeSearch(): SearchResult[]
+    }
+
+    class FilterOptions {
+        +dateRange: DateRange
+        +languages: string[]
+        +tags: string[]
+        +applyFilters()
+    }
+
+    class ProgrammingLanguage {
+        +FILL HERE: string
+
+    }
+
+
     User --> Post : views post/comments
+    User --> SearchQuery : initiates
+    SearchQuery --> Post : returns
+    SearchQuery --> ProgrammingLanguage : returns
+    ProgrammingLanguage --> ProgrammingLanguage : related to
     Post --> CodeExecutionApi : runs snippet
     Post --> Comment : contains comment
 ```
@@ -69,6 +92,21 @@ _by Damla_
   CreatePost-->Comment
   AddBody-->AddCodeSnippet
   ```
+
+### **2.3 Browsing Programming Languages**
+_by Mutti_\
+
+```mermaid
+flowchart
+
+    User --> BrowseLanguages;
+    BrowseLanguages -. "include" .-> FilterLanguages;
+    BrowseLanguages -. "include" .-> SearchLanguages;
+    BrowseLanguages -. "include" .-> ViewRelatedLanguages;
+    BrowseLanguages --> viewPost;
+    
+```
+
  # Sequence Diagrams
  
  ### 3.1 Code Execution 
