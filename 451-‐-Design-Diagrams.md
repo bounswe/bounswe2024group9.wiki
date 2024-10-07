@@ -93,8 +93,8 @@ _by Damla_
   AddBody-->AddCodeSnippet
   ```
 
-### **2.3 Browsing Programming Languages**
-_by Mutti_\
+### 2.3 Browsing Programming Languages
+_by Mutti_
 
 ```mermaid
 flowchart
@@ -147,4 +147,27 @@ sequenceDiagram
    PostDetailsPage->>CommentDatabase: deleteCommentFromDB();
    CommentDatabase-->>PostDetailsPage: commentDeleted();
    PostDetailsPage-->>User: confirmCommentDeletion();
+```
+
+#### 3.3 Browsing Programming Languages
+_by Mutti_
+
+```mermaid
+sequenceDiagram
+    participant User
+    participant Browser
+    participant LanguageController
+    participant WikidataAPI
+
+    User->>Browser: Apply Filters/Search
+    Browser->>LanguageController: getFilteredLanguages(filters)
+    LanguageController->>WikidataAPI: queryLanguages(filters)
+    WikidataAPI-->>LanguageController: filteredLanguages
+    LanguageController-->>Browser: displayLanguages(filteredLanguages)
+
+    User->>Browser: Select Language for Details
+    Browser->>LanguageController: getLanguageDetails(languageId)
+    LanguageController->>WikidataAPI: fetchLanguageDetails(languageId)
+    WikidataAPI-->>LanguageController: languageDetails
+    LanguageController-->>Browser: displayLanguageDetails(languageDetails)
 ```
