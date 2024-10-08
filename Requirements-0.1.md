@@ -33,15 +33,14 @@
 - 1.1.3.4 Forum pages shall include a brief description of each topic, sourced from a knowledge base like WikiData.
 
 #### 1.1.4 Commenting Requirements
-- 1.1.4.1 Users shall be able to comment on any post.
-- 1.1.4.2 Users shall be able to edit or delete their own comments.
-- 1.1.4.3 Users shall be able to comment on other comments to facilitate nested discussions.
-- 1.1.4.4 Deleted comments shall display only the commenter's username and indicate that the comment was deleted, while keeping the child comments visible.
-- 1.1.4.5 Users shall be able to attach code snippets in comments.
-- 1.1.4.6 Users shall be able to execute code snippets attached in comments and view results.
-- 1.1.4.7 Users shall be able to modify a copy of the original code snippet and re-execute it.
-- 1.1.4.8 Users shall be able to share modified code snippets as part of their comments.
-- 1.1.4.9 Comments on posts shall be sorted based on the number of upvotes received.
+- 1.1.4.1 Users shall be able to comment on any post. -> karaketer sayısı sınırla
+- 1.1.4.2 Users should be able to edit their own comments. ->  edit olmayabilir
+- 1.1.4.3 Users shall be able to comment on other comments to facilitate nested discussions. -> 
+- 1.1.4.4 Deleted comments shall display only the commenter's username and indicate that the comment was deleted, while keeping the child comments visible. -> user shall kalıbını ekle
+- 1.1.4.5 Users shall be able to execute code snippets attached to comments and view results.
+- 1.1.4.6 Users shall be able to share modified code snippets as part of their comments.
+- 1.1.4.7 Comments on posts shall be sorted based on the number of upvotes received.
+- 1.1.4.8 Users shall be able to delete their own comments.
 
 #### 1.1.5 Code Snippet Requirements
 - 1.1.5.1 Users shall be notified if their code execution exceeds defined time or resource limits.
