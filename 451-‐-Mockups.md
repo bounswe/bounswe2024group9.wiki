@@ -23,15 +23,15 @@
 By Mutti and Eray
 
 ### Info
+<img width="357" alt="screen3" src="https://github.com/user-attachments/assets/8ef8caf9-6be0-41e8-b9e2-13cb9305fa94">
 
-![Screenshot from 2024-10-08 16-36-40](https://github.com/user-attachments/assets/b1c6e282-eae9-4174-a368-93e16143e5cb)
 
 ### Forum
+<img width="373" alt="screen2" src="https://github.com/user-attachments/assets/2e193531-fcea-4c2c-a7fc-ac4da31ba23f">
 
-![Screenshot from 2024-10-08 16-36-29](https://github.com/user-attachments/assets/139b49c6-fe53-4b44-ba52-dd1346cc9acd)
 
 ### Browsing
 
-![Screenshot from 2024-10-08 16-36-12](https://github.com/user-attachments/assets/7ba74add-bf82-4897-8be6-9c1c30f6bea9)
+<img width="473" alt="screen1" src="https://github.com/user-attachments/assets/ce808ecb-8143-40a2-b1e7-8eec28b36793">
 
 
