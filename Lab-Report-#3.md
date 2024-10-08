@@ -22,6 +22,7 @@ Report Taker: Kristina Trajkovski
 - We shall begin with the implementation as soon as possible. For simplicity, we should start with known techniques - log in / sign up simple UI design, Wikidata queries and API preparation, database preparation
 - We need to finish the review of the long-term plan (Project Libre)
 - We need to create a RAM
+- Damla noticed that many of us unintentionally forget to add a commit message to modified Wiki pages.
 
 ## Work Done 
 - [Mockups](https://github.com/bounswe/bounswe2024group9/wiki/491-%E2%80%90-Mockups)
@@ -35,4 +36,5 @@ Report Taker: Kristina Trajkovski
 - Database preparation - Mustafa
 - Wikidata queries preparation - Kristina, Damla
 - Implementation start - Mobile (Halil, Kristina), Web (Emin, Mustafa, Eray, Ceylin, Serhan, Damla)
+- From now on, add a tag to the beginning of a commit (INIT, UPDATE, ADD, DELETE, etc) followed by a short description
 
