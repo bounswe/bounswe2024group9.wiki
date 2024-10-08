@@ -25,7 +25,7 @@ Report Taker: Kristina Trajkovski
 
 ## Work Done 
 - [Mockups](https://github.com/bounswe/bounswe2024group9/wiki/491-%E2%80%90-Mockups)
-- [Requirements](https://github.com/bounswe/bounswe2024group9/wiki/Requirements-0.1)
+- [Requirements](https://github.com/bounswe/bounswe2024group9/wiki/451-%E2%80%90-Requirements)
 - Scenarios
 
 
