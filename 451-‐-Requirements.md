@@ -90,16 +90,6 @@
 - **1.2.2.1** The system shall provide a search functionality for users to search questions in the forum using keywords.
 - **1.2.2.2** The system shall include filtering options in the search functionality, such as date interval, programming language, labels, or user.
 - **1.2.2.3** The system shall display search results matching the search criteria, including question title, brief excerpt, date, and number of answers.
-- **1.2.2.4** The system shall allow users to sort search results by relevance, date posted, or number of responses.
-- **1.2.2.5** The system should provide suggestions for similar questions when users are viewing a question.
-- **1.2.2.6** The system should allow users to save or bookmark search queries for future use.
-- **1.2.2.7** The system should implement a function to search within specific forums or categories.
-- **1.2.2.8** The system should allow users to search for code snippets within questions and answers.
-- **1.2.2.9** The system should provide notifications for new questions matching saved search criteria.
-- **1.2.2.10** The system shall prevent duplicate questions by suggesting existing similar questions to users before posting.
-- **1.2.2.11** The system should support advanced search operators (e.g., AND, OR, NOT) in user queries.
-- **1.2.2.12** The system should highlight search terms in the search results for user clarity.
-- **1.2.2.13** The system shall implement rate limiting on search queries to prevent abuse and maintain performance.
 
 ## 2. Non-functional Requirements
 
