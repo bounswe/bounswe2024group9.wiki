@@ -23,7 +23,7 @@ Report Taker: Kristina Trajkovski
 - We need to finish the review of the long-term plan (Project Libre)
 - We need to create a RAM
 - Damla noticed that many of us unintentionally forget to add a commit message to modified Wiki pages.
-- We went over the long-term plan created in Project Libre
+- We went over the long-term plan created in Project Libre - [Download transcript](https://github.com/user-attachments/files/17269124/451.Group.9.pdf)
 
 ## Work Done 
 - [Mockups](https://github.com/bounswe/bounswe2024group9/wiki/451-%E2%80%90-Mockups)
