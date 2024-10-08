@@ -30,7 +30,6 @@
 - **1.1.3.3** Users shall be able to apply filters and sorting options on forum pages:
   - **1.1.3.3.1** Filters: Labels, programming language, post status (answered/unanswered)
   - **1.1.3.3.2** Sorting: Recent activity, popularity, creation time
-- **1.1.3.4** Forum pages shall include a brief description of each topic, sourced from a knowledge base like WikiData.
 
 #### 1.1.4 Commenting Requirements
 - **1.1.4.1** Users shall be able to comment on any post. (Define character limit)
