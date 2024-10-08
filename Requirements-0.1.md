@@ -43,9 +43,8 @@
 - 1.1.4.8 Users shall be able to delete their own comments.
 
 #### 1.1.5 Code Snippet Requirements
-- 1.1.5.1 Users shall be notified if their code execution exceeds defined time or resource limits.
-- 1.1.5.2 Users shall be able to save code snippets as drafts before posting.
-- 1.1.5.3 Code snippets shall be executed in a secure, isolated environment to prevent malicious activities.
+- 1.1.5.1 Users shall be notified if their code execution exceeds defined time or resource limits. -> define limits and resource 
+- 1.1.5.2 Code snippets shall be executed in a secure, isolated environment to prevent malicious activities. -> 
 
 ---
 
