@@ -102,3 +102,31 @@
 - **1.2.2.11** The system should support advanced search operators (e.g., AND, OR, NOT) in user queries.
 - **1.2.2.12** The system should highlight search terms in the search results for user clarity.
 - **1.2.2.13** The system shall implement rate limiting on search queries to prevent abuse and maintain performance.
+
+## 2. Non-functional Requirements
+
+### 2.1 **Security**
+* 2.1.1  The system shall restrict the visibility of user's data (email etc.).
+* 2.1.2 Strong encryption mechanisms shall be implemented to ensure that no third parties shall be able to access any sensitive data such as passwords.
+* 2.1.3 The system should provide a password recovery mechanism sending a recovery link to the user's email
+* 2.1.4 The system shall provide tips to users to ensure that they create strong passwords.
+* 2.1.5 Strict controls should be implemented to restrict the access to sensitive data like email and phone numbers.These data shall only be accessed when it is necessary,like password recovery.
+* 2.1.6 The system should use HTTPS over HTTP protocol to provide more security.
+* 2.1.7 The system shall comply with the [Turkish Personal Data Protection Law (KVKK)](https://www.ktb.gov.tr/TR-323839/kvkk-aydinlatma-metni.html).
+### 2.2 **Response**
+* 2.2.1 A request by the user to the server such as searching for a label, question, etc. should be responded in less than 3 seconds. 
+* 2.2.2 The system should not allow more than two requests at a time by a single user.
+### 2.3 **Availability**
+* 2.3.1 The application shall be available on both a website and a native mobile application on Android platforms.
+* 2.3.2 The application should support English and Turkish characters.
+### 2.4 **Reliability**
+* 2.4.1 Application should always run on the server.
+### 2.5 **Structure**
+##### 2.5.1 **Forum Question**
+* 2.5.1.1 The system shall be able to accommodate text and code execution boxes within question descriptions and comments.
+* 2.5.1.2 Forum questions should be able to be linked/grouped together according to labels.
+#### 2.5.2 **Profile**
+* 2.5.2.1 User profile should contain the authored questions.
+* 2.5.2.2 User profile should contain the answered/commented questions.
+* 2.5.2.3 User profile should have a unique email linked to it on the whole platform
+
