@@ -110,7 +110,7 @@
 * 2.1.2 Strong encryption mechanisms shall be implemented to ensure that no third parties shall be able to access any sensitive data such as passwords.
 * 2.1.3 The system should provide a password recovery mechanism sending a recovery link to the user's email
 * 2.1.4 The system shall provide tips to users to ensure that they create strong passwords.
-* 2.1.5 Strict controls should be implemented to restrict the access to sensitive data like email and phone numbers.These data shall only be accessed when it is necessary,like password recovery.
+* 2.1.5 Strict controls should be implemented to restrict the access to sensitive data like email.These data shall only be accessed when it is necessary,like password recovery.
 * 2.1.6 The system should use HTTPS over HTTP protocol to provide more security.
 * 2.1.7 The system shall comply with the [Turkish Personal Data Protection Law (KVKK)](https://www.ktb.gov.tr/TR-323839/kvkk-aydinlatma-metni.html).
 ### 2.2 **Response**
