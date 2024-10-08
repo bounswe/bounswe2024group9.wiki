@@ -32,6 +32,7 @@
 <details>
 <summary><strong>📍 Project</strong></summary>
 
+- [✔ Requirements](https://github.com/bounswe/bounswe2024group9/wiki/451-%E2%80%90-Requirements)
 - [🖼 Mockups](https://github.com/bounswe/bounswe2024group9/wiki/451-%E2%80%90-Mockups)
 - [🎨 Design Diagrams](https://github.com/bounswe/bounswe2024group9/wiki/451-%E2%80%90-Design-Diagrams)
 
