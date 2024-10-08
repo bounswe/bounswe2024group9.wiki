@@ -33,7 +33,7 @@
 - 1.1.3.4 Forum pages shall include a brief description of each topic, sourced from a knowledge base like WikiData.
 
 #### 1.1.4 Commenting Requirements
-- 1.1.4.1 Users shall be able to comment on any post. -> karaketer sayısı sınırla
+- 1.1.4.1 Users shall be able to comment on any post. -> karaketer sayısı tanımla
 - 1.1.4.2 Users should be able to edit their own comments. ->  edit olmayabilir
 - 1.1.4.3 Users shall be able to comment on other comments to facilitate nested discussions. -> 
 - 1.1.4.4 Deleted comments shall display only the commenter's username and indicate that the comment was deleted, while keeping the child comments visible. -> user shall kalıbını ekle
