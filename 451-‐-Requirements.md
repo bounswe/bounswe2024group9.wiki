@@ -21,6 +21,7 @@
   - **1.1.2.2.1** Post status (answered or unanswered)
   - **1.1.2.2.2** Programming language
   - **1.1.2.2.3** Predefined labels
+- **1.1.2.2.3** Date interval
 - **1.1.2.3** Users shall be able to sort posts in the feed by creation time or popularity.
 - **1.1.2.4** Users shall be able to upvote and downvote posts directly from the feed.
 
@@ -49,15 +50,13 @@
 - **1.1.6.1** Users shall be able to browse a catalog of programming languages sourced from Wikidata.
 - **1.1.6.2** Users shall be able to view detailed information about the language's origin.
 - **1.1.6.3** Users should be able to filter programming languages based on attributes such as syntactic similarity or domain of use. -> yeri burası mı 
-- **1.1.6.4** Users shall be able to search for programming languages by name or attributes.
-- **1.1.6.5** Users should be able to see related programming languages, such as predecessors, successors, or those with similar features.
-- **1.1.6.6** Users should be able to compare multiple programming languages side by side and see their strengths and weaknesses.
-- **1.1.6.7** Users should be able to bookmark or save programming languages for future reference.
-- **1.1.6.8** Users should be able to report incorrect or outdated information.
+- **1.1.6.4** Users shall be able to search for programming languages by name or attributes. -> attributes glossary ekle 
+- **1.1.6.5** Users should be able to see related programming languages, such as predecessors, successors, or those with similar features. -> wikidatada var mı kontrol edilecek
+- **1.1.6.6** Users should be able to compare multiple programming languages side by side and see their strengths and weaknesses. -> wikidatada var mı kontrol edilecek
 - **1.1.6.9** Users should be able to access code examples or snippets associated with programming languages.
 
 #### 1.1.7 Question Search
-- **1.1.7.1** Users shall be able to search for questions within the forum using keywords. Those keywords may be assigned by admins.
+- **1.1.7.1** Users shall be able to search for questions within the forum using labels. Those labels are predefined by admins.
 - **1.1.7.2** Users should be able to filter search results by date range, programming language, tags, or user.
 - **1.1.7.3** Users should be able to sort search results by relevance, date posted, or number of responses.
 - **1.1.7.4** Users should be able to receive suggestions for similar questions when viewing a question.
@@ -89,7 +88,7 @@
 
 #### 1.2.2 Question Search Functionality
 - **1.2.2.1** The system shall provide a search functionality for users to search questions in the forum using keywords.
-- **1.2.2.2** The system shall include filtering options in the search functionality, such as date range, programming language, tags, or user.
+- **1.2.2.2** The system shall include filtering options in the search functionality, such as date interval, programming language, labels, or user.
 - **1.2.2.3** The system shall display search results matching the search criteria, including question title, brief excerpt, date, and number of answers.
 - **1.2.2.4** The system shall allow users to sort search results by relevance, date posted, or number of responses.
 - **1.2.2.5** The system should provide suggestions for similar questions when users are viewing a question.
