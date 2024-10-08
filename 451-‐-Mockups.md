@@ -22,15 +22,15 @@
 # Search Results 
 By Mutti and Eray
 
-## Info
+### Info
 
 ![Screenshot from 2024-10-08 16-36-40](https://github.com/user-attachments/assets/b1c6e282-eae9-4174-a368-93e16143e5cb)
 
-## Forum
+### Forum
 
 ![Screenshot from 2024-10-08 16-36-29](https://github.com/user-attachments/assets/139b49c6-fe53-4b44-ba52-dd1346cc9acd)
 
-## Browsing
+### Browsing
 
 ![Screenshot from 2024-10-08 16-36-12](https://github.com/user-attachments/assets/7ba74add-bf82-4897-8be6-9c1c30f6bea9)
 
