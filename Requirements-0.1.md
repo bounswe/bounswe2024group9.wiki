@@ -51,27 +51,5 @@
 ---
 
 ## 2. Non-Functional Requirements
-
-### 2.1 Performance Requirements
-- 2.1.1 The platform shall load the feed and forum pages within 3 seconds under normal load conditions.
-- 2.1.2 Code snippets shall be executed within 2 seconds, with feedback displayed immediately to the user.
-- 2.1.3 The platform shall handle up to 10,000 concurrent users without performance degradation.
-
-### 2.2 Usability Requirements
-- 2.2.1 The platform shall provide an intuitive interface for creating posts, navigating forums, and managing comments.
-- 2.2.2 Users shall receive instant feedback when performing actions such as upvoting, downvoting, or executing code.
-
-### 2.3 Scalability Requirements
-- 2.3.1 The platform architecture shall support horizontal scaling to accommodate growing user numbers.
-- 2.3.2 The platform shall support additional topics and programming languages without requiring extensive rework.
-
-### 2.4 Security Requirements
-- 2.4.1 User data, including code snippets and comments, shall be stored securely and protected from unauthorized access.
-- 2.4.2 Code snippets shall be executed in a sandboxed environment to prevent malicious actions or unauthorized access.
-
-### 2.5 Compatibility Requirements
-- 2.5.1 The platform shall support modern web browsers (e.g., Chrome, Firefox, Safari).
-- 2.5.2 The platform shall be compatible with desktop, mobile, and tablet devices, with responsive design elements.
-
 ---
 
