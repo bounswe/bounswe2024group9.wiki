@@ -22,5 +22,14 @@ Hi there! I'm Serhan
 * E-mail: [serhan.cakmak@std.bogazici.edu.tr](mailto:serhan.cakmak@std.bogazici.edu.tr)
 * LinkedIn: [Serhan Çakmak](https://www.linkedin.com/in/serhan-%C3%A7akmak-934890219/)
 
-## Weekly Efforts
+## Weekly Progress
+<details>
+<summary><strong>Weeks 1 and 2</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Write the requirements, create mockups, and design diagrams for forum details and code execution page| 5 hrs | 6hr | design, requirements | [#203](https://github.com/bounswe/bounswe2024group9/issues/203)|
+|Read Judge0 API documentation| 3hrs| 1.5hr| reading | |
+
+</details>
 
