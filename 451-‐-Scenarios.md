@@ -7,7 +7,7 @@ Ali was admitted to the computer engineering department of Boğaziçi University
 
 [MOCKUPS WILL BE ADDED ACCORDING TO THE PROGRESS OF OTHER TEAM MEMBERS]
 
-# 2. Helpful
+# 2. Helpful Halil
 
 _by Damla_
 
