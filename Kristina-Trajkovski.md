@@ -35,6 +35,16 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 
 </details>
 <details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Write a scenario for the project with Serhan | 20 minutes| 20 minutes | design, requirements | [#202 - continue](https://github.com/bounswe/bounswe2024group9/issues/202)|
+|Create a django skeleton and test it with a simple query| 1hr| 1hr| back end, Wiki| [PR #210](https://github.com/bounswe/bounswe2024group9/pull/210)|
+|Look into Wikidata queries with Damla| 4 hrs | N\A| back end, Wiki | [#211](https://github.com/bounswe/bounswe2024group9/issues/211)|
+
+</details>
+<details>
 <summary><strong>ARCHIVED - Weekly Progress CMPE352</strong></summary>
 
 <details>
