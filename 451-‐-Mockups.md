@@ -22,6 +22,10 @@
 
 <img width="802" alt="Screenshot 2024-10-05 at 11 41 54" src="https://github.com/user-attachments/assets/556912d2-b162-4c45-9ad3-79f5230f08e5">
 
+## Mobile
+> _by Halil_
+![image](https://github.com/user-attachments/assets/93ac4263-39a7-40ff-91a7-9857e4cbba03)
+
 
 # Search Results 
 By Mutti and Eray
