@@ -11,9 +11,16 @@
 ![2024-10-06 (2)](https://github.com/user-attachments/assets/98d5d5e4-dc65-457e-ae6a-ddce0e889faf)
 
 # Post Creation
+
+## Web
+> _by Ceylin_
+![IMG_0085](https://github.com/user-attachments/assets/6c78f499-e520-4f48-a494-2cd14045b636)
+
+
 ## Mobile
-![image](https://github.com/user-attachments/assets/b7944e9d-746c-4123-be84-2021ca078b93)
 > _by Halil_
+
+![image](https://github.com/user-attachments/assets/b7944e9d-746c-4123-be84-2021ca078b93)
 
 # Feed
 
