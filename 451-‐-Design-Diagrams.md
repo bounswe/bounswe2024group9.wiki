@@ -126,28 +126,34 @@ sequenceDiagram
 ```
 
 ### 3.2 Commenting
-_by Damla_
+_by Damla, Serhan_
 
 ```mermaid
 sequenceDiagram
    participant User
    participant PostDetailsPage
    participant CommentDatabase
+   
+alt Add Comment
+    User ->> PostDetailsPage: writeComment()
+    PostDetailsPage ->> CommentDatabase: storeComment()
+    CommentDatabase -->> PostDetailsPage: commentStored()
+    PostDetailsPage -->> User: displayComment()
+end
 
-   User->>PostDetailsPage: writeComment();
-   PostDetailsPage->>CommentDatabase: storeComment();
-   CommentDatabase-->>PostDetailsPage: commentStored();
-   PostDetailsPage-->>User: displayComment();
-   
-   User->>PostDetailsPage: editComment();
-   PostDetailsPage->>CommentDatabase: updateCommentInDB();
-   CommentDatabase-->>PostDetailsPage: commentUpdated();
-   PostDetailsPage-->>User: displayUpdatedComment();
-   
-   User->>PostDetailsPage: deleteComment();
-   PostDetailsPage->>CommentDatabase: deleteCommentFromDB();
-   CommentDatabase-->>PostDetailsPage: commentDeleted();
-   PostDetailsPage-->>User: confirmCommentDeletion();
+alt Edit Comment
+    User ->> PostDetailsPage: editComment()
+    PostDetailsPage ->> CommentDatabase: updateCommentInDB()
+    CommentDatabase -->> PostDetailsPage: commentUpdated()
+    PostDetailsPage -->> User: displayUpdatedComment()
+end
+
+alt Delete Comment
+    User ->> PostDetailsPage: deleteComment()
+    PostDetailsPage ->> CommentDatabase: deleteCommentFromDB()
+    CommentDatabase -->> PostDetailsPage: commentDeleted()
+    PostDetailsPage -->> User: confirmCommentDeletion()
+end
 ```
 
 #### 3.3 Browsing Programming Languages
