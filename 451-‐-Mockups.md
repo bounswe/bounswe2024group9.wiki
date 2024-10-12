@@ -10,6 +10,10 @@
 
 ![2024-10-06 (2)](https://github.com/user-attachments/assets/98d5d5e4-dc65-457e-ae6a-ddce0e889faf)
 
+# Post Creation
+## Mobile
+![image](https://github.com/user-attachments/assets/b7944e9d-746c-4123-be84-2021ca078b93)
+> _by Halil_
 
 # Feed
 
