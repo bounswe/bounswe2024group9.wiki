@@ -68,13 +68,14 @@ classDiagram
 # Use Case Diagrams
 
 ### 2.1 Post Details & Code Execution
-_by Kristina_
+_by Kristina, Serhan_
 
 ```mermaid
   flowchart 
   User --> ViewPost;
   ViewPost-->ExecuteCodeSnippet;
   ViewPost-->Comment;
+  ViewPost-->Report
   Comment-. includes .-> AddCommentDescription;
   Comment-. extends .-> AddCodeSnippet;
   ViewPost-->Upvote/Downvote
