@@ -42,6 +42,7 @@
 
 - [Communication Plan 📞](https://github.com/bounswe/bounswe2024group9/wiki/Communication-Plan)
 - [Long-term Plan 📅](https://github.com/user-attachments/files/17269124/451.Group.9.pdf)
+- [Responsibility Assignment Matrix 🧮](https://github.com/bounswe/bounswe2024group9/wiki/Responsibility-Assignment-Matrix)
 </details>
 
 
