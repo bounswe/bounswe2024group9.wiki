@@ -27,9 +27,9 @@
 | Create communication plan | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ |
 | Create long-term project plan | ⬜ | 🟨 | ⬜ | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ |
 | Create mockups for question search | ⬜ | 🟦 | ⬜ | 🟦 | 🟨 | ⬜ | 🟨 | 🟨 | ⬜ |
-| Create mockups for forum, feed and post creation | 🟦 | ⬜ | 🟨 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟨 |
+| Create mockups for forum, feed and post creation | 🟦 | ⬜ | 🟨 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ |
 | Create mockups for code execution, questions and comments | 🟨 | ⬜ | ⬜ | ⬜ | 🟦 | 🟨 | 🟦 | 🟦 | ⬜ |
-| Create mockups for login, logout, signup and profile | ⬜ | 🟨 | 🟦 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 |
+| Create mockups for login, logout, signup and profile | ⬜ | 🟨 | 🟦 | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Write user scenarios | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | 🟦 | 🟦 | ⬜ |
 | Requirements specification | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ |
 | Create design diagrams | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ |
@@ -37,7 +37,7 @@
 | Write initial Wikidata API queries | ⬜ | 🟨 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ |
 | Create code execution API | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟦 | ⬜ | ⬜ |
 | Initial web frontend implementation | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Initial mobile frontend implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 |
+| Initial mobile frontend implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ |
 
 
 
