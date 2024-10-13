@@ -1,7 +1,7 @@
 ## Introduction
 ![Little Kristina (1)](https://github.com/bounswe/bounswe2024group9/assets/68972243/f896a235-0e2e-4f1b-84e2-ff0cbf2a2711)
 
-Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia currently studying computer engineering at Boğaziçi University in Istanbul, Тürkiye. [I just love saying that complicated sentence :)] This is my personal page for the CMPE352 software engineering course. I am very passionate about problem solving, project management, and exploring new areas of coding in general, so I am very excited to see what this year has in store for me. My goal is to land a job which would keep my brain connected at all times, or in other words, shower me with project opportunities while in an innovative environment. I believe this course will be one of the most educating ones in my academic life so **let's dive in wooo!**
+Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia currently studying computer engineering at Boğaziçi University in Istanbul, Тürkiye. [I just love saying that complicated sentence :)] This is my personal page for the CMPE352 and CMPE451 software engineering courses. I am very passionate about problem solving, project management, and exploring new areas of coding in general, so I am very excited to see what this year has in store for me. My goal is to land a job which would keep my brain connected at all times, or in other words, shower me with project opportunities while in an innovative environment. I believe this course will be one of the most educating ones in my academic life so **let's dive in wooo!**
 
 ## Skills
 * Python
