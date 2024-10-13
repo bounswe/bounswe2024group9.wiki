@@ -37,7 +37,7 @@
 | Write initial Wikidata API queries | ⬜ | 🟨 | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | 🟦 | ⬜ |
 | Create code execution API | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟦 | ⬜ | ⬜ |
 | Initial web frontend implementation | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| Initial mobile frontend implementation | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ |
+| Initial mobile frontend implementation | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ |
 
 
 
