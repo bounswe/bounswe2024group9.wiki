@@ -39,7 +39,23 @@ There is a youtube video if you want more details about me!
 
 
 ***
-Here is what did I do week to weeks during CMPE352:
+Here is what did I do week to weeks during CMPE352/451:
+<details>
+<summary><strong>Weeks 1 and 2</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Write the requirements, create mockups, and design diagrams for searching question and seeing the results| 4 hrs | 6hr | design, requirements | [#204](https://github.com/bounswe/bounswe2024group9/issues/204)|
+
+</details>
+<details>
+<summary><strong>Week 3</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+|Create a aws subscription from start and connect it to the django project| 2hr| 2hr| back end, database| [#216](https://github.com/bounswe/bounswe2024group9/issues/216)|
+
+</details>
 <details>
 <summary><strong>Cmpe352</strong></summary>
 
