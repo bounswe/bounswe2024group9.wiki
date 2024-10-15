@@ -190,13 +190,14 @@ _by Kristina, Serhan_
  ```
 
 ### 2.2 Post Creation
-_by Damla_
+_by Damla
  ```mermaid
      flowchart 
   User --> CreatePost;
   CreatePost-. includes .->AddTitle;
   CreatePost-. includes .->AddBody;
   CreatePost-. includes .->SpecifyLanguage;
+  CreatePost-. includes .->SpecifyLabel;
   CreatePost-->Comment
   AddBody-->AddCodeSnippet
   ```
@@ -282,7 +283,30 @@ flowchart
     Logout --> InvalidateSession["Invalidate Session"] --> LoggedOut["User Logged Out"] --> User
 ```
 
- # Sequence Diagrams
+### 2.6 Feed
+_by Halil_
+
+```mermaid
+flowchart TD
+    Start([Start]) --> LoadFeed[Load Feed Page]
+    LoadFeed --> FetchPosts[Fetch Posts from Database]
+    FetchPosts --> DisplayPosts[Display Posts in Feed]
+
+    DisplayPosts --> DecisionFilter{Apply Filters/Sorting?}
+    DecisionFilter -->|Yes| GetFilters[Get Filter/Sort Criteria]
+    GetFilters --> ApplyFilter[Apply Filters/Sorting]
+    ApplyFilter --> FetchPosts
+    
+    DecisionFilter -->|No| WaitForAction[Wait for User Action]
+    
+    WaitForAction --> DecisionPostClick{User Clicks a Post?}
+    DecisionPostClick -->|Yes| ShowPost[Show Post Details]
+    DecisionPostClick -->|No| WaitForAction
+
+    ShowPost --> WaitForAction    
+```
+
+# Sequence Diagrams
  
  ### 3.1 Code Execution 
  _by Kristina_
@@ -489,3 +513,43 @@ sequenceDiagram
         UserController -->> User: "Logout successful"
     end
 ```
+
+
+#### 3.6 Feed
+_by Halil_
+```mermaid
+sequenceDiagram
+    participant User
+    participant FeedPage
+    participant SearchQuery
+    participant PostController
+
+    alt Browse Feed
+        User ->> FeedPage: openFeed()
+        FeedPage ->> SearchQuery: executeSearch(filters)
+        SearchQuery ->> PostController: fetchPosts(filters)
+        PostController -->> SearchQuery: posts[]
+        SearchQuery -->> FeedPage: searchResults[]
+        FeedPage -->> User: displayPosts(searchResults)
+    end
+
+    alt Filter/Sort Posts
+        User ->> FeedPage: applyFilter(filterOptions)
+        FeedPage ->> SearchQuery: executeSearch(filterOptions)
+        SearchQuery ->> PostController: fetchPosts(filterOptions)
+        PostController -->> SearchQuery: filteredPosts[]
+        SearchQuery -->> FeedPage: filteredResults[]
+        FeedPage -->> User: displayFilteredPosts(filteredResults)
+    end
+
+    alt View Post Details
+        User ->> FeedPage: selectPost(postId)
+        FeedPage ->> PostController: fetchPostDetails(postId)
+        PostController -->> FeedPage: postDetails
+        FeedPage -->> User: displayPostDetails(postDetails)
+    end
+
+```
+
+
+
