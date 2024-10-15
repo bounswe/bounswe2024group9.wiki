@@ -373,12 +373,13 @@ sequenceDiagram
     Browser->>WikidataAPI: getWords(keyword)
     WikidataAPI-->>Browser: top5MatchedWords
     Browser->>WikidataAPI: getLanguageDetails(language)
-    WikidataAPI-->>Browser: LanguageDetails
-    WikidataAPI-->>Browser: LanguageRelatedPosts
-    Browser->>LanguageController: filterPosts(filters)
-    LanguageController-->>Browser: FilteredPosts
-    Browser-->>User: FilteredPosts
-
+    WikidataAPI-->>LanguageController: LanguageDetails
+    WikidataAPI-->>LanguageController: LanguageRelatedPosts
+    LanguageController-->>User: allPosts
+    LanguageController-->>WikidataAPI: getSimilars(languageName)
+    WikidataAPI-->>LanguageController: similarLanguageLinks
+    User->>LanguageController: filterPosts(filters)
+    LanguageController-->>User: FilteredPosts
 ```
 
 #### 3.4 Profile Page
