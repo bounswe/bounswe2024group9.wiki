@@ -32,5 +32,5 @@ Report Taker: Serhan Çakmak
 - Emin will take care of the frontend for the login page and authentication
 - Ceylin and Eray will work on the search and post creation front-end
 - Damla will be responsible for endpoint connections
-- Serhan will work on code execution and authentication.
+- Serhan will work on code execution and authentication
  
