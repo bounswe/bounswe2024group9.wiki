@@ -306,24 +306,36 @@ flowchart
 ### 2.6 Feed
 _by Halil_
 
+
 ```mermaid
 flowchart TD
+    %% Loading the feed
     User([User]) --> LoadFeed[Load Feed Page]
     LoadFeed --> FetchPosts[Fetch Posts from Database]
-    FetchPosts --> DisplayPosts[Display Posts in Feed]
+    FetchPosts --> DecisionSuccess{Posts Loaded Successfully?}
+    DecisionSuccess -->|Yes| DisplayPosts[Display Posts in Feed]
+    DecisionSuccess -->|No| ShowError[Show Error Message]
 
+    %% Display and filter logic
     DisplayPosts --> DecisionFilter{Apply Filters/Sorting?}
     DecisionFilter -->|Yes| GetFilters[Get Filter/Sort Criteria]
     GetFilters --> ApplyFilter[Apply Filters/Sorting]
     ApplyFilter --> FetchPosts
     
     DecisionFilter -->|No| WaitForAction[Wait for User Action]
-    
+
+    %% Handling post click or interactions
     WaitForAction --> DecisionPostClick{User Clicks a Post?}
     DecisionPostClick -->|Yes| ShowPost[Show Post Details]
-    DecisionPostClick -->|No| WaitForAction
+    DecisionPostClick -->|No| DecisionInteraction{Upvote, Downvote?}
+    
+    %% Handling other interactions like like/comment/share
+    DecisionInteraction -->|Yes| PerformAction[Perform Upvote, Downvote]
+    PerformAction --> WaitForAction
+    DecisionInteraction -->|No| WaitForAction
 
-    ShowPost --> WaitForAction    
+    %% Post details and returning to main feed
+    ShowPost --> WaitForAction
 ```
 
 # Sequence Diagrams
