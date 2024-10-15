@@ -49,6 +49,7 @@
 
 <details>
 <summary><strong>📓 Meeting Notes</strong></summary>
+
 - [Meeting Notes #2 - 08.10.2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-notes-%232-08.10.2024)
 - [Lab Meeting Notes #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Meeting-Notes-%231)
 - [Meeting Notes #1 - 26.09.2024](https://github.com/bounswe/bounswe2024group9/wiki/Meeting-Notes-%231-%E2%80%90-26.09.2024)
