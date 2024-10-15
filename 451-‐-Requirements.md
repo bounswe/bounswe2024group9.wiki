@@ -68,6 +68,21 @@
 - **1.1.7.10** Users should be able to use advanced search operators (e.g., AND, OR, NOT) in their queries.
 - **1.1.7.11** Users should be able to see highlighted search terms in the search results.
 
+#### 1.1.8 Sign Up & Login
+- **1.1.8.1** Users shall be able to search for questions without registering. ->> (bu burada mı olmalı?)
+- **1.1.8.2** Users shall be able to sign up via website and the mobile application.
+- **1.1.8.3** Registered users shall be able to log in and log out via website and the mobile application.
+- **1.1.8.4** Registered users can login via their e-mail with their password, or a direct link to their mail addresses.
+
+#### 1.1.9 Profile
+- **1.1.9.1** Users should be able to add a profile photo.
+- **1.1.9.2** Users shall be able to edit their names.
+- **1.1.9.3** Users shall be able to delete their account.
+- **1.1.9.4** Users shall be able to list their own posts in their profile.
+- **1.1.9.5** Users shall be able to list their own comments in their profile.
+- **1.1.9.6** Users should be able to list their bookmarked posts in their profile.
+- **1.1.9.7** Users shall be able to update their passwords with a confirmation link to their mail addresses sent.
+
 ### 1.2 System Requirements
 
 #### 1.2.1 Browsing Programming Languages Functionality
@@ -94,9 +109,9 @@
 ## 2. Non-functional Requirements
 
 ### 2.1 **Security**
-* 2.1.1  The system shall restrict the visibility of user's data (email etc.).
+* 2.1.1 The system shall restrict the visibility of user's data (email etc.).
 * 2.1.2 Strong encryption mechanisms shall be implemented to ensure that no third parties shall be able to access any sensitive data such as passwords.
-* 2.1.3 The system should provide a password recovery mechanism sending a recovery link to the user's email
+* 2.1.3 The system should provide a password recovery mechanism sending a recovery link to the user's email.
 * 2.1.4 The system shall provide tips to users to ensure that they create strong passwords.
 * 2.1.5 Strict controls should be implemented to restrict the access to sensitive data like email.These data shall only be accessed when it is necessary,like password recovery.
 * 2.1.6 The system should use HTTPS over HTTP protocol to provide more security.
@@ -116,5 +131,13 @@
 #### 2.5.2 **Profile**
 * 2.5.2.1 User profile should contain the authored questions.
 * 2.5.2.2 User profile should contain the answered/commented questions.
-* 2.5.2.3 User profile should have a unique email linked to it on the whole platform
+* 2.5.2.3 User profile should have a unique email linked to it on the whole platform.
+#### 2.5.3 **Sign Up**
+* 2.5.3.1 Users shall be able to register only if they provide a non-empty name, an e-mail and a password.
+#### 2.5.4 **Sign In**
+* 2.5.4.1 Users should be informed about a new login device and password changes via their registered mails.
+#### 2.5.5 **Password**
+* 2.5.5.1 Passwords shall be accepted only if the password includes at least one uppercase letter, one digit and one special character.
 
+#### Glossary:
+* "Users" except for 1.1.9 Profile part means "registered users".
