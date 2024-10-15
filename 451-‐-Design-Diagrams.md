@@ -212,13 +212,28 @@ _by Eray_
 
 ```mermaid
 flowchart
+    User --> SearchLanguages
+    User --> FilterLanguages
+    User --> ViewQuestionsAboutLanguage
 
-    User --> BrowseLanguages;
-    BrowseLanguages -. "include" .-> FilterLanguages;
-    BrowseLanguages -. "include" .-> SearchLanguages;
-    BrowseLanguages -. "include" .-> ViewRelatedLanguages;
-    BrowseLanguages --> viewPost;
-    
+    SearchLanguages --> Browser
+    Browser --> GetWordsFromAPI
+    Browser --> GetLanguageDetails
+
+    GetWordsFromAPI --> WikidataAPI
+    GetLanguageDetails --> WikidataAPI
+
+    ViewQuestionsAboutLanguage --> LanguageController
+    LanguageController --> ShowLanguageDetails
+    LanguageController --> ShowRelatedPosts
+
+    ShowLanguageDetails --> WikidataAPI
+    ShowRelatedPosts --> WikidataAPI
+
+    FilterLanguages --> LanguageController
+    FilterLanguages -.-> |extend| ViewQuestionsAboutLanguage
+
+    LanguageController --> FilteredPosts
 ```
 
 ### 2.4 Profile
