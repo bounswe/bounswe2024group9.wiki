@@ -366,12 +366,14 @@ sequenceDiagram
 
     User->>Browser: Search(keyword)
     Browser->>WikidataAPI: getWords(keyword)
-    WikidataAPI->>Browser: top5MatchedWords
+    WikidataAPI-->>Browser: top5MatchedWords
     Browser->>WikidataAPI: getLanguageDetails(language)
-    WikidataAPI->>Browser: LanguageDetails
-    WikidataAPI->>Browser: LanguageRelatedPosts
+    WikidataAPI-->>Browser: LanguageDetails
+    WikidataAPI-->>Browser: LanguageRelatedPosts
     Browser->>LanguageController: filterPosts(filters)
-    LanguageController->>Browser: LanguageRelatedPosts
+    LanguageController-->>Browser: FilteredPosts
+    Browser-->>User: FilteredPosts
+
 ```
 
 #### 3.4 Profile Page
