@@ -38,6 +38,10 @@
 | Create code execution API | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | 🟦 | ⬜ | ⬜ |
 | Initial web frontend implementation | 🟦 | 🟦 | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | Initial mobile frontend implementation | ⬜ | ⬜ | ⬜ | ⬜ | 🟦 | 🟦 | ⬜ | ⬜ | ⬜ |
+| Dockerization of the project | ⬜ | 🟦 | ⬜ | 🟨 | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| Deployment of the project | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ |
+| Database management & documentation | ⬜ | 🟦 | ⬜ | ⬜ | ⬜ | ⬜ | 🟨 | ⬜ | ⬜ |
+
 
 
 
