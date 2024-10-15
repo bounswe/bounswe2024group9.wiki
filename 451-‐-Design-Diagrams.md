@@ -108,6 +108,73 @@ flowchart
     
 ```
 
+### 2.4 Profile
+_by Emin_
+
+```mermaid
+flowchart
+    subgraph Viewing Actions
+        User --> SeeProfilePicture["View Profile Picture"]
+        User --> ListQuestions["View Questions"]
+        User --> ListComments["View Comments"]
+        User --> ListBookmarks["View Bookmarks"]
+    end
+    
+    subgraph Editing Actions
+        User --> EditProfileInfo["Edit Profile Information"]
+        EditProfileInfo --> EditName["Edit Name"]
+        EditProfileInfo --> EditPassword["Edit Password"]
+        EditProfileInfo --> EditProfilePicture["Edit Profile Picture"]
+        EditProfilePicture --> RemovePicture["Remove Profile Picture"]
+
+        EditName -."extend".-> EditProfileInfo
+        EditPassword -."extend".-> EditProfileInfo
+        RemovePicture -."extend".-> EditProfilePicture
+    end
+
+    subgraph Content Management
+        ListQuestions --> EditQuestions["Edit Questions"]
+        ListQuestions --> DeleteQuestions["Delete Questions"]
+
+        ListComments --> EditComments["Edit Comments"]
+        ListComments --> DeleteComments["Delete Comments"]
+
+        ListBookmarks --> Unbookmark["Unbookmark"]
+
+        EditQuestions -."extend".-> ListQuestions
+        DeleteQuestions -."extend".-> ListQuestions
+
+        EditComments -."extend".-> ListComments
+        DeleteComments -."extend".-> ListComments
+        Unbookmark -."extend".-> ListBookmarks
+    end
+
+    User --> DeleteAccount["Delete Account"]
+    DeleteAccount --> ConfirmDeletion["Confirm Account Deletion?"]
+    ConfirmDeletion --> AccountDeleted["Account Deleted"]
+```
+
+### 2.5 Signup, Login, Logout
+_by Emin_
+
+```mermaid
+flowchart
+    User["Guest User"] --> SignUp["Sign Up"]
+    SignUp --> CheckEmail["Is Email Registered?"]
+    
+    CheckEmail -- Yes --> SignUpFailed["Sign-Up Failed: Email already registered"] --> User
+    CheckEmail -- No --> SaveUser["Save User"] --> SignUpSuccess["Sign-Up Successful"] --> RegisteredUser["Registered User"]
+
+    User --> Login["Log In"]
+    Login --> CheckCredentials["Are Credentials Valid?"]
+    
+    CheckCredentials -- No --> LoginFailed["Login Failed: Invalid email or password"] --> User
+    CheckCredentials -- Yes --> CreateSession["Create Session"] --> LoginSuccess["Login Successful"] --> RegisteredUser
+
+    RegisteredUser --> Logout["Log Out"]
+    Logout --> InvalidateSession["Invalidate Session"] --> LoggedOut["User Logged Out"] --> User
+```
+
  # Sequence Diagrams
  
  ### 3.1 Code Execution 
@@ -183,59 +250,95 @@ sequenceDiagram
 _by Emin_
 
 ```mermaid 
-    sequenceDiagram
-        participant User
-        participant UserController
-        participant PrivateDatabase
-        
-        alt DisplayProfile
+sequenceDiagram
+    participant User
+    participant UserController
+    participant PrivateDatabase
+    
+    alt DisplayProfile
         User ->> UserController: viewProfile()
         UserController ->> PrivateDatabase: fetchProfileData(User)
         PrivateDatabase -->> UserController: ProfileData
-        UserController -->> User: status
-        end
-        
-        alt GetQuestions
+        UserController -->> User: ProfileData
+    end
+    
+    alt GetQuestions
         User ->> UserController: viewQuestions()
         UserController ->> PrivateDatabase: getQuestions(User)
         PrivateDatabase -->> UserController: Questions
-        UserController -->> User: status
-        end
-        
-        alt GetComments
+        UserController -->> User: Questions
+    end
+    
+    alt GetComments
         User ->> UserController: viewComments()
         UserController ->> PrivateDatabase: getComments(User)
         PrivateDatabase -->> UserController: Comments
-        UserController -->> User: status
-        end
-        
-        alt GetBookmarks
+        UserController -->> User: Comments
+    end
+    
+    alt GetBookmarks
         User ->> UserController: viewBookmarks()
         UserController ->> PrivateDatabase: getBookmarks(User)
         PrivateDatabase -->> UserController: Bookmarks
-        UserController -->> User: status
+        UserController -->> User: Bookmarks
+    end
+
+    alt EditQuestion
+        User ->> UserController: editQuestion(Question)
+        alt Question is empty
+            UserController ->> UserController: deleteQuestion()
+            UserController ->> PrivateDatabase: deleteQuestion(User)
+            PrivateDatabase -->> UserController: delete status
+            UserController -->> User: delete status
+        else Question is not empty
+            UserController ->> PrivateDatabase: editQuestion(User, Question)
+            PrivateDatabase -->> UserController: edit status
+            UserController -->> User: edit status
         end
-        
-        alt EditName
+    end
+
+    alt EditComment
+        User ->> UserController: editComment(Comment)
+        alt Comment is empty
+            UserController ->> UserController: deleteComment()
+            UserController ->> PrivateDatabase: deleteComment(User)
+            PrivateDatabase -->> UserController: delete status
+            UserController -->> User: delete status
+        else Comment is not empty
+            UserController ->> PrivateDatabase: editComment(User, Comment)
+            PrivateDatabase -->> UserController: edit status
+            UserController -->> User: edit status
+        end
+    end
+
+    alt Unbookmark
+        User ->> UserController: unbookmark(Post)
+        UserController ->> PrivateDatabase: deleteBookmark(User, Post)
+        PrivateDatabase -->> UserController: status
+        UserController -->> User: "Bookmark removed successfully"
+    end
+    
+    alt EditName
         User ->> UserController: updateName(Name)
-        UserController ->> PrivateDatabase: updateTable(Table, Name) 
+        UserController ->> PrivateDatabase: updateName(User, Name)
         PrivateDatabase -->> UserController: status
         UserController -->> User: status
-        end
-        
-        alt EditPassword
+    end
+    
+    alt EditPassword
         User ->> UserController: updatePassword(Password)
-        UserController ->> PrivateDatabase: updateTable(Table, Password) 
+        UserController ->> PrivateDatabase: updatePassword(User, Password)
         PrivateDatabase -->> UserController: status
         UserController -->> User: status
-        end
-        
-        alt EditProfilePicture
+    end
+    
+    alt EditProfilePicture
         User ->> UserController: updateProfile(Image)
-        UserController ->> PrivateDatabase: updateTable(Table, Image)
+        UserController ->> PrivateDatabase: updateProfilePicture(User, Image)
         PrivateDatabase -->> UserController: status
         UserController -->> User: status
-        end
+    end
+
 ```
 
 #### 3.5 SignUp, Login, Logout
@@ -245,24 +348,37 @@ sequenceDiagram
     participant User
     participant UserController
     participant PrivateDatabase
-    
+
     alt SignUp
-        User->>UserController:signUp(Name, Email, Password)
-        UserController ->> PrivateDatabase: saveUser(Name, Email, Password)
-        PrivateDatabase -->> UserController: status
-        UserController -->> User: status
+        User ->> UserController: signUp(Name, Email, Password)
+        UserController ->> PrivateDatabase: checkIfEmailExists(Email)
+        PrivateDatabase -->> UserController: emailExists?
+        alt Email exists
+            UserController -->> User: "Email already registered"
+        else Email does not exist
+            UserController ->> PrivateDatabase: saveUser(Name, Email, Password)
+            PrivateDatabase -->> UserController: signUpStatus
+            UserController -->> User: "Sign-up successful"
+        end
     end
-    
+
     alt Login
-        User-->UserController:logIn(Email, Password)
-                UserController ->> PrivateDatabase: checkUser(Email, Password)
-        PrivateDatabase -->> UserController: status
-        UserController -->> User: status
+        User ->> UserController: logIn(Email, Password)
+        UserController ->> PrivateDatabase: checkUser(Email, Password)
+        PrivateDatabase -->> UserController: userFound?
+        alt User found
+            UserController ->> PrivateDatabase: createSession(User)
+            PrivateDatabase -->> UserController: sessionInfo
+            UserController -->> User: "Login successful", sessionInfo
+        else User not found
+            UserController -->> User: "Invalid email or password"
+        end
     end
+
     alt LogOut
-        User-->UserController:logOut()
-                UserController ->> PrivateDatabase: endSession(User)
-        PrivateDatabase -->> UserController: status
-        UserController -->> User: status
+        User ->> UserController: logOut()
+        UserController ->> PrivateDatabase: invalidateSession(User)
+        PrivateDatabase -->> UserController: logoutStatus
+        UserController -->> User: "Logout successful"
     end
 ```
