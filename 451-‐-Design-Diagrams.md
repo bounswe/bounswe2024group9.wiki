@@ -61,6 +61,11 @@ classDiagram
 
     class ProgrammingLanguage {
         +languageName: string
+        +languageDesigner: sring
+        +languageFoundaionDate: string
+        +languageImage:Image
+        +languageDescription: string
+        +getSimilars(languageName : string) : List[string]
     }
 
     class DateRange {
