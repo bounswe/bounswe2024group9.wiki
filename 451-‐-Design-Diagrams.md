@@ -5,38 +5,47 @@ classDiagram
     class User {
         -user_id: int
         -username: string
+        -email: string
         -password: string
-        -Posts: Post[]
+        -posts: Post[]
+        -comments: Comment[]
+        -bookmarks: Bookmark[]
+        -profile: Profile
 
-        +view_post_details(int post_id):Post post
-        +comment(int post_id):Post post
-        +run_snippet(string code): string output
+        +view_post_details(int post_id): Post
+        +comment(int post_id, string text, string code): Comment
+        +run_snippet(string code): string
+        +viewProfile(): Profile
+        +editProfile(Profile): bool
+        +deleteAccount(): bool
     }
-    
+
     class Post {
         -post_id: int
-        -post_details: string
         -post_title: string
+        -post_details: string
         -post_code_snippet: string
         -labels: string[]
         -comments: Comment[]
-        + run_snippet(string code): string output
-        +add_coment(int comment_id)
         
+        +run_snippet(string code): string
+        +add_comment(Comment): void
     }
-    
-    class CodeExecutionApi {
-        +run_snippet(string code):string output
-    }
-    
+
     class Comment {
         -comment_id: int
         -post_id: int
         -user_id: int
         -text: string
         -code_snippet: string
+
+        +editComment(string newText, string newCode): bool
     }
-    
+
+    class CodeExecutionApi {
+        +run_snippet(string code): string
+    }
+
     class SearchQuery {
         +queryText: string
         +filters: FilterOptions
@@ -47,22 +56,120 @@ classDiagram
         +dateRange: DateRange
         +languages: string[]
         +tags: string[]
-        +applyFilters()
+        +applyFilters(): void
     }
 
     class ProgrammingLanguage {
-        +FILL HERE: string
-
+        +languageName: string
     }
 
+    class DateRange {
+        +startDate: Date
+        +endDate: Date
+    }
 
-    User --> Post : views post/comments
+    class UserController {
+        +signUp(string name, string email, string password): bool
+        +logIn(string email, string password): Session
+        +logOut(Session): bool
+        +viewProfile(User): Profile
+        +editProfile(User, Profile): bool
+        +deleteAccount(User): bool
+        +viewQuestions(User): Post[]
+        +viewComments(User): Comment[]
+        +viewBookmarks(User): Bookmark[]
+        +editQuestion(User, Question): bool
+        +deleteQuestion(User, Question): bool
+        +editComment(User, Comment): bool
+        +deleteComment(User, Comment): bool
+        +unbookmark(User, Post): bool
+        +updateName(User, string name): bool
+        +updatePassword(User, string password): bool
+        +updateProfilePicture(User, Image): bool
+    }
+
+    class PrivateDatabase {
+        +checkIfEmailExists(string email): bool
+        +saveUser(User): bool
+        +checkUser(string email, string password): bool
+        +createSession(User): Session
+        +invalidateSession(Session): bool
+        +fetchProfileData(User): Profile
+        +getQuestions(User): Post[]
+        +getComments(User): Comment[]
+        +getBookmarks(User): Bookmark[]
+        +editQuestion(User, Question): bool
+        +deleteQuestion(User, Question): bool
+        +editComment(User, Comment): bool
+        +deleteComment(User, Comment): bool
+        +deleteBookmark(User, Post): bool
+        +updateName(User, string name): bool
+        +updatePassword(User, string password): bool
+        +updateProfilePicture(User, Image): bool
+        +deleteUser(User): bool
+    }
+
+    class Session {
+        -session_id: int
+        -user_id: int
+        -startTime: DateTime
+        -endTime: DateTime
+
+        +isValid(): bool
+    }
+
+    class Profile {
+        -profile_id: int
+        -user_id: int
+        -profile_picture: Image
+        -bio: string
+        -additional_info: string
+
+        +updateProfilePicture(Image): bool
+        +removeProfilePicture(): bool
+        +updateBio(string bio): bool
+    }
+
+    class Bookmark {
+        -bookmark_id: int
+        -user_id: int
+        -post_id: int
+
+        +addBookmark(Post): bool
+        +removeBookmark(Post): bool
+    }
+
+    class Image {
+        -image_id: int
+        -url: string
+        -metadata: string
+
+        +uploadImage(string path): bool
+        +deleteImage(): bool
+    }
+
+    User --> Post : views/posts/comments
     User --> SearchQuery : initiates
     SearchQuery --> Post : returns
     SearchQuery --> ProgrammingLanguage : returns
     ProgrammingLanguage --> ProgrammingLanguage : related to
     Post --> CodeExecutionApi : runs snippet
-    Post --> Comment : contains comment
+    Post --> Comment : contains comments
+    User --> Profile : has
+    User --> Bookmark : bookmarks
+    User --> Session : has
+    UserController --> PrivateDatabase : interacts with
+    UserController --> User : manages
+    UserController --> Session : manages
+    PrivateDatabase --> User : stores
+    PrivateDatabase --> Post : stores
+    PrivateDatabase --> Comment : stores
+    PrivateDatabase --> Profile : stores
+    PrivateDatabase --> Bookmark : stores
+    PrivateDatabase --> Session : stores
+    Profile --> Image : has
+    Bookmark --> Post : references
+
 ```
 
 # Use Case Diagrams
