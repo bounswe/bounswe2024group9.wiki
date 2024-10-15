@@ -288,7 +288,7 @@ _by Halil_
 
 ```mermaid
 flowchart TD
-    Start([Start]) --> LoadFeed[Load Feed Page]
+    User([User]) --> LoadFeed[Load Feed Page]
     LoadFeed --> FetchPosts[Fetch Posts from Database]
     FetchPosts --> DisplayPosts[Display Posts in Feed]
 
