@@ -49,4 +49,20 @@ By Mutti and Eray
 
 <img width="473" alt="screen1" src="https://github.com/user-attachments/assets/ce808ecb-8143-40a2-b1e7-8eec28b36793">
 
+# Profile
+> _by Emin_
 
+## Web
+![Untitled-11](https://github.com/user-attachments/assets/787e12fe-7d3a-46bd-bed9-d47d06bc44c7)
+
+## Mobile
+![Untitled-12](https://github.com/user-attachments/assets/edf87d55-43e1-4a88-a5b5-27d835418371)
+
+# Sign Up/Sign In
+> _by Emin_
+
+## Web
+![Untitled-10](https://github.com/user-attachments/assets/faddcc77-50fc-4aa6-b314-0e374647c679)
+
+## Mobile
+![Untitled-13](https://github.com/user-attachments/assets/a4328f10-c365-4d32-bd37-3e21323185cb)
