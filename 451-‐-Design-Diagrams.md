@@ -364,17 +364,14 @@ sequenceDiagram
     participant LanguageController
     participant WikidataAPI
 
-    User->>Browser: Apply Filters/Search
-    Browser->>LanguageController: getFilteredLanguages(filters)
-    LanguageController->>WikidataAPI: queryLanguages(filters)
-    WikidataAPI-->>LanguageController: filteredLanguages
-    LanguageController-->>Browser: displayLanguages(filteredLanguages)
-
-    User->>Browser: Select Language for Details
-    Browser->>LanguageController: getLanguageDetails(languageId)
-    LanguageController->>WikidataAPI: fetchLanguageDetails(languageId)
-    WikidataAPI-->>LanguageController: languageDetails
-    LanguageController-->>Browser: displayLanguageDetails(languageDetails)
+    User->>Browser: Search(keyword)
+    Browser->>WikidataAPI: getWords(keyword)
+    WikidataAPI->>Browser: top5MatchedWords
+    Browser->>WikidataAPI: getLanguageDetails(language)
+    WikidataAPI->>Browser: LanguageDetails
+    WikidataAPI->>Browser: LanguageRelatedPosts
+    Browser->>LanguageController: filterPosts(filters)
+    LanguageController->>Browser: LanguageRelatedPosts
 ```
 
 #### 3.4 Profile Page
