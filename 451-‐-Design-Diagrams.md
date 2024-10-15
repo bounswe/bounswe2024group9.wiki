@@ -304,7 +304,7 @@ flowchart
 ```
 
 ### 2.6 Feed
-_by Halil_
+_by Halil, Ceylin_
 
 
 ```mermaid
@@ -548,7 +548,7 @@ sequenceDiagram
 
 
 #### 3.6 Feed
-_by Halil_
+_by Halil, Ceylin_
 ```mermaid
 sequenceDiagram
     participant User
