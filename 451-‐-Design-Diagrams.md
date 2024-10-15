@@ -178,3 +178,91 @@ sequenceDiagram
     WikidataAPI-->>LanguageController: languageDetails
     LanguageController-->>Browser: displayLanguageDetails(languageDetails)
 ```
+
+#### 3.4 Profile Page
+_by Emin_
+
+```mermaid 
+    sequenceDiagram
+        participant User
+        participant UserController
+        participant PrivateDatabase
+        
+        alt DisplayProfile
+        User ->> UserController: viewProfile()
+        UserController ->> PrivateDatabase: fetchProfileData(User)
+        PrivateDatabase -->> UserController: ProfileData
+        UserController -->> User: status
+        end
+        
+        alt GetQuestions
+        User ->> UserController: viewQuestions()
+        UserController ->> PrivateDatabase: getQuestions(User)
+        PrivateDatabase -->> UserController: Questions
+        UserController -->> User: status
+        end
+        
+        alt GetComments
+        User ->> UserController: viewComments()
+        UserController ->> PrivateDatabase: getComments(User)
+        PrivateDatabase -->> UserController: Comments
+        UserController -->> User: status
+        end
+        
+        alt GetBookmarks
+        User ->> UserController: viewBookmarks()
+        UserController ->> PrivateDatabase: getBookmarks(User)
+        PrivateDatabase -->> UserController: Bookmarks
+        UserController -->> User: status
+        end
+        
+        alt EditName
+        User ->> UserController: updateName(Name)
+        UserController ->> PrivateDatabase: updateTable(Table, Name) 
+        PrivateDatabase -->> UserController: status
+        UserController -->> User: status
+        end
+        
+        alt EditPassword
+        User ->> UserController: updatePassword(Password)
+        UserController ->> PrivateDatabase: updateTable(Table, Password) 
+        PrivateDatabase -->> UserController: status
+        UserController -->> User: status
+        end
+        
+        alt EditProfilePicture
+        User ->> UserController: updateProfile(Image)
+        UserController ->> PrivateDatabase: updateTable(Table, Image)
+        PrivateDatabase -->> UserController: status
+        UserController -->> User: status
+        end
+```
+
+#### 3.5 SignUp, Login, Logout
+_by Emin_
+```mermaid
+sequenceDiagram
+    participant User
+    participant UserController
+    participant PrivateDatabase
+    
+    alt SignUp
+        User->>UserController:signUp(Name, Email, Password)
+        UserController ->> PrivateDatabase: saveUser(Name, Email, Password)
+        PrivateDatabase -->> UserController: status
+        UserController -->> User: status
+    end
+    
+    alt Login
+        User-->UserController:logIn(Email, Password)
+                UserController ->> PrivateDatabase: checkUser(Email, Password)
+        PrivateDatabase -->> UserController: status
+        UserController -->> User: status
+    end
+    alt LogOut
+        User-->UserController:logOut()
+                UserController ->> PrivateDatabase: endSession(User)
+        PrivateDatabase -->> UserController: status
+        UserController -->> User: status
+    end
+```
