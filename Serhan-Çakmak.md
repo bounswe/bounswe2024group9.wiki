@@ -24,12 +24,15 @@ Hi there! I'm Serhan
 
 ## Weekly Progress
 <details>
-<summary><strong>Weeks 1 and 2</strong></summary>
+<summary><strong>Weeks 1, 2, 3 and 4</strong></summary>
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Write the requirements, create mockups, and design diagrams for forum details and code execution page| 5 hrs | 6hr | design, requirements | [#203](https://github.com/bounswe/bounswe2024group9/issues/203)|
-|Read Judge0 API documentation| 3hrs| 1.5hr| reading | |
-
+|Read Judge0 API documentation| 3hrs| 1.5hrs| reading | |
+|Implement a function that sends HTTP request to the JUDGE0 API. | 2hs| 1h| implementation| [#212](https://github.com/bounswe/bounswe2024group9/issues/212)
+|Add test case to check if API works as expected| 30mins| 15mins| test | [#212](https://github.com/bounswe/bounswe2024group9/issues/212)
+|Authentication| 3h| 5h| implementation| [#220](https://github.com/bounswe/bounswe2024group9/issues/220)
+|Debugging code execution functions| 0h| 2h| debug| [#221](https://github.com/bounswe/bounswe2024group9/pull/221)
 </details>
 
