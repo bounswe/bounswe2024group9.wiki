@@ -53,9 +53,31 @@ Here is what did I do week to weeks during CMPE352/451:
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
-|Create a aws subscription from start and connect it to the django project| 2hr| 2hr| back end, database| [#216](https://github.com/bounswe/bounswe2024group9/issues/216)|
+|Create a AWS subscription from start and connect it to the Django project| 2hr| 2hr| back end, database| [#216](https://github.com/bounswe/bounswe2024group9/issues/216)|
 
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+| Remove some unnecessary things that were forgotten from CMPE352| 15mins | 15mins | Design, Documentation| [#225](https://github.com/bounswe/bounswe2024group9/issues/224)|
+| Create new models and endpoints for the backend | 4 hours | 6 hours| Backend | [#225](https://github.com/bounswe/bounswe2024group9/issues/225) |
+| Deploying the backend for the milestone | 2:30 hours | 3 hours| Deployment | [#228](https://github.com/bounswe/bounswe2024group9/issues/228) |
+| Improving the language executor API and integrating it more efficiently into the backend  | 30 mins | 1 hour | Backend | [#229](https://github.com/bounswe/bounswe2024group9/issues/229) |
+
+
+</details>
+<details>
+<summary><strong>Week 5</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+
+</details>
+
+
 <details>
 <summary><strong>Cmpe352</strong></summary>
 
