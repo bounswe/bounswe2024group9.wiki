@@ -34,6 +34,7 @@ Hi there! I'm Serhan
 |Add test case to check if API works as expected| 30mins| 15mins| test | [#212](https://github.com/bounswe/bounswe2024group9/issues/212)
 |Authentication| 3h| 5h| implementation| [#220](https://github.com/bounswe/bounswe2024group9/issues/220)
 |Debugging code execution functions| 0h| 2h| debug| [#221](https://github.com/bounswe/bounswe2024group9/pull/221)
-|Code modification| 4h| 7h| debug, implementation, discussion| so many...
+|Connection between code_execution/DB and code_execution/frontend| 7h| 12h| debug, implementation, discussion| [PR #245](https://github.com/bounswe/bounswe2024group9/pull/245),  [#229](https://github.com/bounswe/bounswe2024group9/issues/229)
+|Implementing dynamic code_execution page| 3h| 4h| implementation| [PR #245](https://github.com/bounswe/bounswe2024group9/pull/245)
 </details>
 
