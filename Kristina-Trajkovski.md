@@ -45,6 +45,15 @@ Hey hey! I am Kristina Trajkovski, a half Macedonian half Hungarian from Serbia 
 |Review and test Judge0 API by Serhan | 1hr | N/A | back end, code execution| [PR #213](https://github.com/bounswe/bounswe2024group9/pull/213)|
 
 </details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Implement Wikidata search and result API | 4hrs|4 hrs | Wikidata, back end | [#222](https://github.com/bounswe/bounswe2024group9/issues/222), [PR #223](https://github.com/bounswe/bounswe2024group9/pull/223)|
+|Redo Wikidata API| 1hr | 1 hr | Wikidata, back end |[PR #236](https://github.com/bounswe/bounswe2024group9/pull/236)|
+</details>
 <details>
 <summary><strong>ARCHIVED - Weekly Progress CMPE352</strong></summary>
 
