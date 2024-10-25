@@ -49,10 +49,10 @@
 #### 1.1.6 Browsing Programming Languages
 - **1.1.6.1** Users shall be able to browse a catalog of programming languages sourced from Wikidata.
 - **1.1.6.2** Users shall be able to view detailed information about the language's origin.
-- **1.1.6.3** Users should be able to filter programming languages based on attributes such as syntactic similarity or domain of use. -> yeri burası mı 
-- **1.1.6.4** Users shall be able to search for programming languages by name or attributes. -> attributes glossary ekle 
-- **1.1.6.5** Users should be able to see related programming languages, such as predecessors, successors, or those with similar features. -> wikidatada var mı kontrol edilecek
-- **1.1.6.6** Users should be able to compare multiple programming languages side by side and see their strengths and weaknesses. -> wikidatada var mı kontrol edilecek
+- **1.1.6.3** Users should be able to filter programming languages based on attributes such as syntactic similarity or domain of use. 
+- **1.1.6.4** Users shall be able to search for programming languages by name or attributes.
+- **1.1.6.5** Users should be able to see related programming languages, such as predecessors, successors, or those with similar features. 
+- **1.1.6.6** Users should be able to compare multiple programming languages side by side and see their strengths and weaknesses. 
 - **1.1.6.9** Users should be able to access code examples or snippets associated with programming languages.
 
 #### 1.1.7 Question Search
