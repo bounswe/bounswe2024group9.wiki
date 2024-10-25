@@ -24,17 +24,34 @@ Hi there! I'm Serhan
 
 ## Weekly Progress
 <details>
-<summary><strong>Weeks 1, 2, 3 and 4</strong></summary>
+<summary><strong>Weeks 1, 2</strong></summary>
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Write the requirements, create mockups, and design diagrams for forum details and code execution page| 5 hrs | 6hr | design, requirements | [#203](https://github.com/bounswe/bounswe2024group9/issues/203)|
 |Read Judge0 API documentation| 3hrs| 1.5hrs| reading | |
-|Implement a function that sends HTTP request to the JUDGE0 API. | 2hs| 1h| implementation| [#212](https://github.com/bounswe/bounswe2024group9/issues/212)
-|Add test case to check if API works as expected| 30mins| 15mins| test | [#212](https://github.com/bounswe/bounswe2024group9/issues/212)
-|Authentication| 3h| 5h| implementation| [#220](https://github.com/bounswe/bounswe2024group9/issues/220)
+
+</details>
+
+<details>
+<summary><strong>Week 3</strong></summary>
+
+**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues**  
+-------- | --------------------- | ------------------ | ---------------- | ----------------  
+Implement a function that sends HTTP request to the JUDGE0 API | 2hs | 1h | implementation | [#212](https://github.com/bounswe/bounswe2024group9/issues/212)  
+Add test case to check if API works as expected | 30mins | 15mins | test | [#212](https://github.com/bounswe/bounswe2024group9/issues/212)  
+Authentication | 3h | 5h | implementation | [#220](https://github.com/bounswe/bounswe2024group9/issues/220)  
+
+</details>
+
+<details>
+<summary><strong>Week 4</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 |Debugging code execution functions| 0h| 2h| debug| [#221](https://github.com/bounswe/bounswe2024group9/pull/221)
-|Connection between code_execution/DB and code_execution/frontend| 7h| 12h| debug, implementation, discussion| [PR #245](https://github.com/bounswe/bounswe2024group9/pull/245),  [#229](https://github.com/bounswe/bounswe2024group9/issues/229)
+|Connection between code_execution/DB and code_execution/frontend| 7h| 10h| debug, implementation, discussion| [PR #245](https://github.com/bounswe/bounswe2024group9/pull/245),  [#229](https://github.com/bounswe/bounswe2024group9/issues/229)
 |Implementing dynamic code_execution page| 3h| 4h| implementation| [PR #245](https://github.com/bounswe/bounswe2024group9/pull/245)
+
 </details>
 
