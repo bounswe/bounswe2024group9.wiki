@@ -26,20 +26,27 @@ Hi there! I'm Damla and this is my personal wiki page for CMPE451 course. I'm a 
 * E-mail: [damla.kayikci@std.bogazici.edu.tr](mailto:damla.kayikci@std.bogazici.edu.tr)
 * LinkedIn: [Damla Kayikci](https://www.linkedin.com/in/damlakayikci/)
 
-## Weekly Efforts
+
+## Weekly Progress
 <details>
-<summary><strong>Week 1</strong></summary>
+<summary><strong>Weeks 1-2</strong></summary>
 
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
-| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
-| Schedule weekly meetings | 5 mins | 10 mins | Planning | None | 
-| Schedule extra meeting for Week 1 | 5 mins | 10 mins | Planning | None |
-| Include missing team members to communication channels | 20 mins | 40 mins | Communication | None | 
-| Make some research about [how to use git](https://www.youtube.com/watch?v=1ffBJ4sVUb4) | 120 mins | 90 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6)
-| Attend weekly meeting | 60 mins | 60 mins | Communication | None | 
-| Create a personal wiki page | 45 mins | 40 mins | Documentation | [#2](https://github.com/bounswe/bounswe2024group9/issues/2), [#10](https://github.com/bounswe/bounswe2024group9/issues/10) |  
-| Discover interesting repositories | 30 mins | 30 mins | Research | [#6](https://github.com/bounswe/bounswe2024group9/issues/6) |  
-| Attend extra meeting | 60 mins | 40 mins | Communication | None |
-| Create communication plan | 10 mins | 20 mins | Planning | [#5](https://github.com/bounswe/bounswe2024group9/issues/5) | 
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+| Write the requirements, creare  design diagrams for forum details and code execution page| 4 hrs | 5hr | design, requirements | [#209](https://github.com/bounswe/bounswe2024group9/issues/209)|
+|Complete information on project repository & get to know repository/previous project | 2hrs| 1.5hrs|  | |
+
 </details>
+
+<details>
+<summary><strong>Weeks 3-4</strong></summary>
+
+**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues**  
+-------- | --------------------- | ------------------ | ---------------- | ----------------  
+Do a research about docker & dockerization of project |1h  |3h | reading |
+Write Docker | 2h | 1h | code | [#228](https://github.com/bounswe/bounswe2024group9/issues/228) 
+API enpoints | 3h | 3h | code | [#225](https://github.com/bounswe/bounswe2024group9/issues/225)  
+
+</details>
+
 
