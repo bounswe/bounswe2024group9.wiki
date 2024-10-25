@@ -66,7 +66,7 @@ Hey! I am Mehmet Emin İpekdal. I am from half Eskişehir half Samsun studying C
 | **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
 | -------- | ------------ | ------------ | ---------------- |  ---------------- | 
 | Write user authorization code with Serhan | 4 hrs| N/A | backend | [#220](https://github.com/bounswe/bounswe2024group9/issues/202)|
-| Solve the problems encountered while trying to run the project via Intel MacBook Pro. |4 hrs | 13 hrs |error fix|N/A|
+| Solve the problems encountered while trying to run the project via Intel MacBook Pro. |4 hrs | 17 hrs |error fix|N/A|
 | Provide the API, request response integration between frontend and backend for search&result page. | 5 hrs | not finished |frontend|N/A|
 
 </details>
