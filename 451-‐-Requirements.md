@@ -69,10 +69,12 @@
 - **1.1.7.11** Users should be able to see highlighted search terms in the search results.
 
 #### 1.1.8 Sign Up & Login
-- **1.1.8.1** Users shall be able to search for questions without registering. ->> (bu burada mı olmalı?)
+- **1.1.8.1** Users shall be able to search for questions without registering. 
 - **1.1.8.2** Users shall be able to sign up via website and the mobile application.
 - **1.1.8.3** Registered users shall be able to log in and log out via website and the mobile application.
-- **1.1.8.4** Registered users can login via their e-mail with their password, or a direct link to their mail addresses.
+- **1.1.8.4** Registered users shall be able to login via their e-mail with their password, or a direct link to their mail addresses.
+- **1.1.8.5** Registered users shall be able to delete their account.
+- **1.1.8.6** Logged In users shall be able to log out.
 
 #### 1.1.9 Profile
 - **1.1.9.1** Users should be able to add a profile photo.
