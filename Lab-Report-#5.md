@@ -4,7 +4,7 @@ Report Taker: Kristina Trajkovski
 ```
 
 ## Attendees
-- [ ] Mehmet Emin İpekdal
+- [X] Mehmet Emin İpekdal
 - [x] Mustafa Atak
 - [X] Eray Eroğlu
 - [X] Huriye Ceylin Gebeş
@@ -18,6 +18,6 @@ Report Taker: Kristina Trajkovski
 
 - Gave updates on the current progress on the implementation side. 
 - As standards were not discussed in our team before, we spent a few minutes researching standards from [web3.org](https://www.w3.org/standards/).
-
+- We have learned that we need to use standards in order to easily comply with guidelines or specifications established by authorities, industry groups, or governments to ensure quality, safety, interoperability, and consistency across our final product.
 
 ## Action Items
