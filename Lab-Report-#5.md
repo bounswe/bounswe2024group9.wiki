@@ -27,3 +27,7 @@ Report Taker: Kristina Trajkovski
 
 - A new model that will keep the newly implemented annotation shall be added to our Models code - commit in lab by Mustafa.
 - The related annotations shall be displayed to the users - will be directly assigned to a person during front end implementation, but so far we are thinking to display it on Wikidata results page and possibly search page and forum.
+
+## Work Done
+
+[PR first commit by Mustafa](https://github.com/bounswe/bounswe2024group9/pull/252)
