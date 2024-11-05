@@ -19,7 +19,7 @@ Report Taker: Kristina Trajkovski
 - Gave updates on the current progress on the implementation side. 
 - As standards were not discussed in our team before, we spent a few minutes researching standards from [web3.org](https://www.w3.org/standards/).
 - We have learned that we need to use standards in order to easily comply with guidelines or specifications established by authorities, industry groups, or governments to ensure quality, safety, interoperability, and consistency across our final product.
-- We have decided to implement the [Web Annotation Data Model Standard](https://www.w3.org/TR/annotation-model/)
+- We have decided to implement the [Web Annotation Data Model Standard](https://www.w3.org/TR/annotation-model/) because it will provide a better user experience while displaying more information, extending forum functionality, etc.
 - We discussed where/why this standard would be important for our project, and decided it would be used in the places where we displpay Wikidata informations - such as showing the search results.
 
 ## Action Items
