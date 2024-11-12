@@ -23,14 +23,14 @@ Report Taker: Kristina Trajkovski
 
 ## Action Items
 
-Kristina - management, opening issues, action item ideas, scenario
-Serhan - code execution sorting back end
-Mustafa - new endpoint and back end for the survey
-Fatih - question of the day selection
-Ceylin - question of the day fron end
-eray - code execution front end connection to mobile
-Emin - scenario details
-Damla - survey front end
+ - Kristina - management, opening issues, action item ideas, scenario
+ - Serhan - code execution sorting back end
+ - Mustafa - new endpoint and back end for the survey
+ - Fatih - question of the day selection
+ - Ceylin - question of the day fron end
+ - Eray - code execution front end connection to mobile
+ - Emin - scenario details
+ - Damla - survey front end
 
 
 ## Work Done
