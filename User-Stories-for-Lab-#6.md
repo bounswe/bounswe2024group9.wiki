@@ -30,8 +30,10 @@ After seeing that his answer was true, he went to have his breakfast happily.
 
 At the end of the classes, a professor had her lunch and went to her office room. She had some time before her next class started. Thus, she wanted to register to the application **Koduyorum** she heard about a lot.
 
+Since she was already a professor, she did not want to see questions for beginners, she was searching a website with the feature that she can see the questions at her own level of expertise.
+
 She opened the website of the application via her laptop. Then she registered to the website after entering her info and password in the "Sign Up" page. After registering, the web application directed her to a survey page where she could specify her preferences. 
 
-The survey had options regarding the difficulty of the questions to be seen and the programming languages ​​the questions were related to. Since she was already a professor, she did not want to see questions for beginners. Since the programming language she uses in most of her projects is Python, she chose this as the programming language of the questions she wanted to see.
+The survey had options regarding the difficulty of the questions to be seen and the programming languages ​​the questions were related to. She chose high difficulty option for the questions and since the programming language she uses in most of her projects is Python, she chose this as the programming language of the questions she wanted to see.
 
 She confirmed her preferences in the survey, and the website directed her to home page, then she started enjoying the questions related to her proficiency level.
