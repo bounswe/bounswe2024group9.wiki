@@ -35,6 +35,8 @@ Report Taker: Kristina Trajkovski
 
 ## Work Done
 
- - Additions made to [this branch Lab6](https://github.com/bounswe/bounswe2024group9/tree/Lab6)
+ - Additions made to [this PR](https://github.com/bounswe/bounswe2024group9/pull/262)
  - [#261](https://github.com/bounswe/bounswe2024group9/issues/261)
+ - [#263](https://github.com/bounswe/bounswe2024group9/issues/263)
+ - [#264](https://github.com/bounswe/bounswe2024group9/issues/264)
 
