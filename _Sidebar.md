@@ -21,6 +21,13 @@
 </details>
 
 <details>
+<summary><strong> 📑 Lab Documents</strong></summary> 
+
+- [User Stories for Lab #6](https://github.com/bounswe/bounswe2024group9/wiki/User-Stories-for-Lab-%236)
+
+</details>
+
+<details>
 <summary><strong> 📑 Templates</strong></summary> 
 
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
