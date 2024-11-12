@@ -10,7 +10,7 @@
 
 In the early hours of the morning a computer science student from Taiwan takes his phone and after checking the notifications he opens the **Koduyorum** application.
 
-He was in a bit of a hurry because he had to have breakfast quickly and go to school. That's why he wanted to use the question of the day feature without looking at the questions on the feed and clicked the "Question of the Day" button above.
+He was in a bit of a hurry because he had to have breakfast quickly and go to school. He did not have enough time to see feed properly, that's why he had to see a relatable question directly. Thus, he had to make use of the "Question of the Day" feature and clicked the "Question of the Day" button above.
 
 The student was excited when he saw the question because it was about a topic his professor at school had been talking about in recent weeks. He quickly answered the question.
 
