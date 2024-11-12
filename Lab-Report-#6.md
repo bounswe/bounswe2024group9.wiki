@@ -39,4 +39,5 @@ Report Taker: Kristina Trajkovski
  - [#261](https://github.com/bounswe/bounswe2024group9/issues/261)
  - [#263](https://github.com/bounswe/bounswe2024group9/issues/263)
  - [#264](https://github.com/bounswe/bounswe2024group9/issues/264)
+ - [User Stories](https://github.com/bounswe/bounswe2024group9/wiki/User-Stories-for-Lab-%236)
 
