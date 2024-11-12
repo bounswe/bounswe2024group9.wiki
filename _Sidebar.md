@@ -21,13 +21,6 @@
 </details>
 
 <details>
-<summary><strong> 📑 Lab Documents</strong></summary> 
-
-- [User Stories for Lab #6](https://github.com/bounswe/bounswe2024group9/wiki/User-Stories-for-Lab-%236)
-
-</details>
-
-<details>
 <summary><strong> 📑 Templates</strong></summary> 
 
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group9/wiki/Personal-Page-Template)
@@ -74,6 +67,13 @@
 - [Lab Report #4](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Report-%234)
 - [Lab Report #5](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Report-%235)
 - [Lab Report #6](https://github.com/bounswe/bounswe2024group9/wiki/Lab-Report-%236)
+</details>
+
+<details>
+<summary><strong> 📑 Lab Documents</strong></summary> 
+
+- [User Stories for Lab #6](https://github.com/bounswe/bounswe2024group9/wiki/User-Stories-for-Lab-%236)
+
 </details>
 
 <details> <summary><strong>CMPE 352</strong></summary>
