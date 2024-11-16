@@ -55,3 +55,21 @@ Authentication | 3h | 5h | implementation | [#220](https://github.com/bounswe/bo
 
 </details>
 
+<details>
+<summary><strong>Week 5</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Authentication| 5h| 5h| implementation| [PR #254](https://github.com/bounswe/bounswe2024group9/pull/254)
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Ux improvement| 1h| 2h| implementation| [#261](https://github.com/bounswe/bounswe2024group9/issues/261)
+
+
+</details>
+
