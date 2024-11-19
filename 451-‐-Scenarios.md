@@ -40,7 +40,7 @@ She is shocked by the button "Run Code", and tried it immediately and gets a Non
 
 and continues to wait for her question to be answered.
 
-# 4. Influence 
+# 4. Influence of Koduyorum on Halil's life
 _by serhan_
 
 Halil is a sophomore computer engineering student at Boğaziçi University with a strong foundation in computer science concepts. Unsurprisingly, Halil had been feeling isolated and overwhelmed by the struggles in his academic and social life. Tired of the performative happiness he saw on Instagram, he decided to delete his account. However, his habit of endless scrolling still lingered. Searching for a healthier outlet, Halil stumbled upon the KODUYORUM platform—a space where he could channel his scrolling addiction into learning and improving his coding skills.
