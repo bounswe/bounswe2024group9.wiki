@@ -40,3 +40,16 @@ She is shocked by the button "Run Code", and tried it immediately and gets a Non
 
 and continues to wait for her question to be answered.
 
+# When was the last time I did something good?
+_by serhan_
+
+Halil had been feeling isolated and overwhelmed by the struggles in his academic and social life. Tired of the performative happiness he saw on Instagram, he decided to delete his account. However, his habit of endless scrolling still lingered. Searching for a healthier outlet, Halil stumbled upon the KODUYORUM platform—a space where he could channel his scrolling addiction into learning and improving his coding skills.
+
+Each day, he eagerly visited the site to explore the "question of the day," which introduced him to various computer science concepts across different programming languages. Koduyorum became a small but meaningful part of his daily routine, helping him focus on something productive.
+
+One particularly tough day, burdened by academic frustrations, Halil turned to Koduyorum for solace. As he typed the familiar URL into his browser, it auto-completed effortlessly—proof of his regular visits. But this time, he was prompted to log in again because his activation token had expired.
+
+It had been a while since his last login, and Halil realized he couldn’t remember his password. Undeterred, he initiated the password reset process. A few clicks and a new password later, he was back on the site, delving into the day’s featured question.
+
+As Halil read through the challenge and worked on his solution, a sense of calm washed over him. In that moment, he felt a glimmer of hope—life wasn’t so bad after all.
+ 
