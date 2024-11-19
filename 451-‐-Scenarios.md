@@ -54,3 +54,12 @@ On a recent visit, Halil noticed he was logged out because his activation token 
 _by Halil_
 
 Serhan is a senior cmpe student trying to get into professional life as a software developer. Google is his favorite company among the FAANG, so he prepares for his interviews which consists of well known algorithm such as recursion and filtering in his favorite language: Python! During this preperation process he is informed about a mobile app named koduyorum from the Google staff. He installs the application and creates a profile. After creating the profile, he is directed to a page which asks what are his interest and favorite programming languages. He fills this page that fits best to him: he definitely likes the NLP and computer vision in Python. He doesn't know the effects of his choices yet. In the feed page, he is in a state of shock, questions related to his domain is shown him. will be continued
+
+# 6. Kristina is waiting for an answer
+
+Kristina, a junior computer engineering student, is determined to strengthen her understanding of fundamental computer science concepts. While exploring recursion, she decides to tackle the problem of implementing Fibonacci numbers using this approach. Unsure where to begin, she searches for "recursion" on KODUYORUM, hoping to find a relevant question or discussion. However, unable to locate the guidance she needs, Kristina decides to create a new post to ask for help.
+
+She drafts her question and submits it to the platform. Shortly after, Halil, browsing Koduyorum on his phone, comes across Kristina’s post. Recognizing the challenge, he writes and submits a detailed answer with example code to explain the concept.
+
+Later, Kristina receives a notification about Halil’s response. She tests the provided code and is thrilled to see it run as expected. Grateful for the help, she marks Halil’s comment as the accepted answer, and the question is marked as solved on the platform’s feed.
+
