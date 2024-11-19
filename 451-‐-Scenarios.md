@@ -40,10 +40,10 @@ She is shocked by the button "Run Code", and tried it immediately and gets a Non
 
 and continues to wait for her question to be answered.
 
-# When was the last time I did something good?
+# 4. Influence 
 _by serhan_
 
-Halil had been feeling isolated and overwhelmed by the struggles in his academic and social life. Tired of the performative happiness he saw on Instagram, he decided to delete his account. However, his habit of endless scrolling still lingered. Searching for a healthier outlet, Halil stumbled upon the KODUYORUM platform—a space where he could channel his scrolling addiction into learning and improving his coding skills.
+Halil is a sophomore computer engineering student at Boğaziçi University with a strong foundation in computer science concepts. Unsurprisingly, Halil had been feeling isolated and overwhelmed by the struggles in his academic and social life. Tired of the performative happiness he saw on Instagram, he decided to delete his account. However, his habit of endless scrolling still lingered. Searching for a healthier outlet, Halil stumbled upon the KODUYORUM platform—a space where he could channel his scrolling addiction into learning and improving his coding skills.
 
 Each day, he eagerly visited the site to explore the "question of the day," which introduced him to various computer science concepts across different programming languages. Koduyorum became a small but meaningful part of his daily routine, helping him focus on something productive.
 
