@@ -48,3 +48,9 @@ Halil, a sophomore computer engineering student at Boğaziçi University, is pas
 On a recent visit, Halil noticed he was logged out because his activation token had expired.[login page] Yet, it has been a while since the last time he logged in so he noticed that he forgot his password. Without hesitation, he reset his password and logged back in.[reset password photo] As he reviewed the day’s question, he realized the topic was something entirely new to him.[question of the day photo] Excited to learn, he decided to experiment with some of the solutions shared in the answers to deepen his understanding. [code execution photo]
 
  
+ 
+
+# 5. What I did for Google?
+_by Halil_
+
+Serhan is a senior cmpe student trying to get into professional life as a software developer. Google is his favorite company among the FAANG, so he prepares for his interviews which consists of well known algorithm such as recursion and filtering in his favorite language: Python! During this preperation process he is informed about a mobile app named koduyorum from the Google staff. He installs the application and creates a profile. After creating the profile, he is directed to a page which asks what are his interest and favorite programming languages. He fills this page that fits best to him: he definitely likes the NLP and computer vision in Python. He doesn't know the effects of his choices yet. In the feed page, he is in a state of shock, questions related to his domain is shown him. will be continued
