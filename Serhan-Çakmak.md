@@ -73,3 +73,15 @@ Ux improvement| 1h| 2h| implementation| [#261](https://github.com/bounswe/bounsw
 
 </details>
 
+<details>
+<summary><strong>Week 7</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Unit tests| 4h| 7h| testing| [#307](https://github.com/bounswe/bounswe2024group9/pull/307)
+Error handling in code execution| 1h| 2h| implementation| [#302](https://github.com/bounswe/bounswe2024group9/pull/302)
+Making code execution dynamic| 1h| 2h| implementation| [#295](https://github.com/bounswe/bounswe2024group9/pull/295) 
+
+</details>
+
+
