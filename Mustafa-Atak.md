@@ -69,13 +69,81 @@ Here is what did I do week to weeks during CMPE352/451:
 
 
 </details>
+
 <details>
 <summary><strong>Week 5</strong></summary>
 
-| **Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
-| -------- | ---------------------- | ------------------- | ---------------- | ---------- |
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+</details>
+
+<details>
+<summary><strong>Week 6</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Changed the JUDGE0 utilization logic| 1h| 2h| Backend| [#251](https://github.com/bounswe/bounswe2024group9/pull/251)
 
 </details>
+
+<details>
+<summary><strong>Week 7</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Starting to implement more endpoints for backend| 1 day| 2 day| Backend| [250](https://github.com/bounswe/bounswe2024group9/issues/250)
+
+
+</details>
+
+<details>
+<summary><strong>Week 8</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Continue with endpoints for backend| 1 day| 2 day| Backend| [250](https://github.com/bounswe/bounswe2024group9/issues/250)
+
+</details>
+<details>
+<summary><strong>Week 9</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Continue with endpoints for backend| 1 day| 2 day| Backend| [250](https://github.com/bounswe/bounswe2024group9/issues/250)
+
+</details>
+<details>
+<summary><strong>Week 10</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Adding endpoints for survey| 1 hour| 1 hour| Backend| [263](https://github.com/bounswe/bounswe2024group9/issues/263)
+
+</details>
+
+<details>
+<summary><strong>Week 11</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Fixing the logic of question of the day| 30 min| 30 min | Backend| [267](https://github.com/bounswe/bounswe2024group9/issues/267)
+Fixing the loading screens| 1 hour| 2 hours| Web Design| [269](https://github.com/bounswe/bounswe2024group9/issues/269)
+Adding more function to backend| 6 hours| 5 hours| Backend| [278](https://github.com/bounswe/bounswe2024group9/issues/278)
+</details>
+
+<details>
+<summary><strong>Week 12</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Adding AI post control to the platform|2 hours| 3 hours| Backend| [283](https://github.com/bounswe/bounswe2024group9/issues/283)
+Documenting the view functions| 30 min| 1 hour| Documenting| [282](https://github.com/bounswe/bounswe2024group9/issues/282)
+Fixing Backend slow response problem| 1 hour| 1 hour| Documenting| [292](https://github.com/bounswe/bounswe2024group9/issues/292)
+
+
+</details>
+
+
 
 
 <details>
