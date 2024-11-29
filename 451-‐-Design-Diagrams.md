@@ -12,6 +12,7 @@ classDiagram
         -bookmarks: Bookmark[]
         -profile: Profile
 
+        +User(int user_id, string username, string email, string password)
         +view_post_details(int post_id): Post
         +comment(int post_id, string text, string code): Comment
         +run_snippet(string code): string
@@ -27,7 +28,8 @@ classDiagram
         -post_code_snippet: string
         -labels: string[]
         -comments: Comment[]
-        
+
+        +Post(int post_id, string title, string details, string snippet, string[] labels)
         +run_snippet(string code): string
         +add_comment(Comment): void
     }
@@ -39,6 +41,7 @@ classDiagram
         -text: string
         -code_snippet: string
 
+        +Comment(int comment_id, int post_id, int user_id, string text, string snippet)
         +editComment(string newText, string newCode): bool
     }
 
@@ -56,21 +59,27 @@ classDiagram
         +dateRange: DateRange
         +languages: string[]
         +tags: string[]
+
+        +FilterOptions(DateRange dateRange, string[] languages, string[] tags)
         +applyFilters(): void
     }
 
     class ProgrammingLanguage {
         +languageName: string
-        +languageDesigner: sring
-        +languageFoundaionDate: string
-        +languageImage:Image
+        +languageDesigner: string
+        +languageFoundationDate: string
+        +languageImage: Image
         +languageDescription: string
-        +getSimilars(languageName : string) : List[string]
+
+        +ProgrammingLanguage(string name, string designer, string date, Image img, string desc)
+        +getSimilars(languageName: string): List[string]
     }
 
     class DateRange {
         +startDate: Date
         +endDate: Date
+
+        +DateRange(Date start, Date end)
     }
 
     class UserController {
@@ -120,6 +129,7 @@ classDiagram
         -startTime: DateTime
         -endTime: DateTime
 
+        +Session(int session_id, int user_id, DateTime start, DateTime end)
         +isValid(): bool
     }
 
@@ -130,6 +140,7 @@ classDiagram
         -bio: string
         -additional_info: string
 
+        +Profile(int profile_id, int user_id, Image pic, string bio, string info)
         +updateProfilePicture(Image): bool
         +removeProfilePicture(): bool
         +updateBio(string bio): bool
@@ -140,6 +151,7 @@ classDiagram
         -user_id: int
         -post_id: int
 
+        +Bookmark(int bookmark_id, int user_id, int post_id)
         +addBookmark(Post): bool
         +removeBookmark(Post): bool
     }
@@ -149,6 +161,7 @@ classDiagram
         -url: string
         -metadata: string
 
+        +Image(int image_id, string url, string metadata)
         +uploadImage(string path): bool
         +deleteImage(): bool
     }
@@ -183,28 +196,29 @@ classDiagram
 _by Kristina, Serhan_
 
 ```mermaid
-  flowchart 
+flowchart 
   User --> ViewPost;
   ViewPost-->ExecuteCodeSnippet;
   ViewPost-->Comment;
   ViewPost-->Report
-  Comment-. includes .-> AddCommentDescription;
-  Comment-. extends .-> AddCodeSnippet;
-  ViewPost-->Upvote/Downvote
+  Comment-->AddCommentDescription;
+  Comment-->AddCodeSnippet;
+  ViewPost-->UpvoteDownvote
   
  ```
 
 ### 2.2 Post Creation
 _by Damla
  ```mermaid
-     flowchart 
+flowchart 
   User --> CreatePost;
-  CreatePost-. includes .->AddTitle;
-  CreatePost-. includes .->AddBody;
-  CreatePost-. includes .->SpecifyLanguage;
-  CreatePost-. includes .->SpecifyLabel;
+  CreatePost-->AddTitle;
+  CreatePost-->AddBody;
+  CreatePost-->SpecifyLanguage;
+  CreatePost-->SpecifyLabel;
   CreatePost-->Comment
   AddBody-->AddCodeSnippet
+
   ```
 
 ### 2.3 Browsing Programming Languages
@@ -231,9 +245,10 @@ flowchart
     ShowRelatedPosts --> WikidataAPI
 
     FilterLanguages --> LanguageController
-    FilterLanguages -.-> |extend| ViewQuestionsAboutLanguage
+    FilterLanguages --> ViewQuestionsAboutLanguage
 
     LanguageController --> FilteredPosts
+
 ```
 
 ### 2.4 Profile
@@ -241,45 +256,22 @@ _by Emin_
 
 ```mermaid
 flowchart
-    subgraph Viewing Actions
-        User --> SeeProfilePicture["View Profile Picture"]
-        User --> ListQuestions["View Questions"]
-        User --> ListComments["View Comments"]
-        User --> ListBookmarks["View Bookmarks"]
-    end
-    
-    subgraph Editing Actions
-        User --> EditProfileInfo["Edit Profile Information"]
-        EditProfileInfo --> EditName["Edit Name"]
-        EditProfileInfo --> EditPassword["Edit Password"]
-        EditProfileInfo --> EditProfilePicture["Edit Profile Picture"]
-        EditProfilePicture --> RemovePicture["Remove Profile Picture"]
+    User --> SeeProfilePicture
+    User --> ListQuestions
+    User --> ListComments
+    User --> ListBookmarks
+    User --> EditProfileInfo
+    User --> DeleteAccount
+    ListQuestions --> EditQuestions
+    ListQuestions --> DeleteQuestions
+    ListComments --> EditComments
+    ListComments --> DeleteComments
+    ListBookmarks --> Unbookmark
+    EditProfileInfo --> EditName
+    EditProfileInfo --> EditPassword
+    EditProfileInfo --> EditProfilePicture
+    EditProfilePicture --> RemovePicture
 
-        EditName -."extend".-> EditProfileInfo
-        EditPassword -."extend".-> EditProfileInfo
-        RemovePicture -."extend".-> EditProfilePicture
-    end
-
-    subgraph Content Management
-        ListQuestions --> EditQuestions["Edit Questions"]
-        ListQuestions --> DeleteQuestions["Delete Questions"]
-
-        ListComments --> EditComments["Edit Comments"]
-        ListComments --> DeleteComments["Delete Comments"]
-
-        ListBookmarks --> Unbookmark["Unbookmark"]
-
-        EditQuestions -."extend".-> ListQuestions
-        DeleteQuestions -."extend".-> ListQuestions
-
-        EditComments -."extend".-> ListComments
-        DeleteComments -."extend".-> ListComments
-        Unbookmark -."extend".-> ListBookmarks
-    end
-
-    User --> DeleteAccount["Delete Account"]
-    DeleteAccount --> ConfirmDeletion["Confirm Account Deletion?"]
-    ConfirmDeletion --> AccountDeleted["Account Deleted"]
 ```
 
 ### 2.5 Signup, Login, Logout
@@ -289,18 +281,20 @@ _by Emin_
 flowchart
     User["Guest User"] --> SignUp["Sign Up"]
     SignUp --> CheckEmail["Is Email Registered?"]
-    
-    CheckEmail -- Yes --> SignUpFailed["Sign-Up Failed: Email already registered"] --> User
-    CheckEmail -- No --> SaveUser["Save User"] --> SignUpSuccess["Sign-Up Successful"] --> RegisteredUser["Registered User"]
+    CheckEmail --> SignUpFailed["Sign-Up Failed: Email already registered"]
+    CheckEmail --> SaveUser["Save User"]
+    SaveUser --> SignUpSuccess["Sign-Up Successful"]
 
     User --> Login["Log In"]
     Login --> CheckCredentials["Are Credentials Valid?"]
-    
-    CheckCredentials -- No --> LoginFailed["Login Failed: Invalid email or password"] --> User
-    CheckCredentials -- Yes --> CreateSession["Create Session"] --> LoginSuccess["Login Successful"] --> RegisteredUser
+    CheckCredentials --> LoginFailed["Login Failed: Invalid email or password"]
+    CheckCredentials --> CreateSession["Create Session"]
+    CreateSession --> LoginSuccess["Login Successful"]
 
     RegisteredUser --> Logout["Log Out"]
-    Logout --> InvalidateSession["Invalidate Session"] --> LoggedOut["User Logged Out"] --> User
+    Logout --> InvalidateSession["Invalidate Session"]
+    InvalidateSession --> LoggedOut["User Logged Out"]
+
 ```
 
 ### 2.6 Feed
@@ -310,7 +304,7 @@ _by Halil, Ceylin_
 ```mermaid
 flowchart TD
     %% Loading the feed
-    User([User]) --> LoadFeed[Load Feed Page]
+    User([User]) --> LoadFeed[Load Feed]
     LoadFeed --> FetchPosts[Fetch Posts from Database]
     FetchPosts --> DecisionSuccess{Posts Loaded Successfully?}
     DecisionSuccess -->|Yes| DisplayPosts[Display Posts in Feed]
@@ -346,13 +340,14 @@ flowchart TD
  ```mermaid
 sequenceDiagram
     participant User
-    participant PostDetailsPage
+    participant Post
     participant CodeExecutionApi
     
-    User->>PostDetailsPage: run_code_snippet();
-    PostDetailsPage->>CodeExecutionApi: run_snippet(string code);
-    CodeExecutionApi-->>PostDetailsPage: string code_output;
-    PostDetailsPage-->>User:display_output();
+    User->>Post: runCodeSnippet()
+    Post->>CodeExecutionApi: run_snippet(string code)
+    CodeExecutionApi-->>Post: string output
+    Post-->>User: displayOutput(output)
+
 ```
 
 ### 3.2 Commenting
@@ -391,22 +386,11 @@ _by Mutti_
 
 ```mermaid
 sequenceDiagram
-    participant User
-    participant Browser
-    participant LanguageController
-    participant WikidataAPI
+    User ->> ProgrammingLanguage: ViewDetails
+    ProgrammingLanguage-->>User: Show Language
+    ProgrammingLanguage->>WikidataAPI: Get Details
+    WikidataAPI-->>ProgrammingLanguage: Metadata 
 
-    User->>Browser: Search(keyword)
-    Browser->>WikidataAPI: getWords(keyword)
-    WikidataAPI-->>Browser: top5MatchedWords
-    Browser->>WikidataAPI: getLanguageDetails(language)
-    WikidataAPI-->>LanguageController: LanguageDetails
-    WikidataAPI-->>LanguageController: LanguageRelatedPosts
-    LanguageController-->>User: allPosts
-    LanguageController-->>WikidataAPI: getSimilars(languageName)
-    WikidataAPI-->>LanguageController: similarLanguageLinks
-    User->>LanguageController: filterPosts(filters)
-    LanguageController-->>User: FilteredPosts
 ```
 
 #### 3.4 Profile Page
@@ -552,33 +536,33 @@ _by Halil, Ceylin_
 ```mermaid
 sequenceDiagram
     participant User
-    participant FeedPage
+    participant Feed
     participant SearchQuery
     participant PostController
 
     alt Browse Feed
-        User ->> FeedPage: openFeed()
-        FeedPage ->> SearchQuery: executeSearch(filters)
+        User ->> Feed: openFeed()
+        Feed->> SearchQuery: executeSearch(filters)
         SearchQuery ->> PostController: fetchPosts(filters)
         PostController -->> SearchQuery: posts[]
-        SearchQuery -->> FeedPage: searchResults[]
-        FeedPage -->> User: displayPosts(searchResults)
+        SearchQuery -->> Feed: searchResults[]
+        Feed-->> User: displayPosts(searchResults)
     end
 
     alt Filter/Sort Posts
-        User ->> FeedPage: applyFilter(filterOptions)
-        FeedPage ->> SearchQuery: executeSearch(filterOptions)
+        User ->> Feed: applyFilter(filterOptions)
+        Feed->> SearchQuery: executeSearch(filterOptions)
         SearchQuery ->> PostController: fetchPosts(filterOptions)
         PostController -->> SearchQuery: filteredPosts[]
-        SearchQuery -->> FeedPage: filteredResults[]
-        FeedPage -->> User: displayFilteredPosts(filteredResults)
+        SearchQuery -->> Feed: filteredResults[]
+        Feed-->> User: displayFilteredPosts(filteredResults)
     end
 
     alt View Post Details
-        User ->> FeedPage: selectPost(postId)
-        FeedPage ->> PostController: fetchPostDetails(postId)
-        PostController -->> FeedPage: postDetails
-        FeedPage -->> User: displayPostDetails(postDetails)
+        User ->> Feed: selectPost(postId)
+        Feed->> PostController: fetchPostDetails(postId)
+        PostController -->> Feed: postDetails
+        Feed-->> User: displayPostDetails(postDetails)
     end
 
 ```
