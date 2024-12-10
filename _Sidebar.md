@@ -76,6 +76,7 @@
 <summary><strong> 📑 Lab Documents</strong></summary> 
 
 - [User Stories for Lab #6](https://github.com/bounswe/bounswe2024group9/wiki/User-Stories-for-Lab-%236)
+- [User Stories for Lab #9](https://github.com/bounswe/bounswe2024group9/wiki/User-Stories-for-Lab-%239-and-for-Final-Demo)
 
 </details>
 
