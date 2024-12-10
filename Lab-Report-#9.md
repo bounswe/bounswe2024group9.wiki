@@ -16,11 +16,29 @@ Report Taker: Kristina Trajkovski
 
 ## Notes and Discussions
 
-
-
+- We discussed the important issues to be solved until the final milestone. The exact action items are below.
+- We discussed the important points to show in the demo including bookmarks, annotations, filters/tags searching in feed
 ## Action Items
 
-
+ - Ceylin - discussions creation and details front end - make sure to render the page differently, add a (blue) tag for discussions, instead of questions/answers write something like topic/comment
+ - Eray - searching of users in the navbar
+ - Mutti - new annotation database, annotations in questions
+ - Kristina - web annotation enhancement
+ - Halil - mobile discussions page rendering, user search, bookmark
+ - Fatih - sintax highlighting, code execution improvement, adding links to tags
+ - Serhan - annotations in questions, web errors
 
 ## Work Done
+
+Things that will be shown in the demo:
+
+Web: annotation, user/tag filtering
+Mobile: Discussion, bookmark
+
+Speakers: Damla and Kristina
+Driver: Halil
+Note taker: Ceylin
+
+Scenarios:
+
 
