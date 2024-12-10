@@ -64,3 +64,22 @@ She drafts her question and submits it to the platform. Shortly after, Halil, br
 
 Later, Kristina receives a notification about Halil’s response. She tests the provided code and is thrilled to see it run as expected. Grateful for the help, she marks Halil’s comment as the accepted answer, and the question is marked as solved on the platform’s feed.
 
+# Final Scenario
+
+## Final Scenerio Chapter 1: I Need Help with Data Structures (Web)
+__by Serhan__  
+Mutti, a sophomore student, struggled to solve algorithm problems on LeetCode but couldn’t figure out why. Unsure of what he was missing, he visited the Koduyorum website and filtered discussions by the **data structures** tag.  
+
+He discovered the most popular discussion instead of the newest one. As he read through it, he noticed a senior computer engineer whose insights might help him understand the data structure or guide him on what to learn next.  
+
+Curious, Mutti searched for the senior’s name in the navbar and explored the questions and discussions this person contributed to. He clicked on one of the discussions, and while reading it, he wanted to annotate a specific line of code. However, realizing he was late for school, Mutti bookmarked the question to revisit it on his way there.  
+
+---
+
+## Chapter 2: I Need Help with Data Structures (mobile)
+__by Serhan__
+Using his phone, Mutti accessed the question he had bookmarked earlier through his profile. He identified a specific line of code, made changes, and attempted to run the modified version. Unfortunately, his alternative solution didn’t work as expected.  
+
+Returning to the discussion, he noticed a comment with a green icon, indicating it had the answer to his question. After reviewing the comment, he ran the corrected code and finally solved the problem.  
+
+
