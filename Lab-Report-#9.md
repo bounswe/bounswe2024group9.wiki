@@ -17,7 +17,9 @@ Report Taker: Kristina Trajkovski
 ## Notes and Discussions
 
 - We discussed the important issues to be solved until the final milestone. The exact action items are below.
-- We discussed the important points to show in the demo including bookmarks, annotations, filters/tags searching in feed
+- We discussed the important points to show in the demo including bookmarks, annotations, filters/tags searching in feed. There are many issues to be resolved, assigned in detail in action items
+
+
 ## Action Items
 
  - Ceylin - discussions creation and details front end - make sure to render the page differently, add a (blue) tag for discussions, instead of questions/answers write something like topic/comment
@@ -33,11 +35,14 @@ Report Taker: Kristina Trajkovski
 Things that will be shown in the demo:
 
 Web: annotation, user/tag filtering
+
 Mobile: Discussion, bookmark
 
 Speakers: Damla and Kristina
 Driver: Halil
 Note taker: Ceylin
+
+We will make sure to show that our web and mobile apps work together by logging in as one user, making a bookmark on the web, and then accessing it on the mobile app. Annotations will be shown while on the questions page to show the required update from the last milestone.
 
 Scenarios:
 
