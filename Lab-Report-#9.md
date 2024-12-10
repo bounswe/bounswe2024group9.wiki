@@ -30,6 +30,7 @@ Report Taker: Kristina Trajkovski
  - Fatih - sintax highlighting, code execution improvement, adding links to tags
  - Serhan - annotations in questions, web errors
  - Damla - code line number addition, web question details enhancement
+ - Emin - complete missing unittests and try to resolve web feed errors
 
 ## Work Done
 
