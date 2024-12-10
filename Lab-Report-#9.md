@@ -29,18 +29,21 @@ Report Taker: Kristina Trajkovski
  - Halil - mobile discussions page rendering, user search, bookmark
  - Fatih - sintax highlighting, code execution improvement, adding links to tags
  - Serhan - annotations in questions, web errors
+ - Damla - code line number addition, web question details enhancement
 
 ## Work Done
 
-Things that will be shown in the demo:
+ - Things that will be shown in the demo:
 
-Web: annotation, user/tag filtering
+      - Web: annotation, user/tag filtering
 
-Mobile: Discussion, bookmark
+      - Mobile: Discussion, bookmark
 
-Speakers: Damla and Kristina
-Driver: Halil
-Note taker: Ceylin
+ - Speakers: Damla and Kristina
+
+ - Driver: Halil
+
+ - Note taker: Ceylin
 
 We will make sure to show that our web and mobile apps work together by logging in as one user, making a bookmark on the web, and then accessing it on the mobile app. Annotations will be shown while on the questions page to show the required update from the last milestone.
 
