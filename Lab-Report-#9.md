@@ -48,6 +48,6 @@ Report Taker: Kristina Trajkovski
 
 We will make sure to show that our web and mobile apps work together by logging in as one user, making a bookmark on the web, and then accessing it on the mobile app. Annotations will be shown while on the questions page to show the required update from the last milestone.
 
-Scenarios: [Scenarios Wiki](https://github.com/bounswe/bounswe2024group9/wiki/451-%E2%80%90-Scenarios)
+Scenarios: [Final Scenarios Wiki](https://github.com/bounswe/bounswe2024group9/wiki/451-%E2%80%90-Scenarios#final-scenario)
 
 
