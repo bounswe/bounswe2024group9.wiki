@@ -85,3 +85,22 @@ Making code execution dynamic| 1h| 2h| implementation| [#295](https://github.com
 </details>
 
 
+<details>
+<summary><strong>Week 9</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Adding bookmark| 4h| 7h| implementation| [#332](https://github.com/bounswe/bounswe2024group9/pull/332)
+
+</details>
+
+<details>
+<summary><strong>Week 10</strong></summary>
+
+|**Task** | **Estimated Duration** | **Actual Duration** | **Type of Work** | **Issues** |
+| -------- | ------------ | ------------ | ---------------- |  ---------------- | 
+Extend annotation to question page| 5h| 12h| implementation, debugging| [#346](https://github.com/bounswe/bounswe2024group9/pull/346)
+Error handling in profile section| 0h| 1h| debugging| [#352](https://github.com/bounswe/bounswe2024group9/pull/352) 
+
+</details>
+
